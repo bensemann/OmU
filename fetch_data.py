@@ -1,17 +1,44 @@
 #!/usr/bin/env python3
 """
-OmU Kino Scraper – rewrites from scratch after DOM analysis.
-Scrapes allekinos.de city pages, scopes each film to h2→next-h2 boundaries,
-extracts only OmU showings. Enriches with OMDb for IMDb ratings.
-Also scrapes kinopolis.de wochenübersicht pages for next-week data.
+OmU-Kino-Scraper (Version 2, Dezember 2026)
+
+Quellen (alle am 12.12.2026 gegen die echten Seiten geprüft):
+  1. allekinos.de        – Programm der laufenden Woche für alle Städte.
+                           Struktur: pro Film ein <div class="row">, pro Kino ein
+                           <div class="c"> gefolgt von genau 7 <p>-Feldern (eins je Tag).
+                           Die Fassung steht im Link <a data-k="version">OmU</a>.
+  2. Caligari FilmBühne  – offizielle Programm-Schnittstelle der Stadt Wiesbaden
+                           (GraphQL, 30 Tage im Voraus, Fassung "OmU"/"DF" im Text).
+  3. Murnau-Filmtheater  – eigene Programmseite (allekinos.de kennzeichnet dort
+                           OmU-Vorstellungen nicht).
+  3b. CinéMayence Mainz  – eigene Programmseite (fehlt bei allekinos.de ganz).
+  4. Kinopolis           – Wochenübersicht "woche-2" (nächste Woche).
+
+Nur OmU und OmeU werden übernommen, OV nicht.
+
+Absicherung: Liefert eine Quelle einen Fehler oder plötzlich deutlich weniger
+Filme als beim letzten Lauf, wird das letzte gute Ergebnis dieser Quelle aus
+cache/<quelle>.json weiterverwendet und eine Warnung in data.json geschrieben.
+Der GitHub-Workflow schlägt dann rot fehl (Mail von GitHub), die App zeigt aber
+weiterhin die letzten guten Daten.
 """
+
+import html as htmllib
+import json
+import os
+import re
+import sys
+import unicodedata
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 from bs4 import BeautifulSoup
-import json, re, os
-from datetime import datetime, timedelta, timezone
 
-# ── Config ────────────────────────────────────────────────────────────────────
+# ── Konfiguration ─────────────────────────────────────────────────────────────
+
+TZ = ZoneInfo("Europe/Berlin")
 
 CITIES = [
     {"name": "Wiesbaden",         "slug": "Wiesbaden",         "optional": False},
@@ -20,76 +47,78 @@ CITIES = [
     {"name": "Frankfurt am Main", "slug": "Frankfurt am Main", "optional": True},
     {"name": "Darmstadt",         "slug": "Darmstadt",         "optional": True},
     {"name": "Sulzbach (Taunus)", "slug": "Sulzbach (Taunus)", "optional": True},
-    # Gießen entfernt – keine OmU-Vorstellungen
+    # Umland mit gelegentlichen OmU-Vorstellungen (in der App standardmäßig ausgeblendet)
+    {"name": "Bad Soden am Taunus", "slug": "Bad Soden am Taunus", "optional": True},
+    {"name": "Hofheim am Taunus",   "slug": "Hofheim am Taunus",   "optional": True},
+]
+CITY_OPTIONAL = {c["name"]: c["optional"] for c in CITIES}
+
+ALLEKINOS_URL = "https://allekinos.de/programm"
+ALLEKINOS_BASE = "https://allekinos.de"
+
+CALIGARI_URL = "https://caligari.wiesbaden.de/api/graphql/"
+CALIGARI_BASE = "https://caligari.wiesbaden.de"
+CALIGARI_CINEMA = "Caligari FilmBühne Wiesbaden"   # gleicher Name wie bei allekinos.de
+CALIGARI_ADDRESS = "Marktplatz 9"
+CALIGARI_DAYS = 30
+
+MURNAU_URL = "https://www.murnau-stiftung.de/index.php/filmtheater/kinoprogramm"
+MURNAU_BASE = "https://www.murnau-stiftung.de"
+MURNAU_CINEMA = "Murnau-Filmtheater"               # gleicher Name wie bei allekinos.de
+MURNAU_ADDRESS = "Murnaustraße 6"
+MURNAU_DAYS = 60
+
+KP_BASE = "https://www.kinopolis.de"
+# Kinonamen exakt wie bei allekinos.de, damit die App sie zusammenführt
+KINOPOLIS_VENUES = [
+    {"code": "su", "cinema": "Kinopolis Main-Taunus", "city": "Sulzbach (Taunus)"},
+    {"code": "kp", "cinema": "Kinopolis Darmstadt",   "city": "Darmstadt"},
+    {"code": "cd", "cinema": "Citydome Darmstadt",    "city": "Darmstadt"},
+    {"code": "rx", "cinema": "programmkino rex",      "city": "Darmstadt"},
 ]
 
-OMDB_KEY  = os.environ.get("OMDB_API_KEY", "")
-TMDB_KEY  = os.environ.get("TMDB_API_KEY", "")
-TMDB_IMG  = "https://image.tmdb.org/t/p/w500"
-BASE_URL  = "https://allekinos.de/programm"
-HEADERS   = {"User-Agent": (
+OMDB_KEY = os.environ.get("OMDB_API_KEY", "")
+TMDB_KEY = os.environ.get("TMDB_API_KEY", "")
+TMDB_IMG = "https://image.tmdb.org/t/p/w500"
+HEADERS = {"User-Agent": (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )}
-MONTH_MAP = {
-    "Januar":1,"Februar":2,"März":3,"April":4,"Mai":5,"Juni":6,
-    "Juli":7,"August":8,"September":9,"Oktober":10,"November":11,"Dezember":12,
-}
-MAX_CINEMAS   = 10
-MAX_SHOWTIMES = 30
-MAX_URL_LEN   = 300
-MAX_JSON_MB   = 8
 
-TIME_RE       = re.compile(r'^\d{1,2}:\d{2}$')
-MULTI_TIME_RE = re.compile(r'\d{1,2}:\d{2}')   # extract from concatenated strings
-VERSION_RE    = re.compile(r'\s*\(OmU\)\s*', re.IGNORECASE)
+CACHE_DIR = Path("cache")
+MAX_URL_LEN = 400
+MAX_JSON_MB = 8
+# Liefert eine Quelle weniger als diesen Anteil der Filme des letzten guten
+# Laufs (und der letzte Lauf hatte mindestens MIN_FOR_DROP_CHECK), gilt sie als verdächtig.
+DROP_RATIO = 0.3
+MIN_FOR_DROP_CHECK = 4
+
 omdb_cache: dict = {}
 tmdb_cache: dict = {}
 
-# ── Kinopolis config ───────────────────────────────────────────────────────────
+TIME_RE = re.compile(r"\b(\d{1,2}):(\d{2})\b")
+# OmU, OmeU, OmdU, "OmU, 3D" … – aber nicht OV
+OMU_RE = re.compile(r"\bOm[a-z]{0,2}U\b", re.IGNORECASE)
+MONTHS = {
+    "jan": 1, "feb": 2, "mär": 3, "mrz": 3, "mar": 3, "apr": 4, "mai": 5,
+    "jun": 6, "jul": 7, "aug": 8, "sep": 9, "okt": 10, "oct": 10,
+    "nov": 11, "dez": 12, "dec": 12,
+}
 
-KP_BASE = "https://www.kinopolis.de"
-KP_DATE_RE = re.compile(r'(\d{1,2})\.(\d{2})\.')
+# ── Manual poster overrides for films absent from TMDb/OMDb/allekinos.de ─────
+# Keys are lowercased substrings of the film title.
+MANUAL_POSTERS: dict[str, str] = {
+    "be hippie": "https://www.archenoah-film.de/wp-content/uploads/2025/04/Be_Hippie_niemiecki_do_druku-scaled.jpg",
+}
 
-# Venues to scrape from kinopolis.de for supplemental next-week data.
-# week=2 = Wochenübersicht for next week (Mon–Sun).
-KINOPOLIS_VENUES = [
-    {"code": "su", "cinema": "Kinopolis MTZ",        "city": "Sulzbach (Taunus)", "optional": True},
-    {"code": "kp", "cinema": "Kinopolis Darmstadt",  "city": "Darmstadt",         "optional": True},
-    {"code": "cd", "cinema": "Citydome Darmstadt",   "city": "Darmstadt",         "optional": True},
-    {"code": "rx", "cinema": "programmkino rex",     "city": "Darmstadt",         "optional": True},
-]
+def manual_poster(title: str) -> str:
+    """Return a hardcoded poster URL for films not found in any database."""
+    tl = title.lower()
+    for key, url in MANUAL_POSTERS.items():
+        if key in tl:
+            return url
+    return ""
 
-# ── Helpers ───────────────────────────────────────────────────────────────────
-
-def parse_date_header(text: str) -> str | None:
-    m = re.match(r'\w+\.\s+(\d+)\.\s+(\w+)', text.strip())
-    if not m:
-        return None
-    day, month_name = int(m.group(1)), m.group(2)
-    month = MONTH_MAP.get(month_name)
-    if not month:
-        return None
-    year = datetime.now().year
-    try:
-        d = datetime(year, month, day)
-        # allekinos.de shows only the next ~8 days, never past years
-        # → no year rollover; past dates get filtered by the frontend
-        return d.strftime("%Y-%m-%d")
-    except ValueError:
-        return None
-
-def parse_runtime(text: str) -> int | None:
-    m = re.search(r'(\d+)\s*Std\.\s*(\d+)\s*Min\.', text)
-    if m:
-        return int(m.group(1)) * 60 + int(m.group(2))
-    m = re.search(r'(\d+)\s*Min\.', text)
-    return int(m.group(1)) if m else None
-
-def clean_url(url: str) -> str:
-    if not url or url.startswith("data:"):
-        return ""
-    return url[:MAX_URL_LEN]
 
 def get_omdb(title: str, year: str | None = None) -> dict:
     if not OMDB_KEY:
@@ -325,860 +354,674 @@ def get_enrichment(title: str, year: str | None = None) -> dict:
     }
 
 
-# ── Date parsing ──────────────────────────────────────────────────────────────
 
-def extract_dates(soup: BeautifulSoup) -> list[str]:
-    """Extract ordered date list from the page's date-nav header."""
-    date_pat = re.compile(r'(Mo|Di|Mi|Do|Fr|Sa|So)\.\s+\d+\.\s+\w+')
-    seen, dates = set(), []
-    for el in soup.find_all(string=date_pat):
-        raw = el.strip()
-        parsed = parse_date_header(raw)
-        if parsed and parsed not in seen:
-            seen.add(parsed)
-            dates.append(parsed)
-    return dates
+# ── Allgemeine Hilfsfunktionen ────────────────────────────────────────────────
 
-# ── Date assignment for a single time-link ───────────────────────────────────
+class StructureError(Exception):
+    """Die Seite sieht anders aus als erwartet – lieber alte Daten behalten."""
 
-def date_from_td(a_elem, dates: list[str]) -> str | None:
-    """
-    If the <a> tag lives inside a <td>, use the td's column index to
-    determine which date it belongs to.
-    """
-    node = a_elem.parent
-    for _ in range(4):
-        if node is None:
-            break
-        if node.name == "td":
-            row = node.find_parent("tr")
-            if row:
-                cells = row.find_all("td", recursive=False)
-                try:
-                    idx = cells.index(node)
-                    return dates[idx] if idx < len(dates) else None
-                except ValueError:
-                    pass
-            return None
-        node = node.parent
+
+def today_local() -> date:
+    return datetime.now(TZ).date()
+
+
+def resolve_year(day: int, month: int, ref: date) -> date | None:
+    """Datum ohne Jahr → das Jahr wählen, das am nächsten an ref liegt
+    (löst den Jahreswechsel Dez/Jan korrekt)."""
+    best = None
+    for y in (ref.year - 1, ref.year, ref.year + 1):
+        try:
+            d = date(y, month, day)
+        except ValueError:
+            continue
+        if best is None or abs((d - ref).days) < abs((best - ref).days):
+            best = d
+    return best
+
+
+def parse_day_label(text: str, ref: date) -> date | None:
+    """'Sa. 12. Dez.' · 'Sa.  19.12.' · 'Heute' · 'Morgen' → date"""
+    t = " ".join(text.split()).lower()
+    if t.startswith("heute"):
+        return ref
+    if t.startswith("morgen"):
+        return ref + timedelta(days=1)
+    m = re.search(r"(\d{1,2})\.\s*(\d{1,2})\.", t)
+    if m:
+        return resolve_year(int(m.group(1)), int(m.group(2)), ref)
+    m = re.search(r"(\d{1,2})\.\s*([a-zäöü]{3,})", t)
+    if m:
+        month = MONTHS.get(m.group(2)[:3])
+        if month:
+            return resolve_year(int(m.group(1)), month, ref)
     return None
 
-# ── Core: parse one OmU film block ───────────────────────────────────────────
 
-def parse_film_block(h2, next_h2, dates: list[str], city_name: str) -> dict | None:
-    """
-    h2            – BeautifulSoup Tag for this film's heading
-    next_h2       – Tag for the NEXT film's heading (stop boundary), or None
-    dates         – ordered list of ISO date strings for the page's 8 day columns
-    city_name     – city context for logging
-    Returns a movie dict or None if no OmU showtimes found.
-    """
-    title_raw  = h2.get_text(" ", strip=True)
-    clean_title = VERSION_RE.sub("", title_raw).strip()
-    # Also strip leftover parentheses artefacts
-    clean_title = re.sub(r'\s*\(\s*\)\s*', '', clean_title).strip()
+def norm_key(title: str) -> str:
+    """Vergleichsschlüssel für Filmtitel aus verschiedenen Quellen:
+    'Chopin – Eine Sonate in Paris' == 'Chopin - Eine Sonate in Paris',
+    '2 Aile Arasinda (türk.) / 2 Aile Arasında' == '2 Aile Arasında' usw."""
+    t = title.split(" / ")[0]
+    t = re.sub(r"\([^)]*\)", " ", t)
+    t = t.replace("ı", "i").replace("ß", "ss")
+    t = unicodedata.normalize("NFKD", t)
+    t = "".join(c for c in t if not unicodedata.combining(c)).lower()
+    t = re.sub(r"[^a-z0-9]+", " ", t)
+    return " ".join(t.split())
 
-    # ── poster (img before h2, only if it belongs to this film) ──
-    # Scan up to 3 preceding imgs in case an icon or ad img sits between
-    # the film poster and the h2.
-    poster = ""
-    for img in h2.find_all_previous("img", limit=3):
-        # Only accept if no other h2 sits between this img and the current h2.
-        next_h2_from_img = img.find_next("h2")
-        if next_h2_from_img is not h2:
-            break  # We've passed into a different film's territory
-        src = img.get("data-src") or img.get("src") or ""
-        if src and not src.startswith("data:") and not src.endswith(".svg"):
-            poster = src if src.startswith("http") else "https://allekinos.de" + src
-            poster = poster[:MAX_URL_LEN]
-            break
 
-    # ── metadata (pull from text near h2) ──
-    meta_text = h2.get_text(" ", strip=True)
-    # look a bit further forward for genre/runtime/FSK text
-    char_budget = 800
-    for elem in h2.next_elements:
-        if elem is next_h2:
-            break
-        if hasattr(elem, "name") and elem.name == "h2" and elem is not h2:
-            break
-        chunk = elem.get_text(" ", strip=True) if hasattr(elem, "get_text") else str(elem)
-        meta_text += " " + chunk
-        char_budget -= len(chunk)
-        if char_budget <= 0:
-            break
+def clean_url(url: str, base: str = "") -> str:
+    if not url or url.startswith("data:") or url.startswith("#"):
+        return ""
+    if base and not url.startswith("http"):
+        url = base + ("" if url.startswith("/") else "/") + url
+    return url[:MAX_URL_LEN]
 
-    year_m  = re.search(r'\b(20\d{2})\b', meta_text)
-    year    = year_m.group(1) if year_m else None
-    runtime = parse_runtime(meta_text)
-    fsk_m   = re.search(r'FSK\s*(\d+)', meta_text)
-    fsk     = fsk_m.group(1) if fsk_m else None
-    genres  = []
-    for a in h2.find_all_next("a", href=re.compile(r"genre=")):
-        if a is next_h2:
-            break
-        g = a.get_text(strip=True)
-        if g and g not in genres:
-            genres.append(g)
-        if a is next_h2:
-            break
-        # stop once past the film block boundary
-        # (can't check easily so just cap)
-        if len(genres) >= 5:
-            break
 
-    # ── description from allekinos.de page ──────────────────────────────────
-    # allekinos.de includes a short plot paragraph after the genre/year line and
-    # before the cinema blocks.  Extract it as a fallback when OMDb has nothing.
-    ak_description = ""
-    for elem in h2.next_elements:
-        if elem is next_h2:
-            break
-        if hasattr(elem, "name") and elem.name == "h2" and elem is not h2:
-            break
-        # Stop at the cinema section (first kino= link)
-        if hasattr(elem, "name") and elem.name == "a":
-            if "kino=" in (elem.get("href") or ""):
-                break
-        if hasattr(elem, "name") and elem.name in ("p", "div", "span"):
-            text = elem.get_text(" ", strip=True)
-            # Substantial text that doesn't look like pure metadata
-            if (len(text) > 60 and
-                    not re.match(r'^\d{4}|^FSK|^\d+ Std', text) and
-                    "://" not in text and
-                    "kino=" not in text):
-                # Exclude if it's mostly link text (genre tags etc.)
-                links = elem.find_all("a") if hasattr(elem, "find_all") else []
-                link_text = " ".join(a.get_text() for a in links)
-                non_link = text
-                for lt in link_text.split():
-                    non_link = non_link.replace(lt, "", 1)
-                if len(non_link.strip()) > 60:
-                    ak_description = text[:500]
-                    break
-
-    # ── cinemas & showtimes ──────────────────────────────────────────────────
-    #
-    # Walk next_elements from h2 to next_h2.
-    # Each <a href="...kino=..."> starts a new cinema block.
-    # <a> tags with time text are linked showtimes (future, with booking URL).
-    # Bare text nodes matching HH:MM are today's unlinked showtimes.
-    #
-    cinemas: list[dict] = []
-    current:      dict | None = None
-    need_address: bool        = False
-    today = datetime.now().strftime("%Y-%m-%d")
-
-    for elem in h2.next_elements:
-        if elem is next_h2:
-            break
-        if hasattr(elem, "name") and elem.name == "h2" and elem is not h2:
-            break
-
-        if hasattr(elem, "name") and elem.name == "a":
-            href = elem.get("href", "")
-            text = elem.get_text(strip=True)
-
-            if "kino=" in href:
-                # New cinema block
-                if text and len(cinemas) < MAX_CINEMAS:
-                    current = {"name": text[:100], "address": "",
-                               "city": city_name, "showtimes": []}
-                    cinemas.append(current)
-                    need_address = True
-
-            elif TIME_RE.match(text) and current is not None:
-                need_address = False
-                if len(current["showtimes"]) < MAX_SHOWTIMES:
-                    # Try td column position first
-                    date = date_from_td(elem, dates)
-                    if date is None and dates:
-                        # Sequential fallback: skip past dates so a cinema that only
-                        # has linked (future) showtimes doesn't get assigned to dates[0]
-                        # when dates[0] is already in the past (e.g. June 13 when today
-                        # is June 15 – those films would be hidden by the frontend).
-                        today_idx = next((i for i, d in enumerate(dates) if d >= today), 0)
-                        n_linked = sum(1 for s in current["showtimes"] if s.get("url"))
-                        has_today = any(s.get("date") == today for s in current["showtimes"])
-                        idx = today_idx + (1 if has_today else 0) + n_linked
-                        date = dates[idx] if idx < len(dates) else None
-                    current["showtimes"].append({
-                        "time": text,
-                        "date": date,
-                        "url":  clean_url(href),
-                    })
-
-        elif isinstance(elem, str):
-            raw = elem.strip()
-            if not raw or current is None:
-                continue
-            # Skip text nodes inside <a> tags (already counted as linked times)
-            par = getattr(elem, "parent", None)
-            if par and getattr(par, "name", None) == "a":
-                continue
-            # Check if string is mostly times (e.g. "14:0017:0020:00")
-            found    = MULTI_TIME_RE.findall(raw)
-            leftover = MULTI_TIME_RE.sub("", raw).strip()
-            is_times = bool(found) and len(leftover) <= 3
-            # Capture address: first non-time text right after cinema link
-            if need_address and not is_times:
-                current["address"] = raw[:120]
-                need_address = False
-                continue
-            need_address = False
-            if is_times:
-                for t in found:
-                    if len(current["showtimes"]) < MAX_SHOWTIMES:
-                        current["showtimes"].append({
-                            "time": t,
-                            "date": today,
-                            "url":  "",
-                        })
-
-    # Drop cinemas with zero showtimes
-    cinemas = [c for c in cinemas if c["showtimes"]]
-    if not cinemas:
+def norm_time(t: str) -> str | None:
+    m = TIME_RE.search(t or "")
+    if not m:
         return None
+    h, mi = int(m.group(1)), int(m.group(2))
+    if h > 23 or mi > 59:
+        return None
+    return f"{h:02d}:{mi:02d}"
 
-    # ── OMDb enrichment ──
-    omdb = get_enrichment(clean_title, year)
 
+def prettify_caps(title: str) -> str:
+    """'GLAUBE (Los Domingos)' → 'Glaube (Los Domingos)'"""
+    def fix(w: str) -> str:
+        letters = [c for c in w if c.isalpha()]
+        if len(letters) > 1 and all(c.isupper() for c in letters):
+            return w[0] + w[1:].lower()
+        return w
+    return " ".join(fix(w) for w in title.split())
+
+
+def parse_runtime(text: str) -> int | None:
+    m = re.search(r"(\d+)\s*Std\.\s*(\d+)\s*Min", text)
+    if m:
+        return int(m.group(1)) * 60 + int(m.group(2))
+    m = re.search(r"(\d+)\s*Std\.", text)
+    if m:
+        return int(m.group(1)) * 60
+    m = re.search(r"(\d+)\s*Min", text)
+    return int(m.group(1)) if m else None
+
+
+def new_movie(title, city, cinema, address, showtimes, **meta) -> dict:
     return {
-        "title":       clean_title,
-        "version":     "OmU",
-        "genres":      genres[:5],
-        "year":        year,
-        "runtime":     runtime,
-        "fsk":         fsk,
-        "poster":      poster or omdb.get("poster_omdb", ""),
-        "imdb_rating": omdb.get("imdb_rating", ""),
-        "tmdb_rating": omdb.get("tmdb_rating", ""),
-        "tmdb_id":     omdb.get("tmdb_id", ""),
-        "imdb_id":     omdb.get("imdb_id", ""),
-        # Prefer enrichment plot; fall back to allekinos.de excerpt
-        "plot":        omdb.get("plot", "") or ak_description,
-        "director":    omdb.get("director", ""),
-        "actors":      omdb.get("actors", ""),
-        "cinemas":     cinemas,
+        "city": city,
+        "title": title.strip(),
+        "genres": meta.get("genres") or [],
+        "year": meta.get("year"),
+        "runtime": meta.get("runtime"),
+        "fsk": meta.get("fsk"),
+        "poster": meta.get("poster") or "",
+        "plot": meta.get("plot") or "",
+        "cinemas": [{
+            "name": cinema,
+            "address": address or "",
+            "city": city,
+            "showtimes": showtimes,
+        }],
     }
 
-# ── Kinopolis scraper ─────────────────────────────────────────────────────────
 
-def parse_kinopolis_date(text: str) -> str | None:
-    """Parse 'Sa.  20.06.' → '2026-06-20', handling Dec/Jan rollover."""
-    m = KP_DATE_RE.search(text)
-    if not m:
-        return None
-    day, month = int(m.group(1)), int(m.group(2))
-    now = datetime.now()
-    year = now.year
-    try:
-        d = datetime(year, month, day)
-        # If date is more than 30 days in the past it must be next year
-        if (now - d).days > 30:
-            d = datetime(year + 1, month, day)
-        return d.strftime("%Y-%m-%d")
-    except ValueError:
-        return None
+# ── Quelle 1: allekinos.de ────────────────────────────────────────────────────
 
-def fetch_kinopolis(code: str, week: int) -> str:
-    url = f"{KP_BASE}/{code}/programm/woche-{week}"
-    r = requests.get(url, headers=HEADERS, timeout=20)
-    r.raise_for_status()
-    return r.text
-
-def parse_kinopolis_page(html: str, cinema_name: str, city_name: str) -> list[dict]:
-    """Extract OmU movies from a kinopolis.de Wochenübersicht page."""
+def parse_allekinos(html: str, city: str, ref: date) -> list[dict]:
     soup = BeautifulSoup(html, "html.parser")
-    movies: list[dict] = []
+    day_divs = soup.select("div.day")
+    dates = [parse_day_label(d.get_text(" ", strip=True), ref) for d in day_divs]
+    if not dates or any(d is None for d in dates):
+        raise StructureError(f"allekinos {city}: Tageszeile nicht lesbar: "
+                             f"{[d.get_text(' ', strip=True) for d in day_divs][:8]}")
+    # Die Tageszeile ist lesbar → Seite hat die erwartete Struktur. Keine Filmzeilen
+    # sind dann ein echtes "heute nichts" (ein plötzlicher Einbruch fängt run_source ab).
+    rows = soup.select("div.row")
 
-    for section in soup.select("section.movie"):
-        h2 = section.find("h2")
+    movies = []
+    for row in rows:
+        h2 = row.find("h2")
         if not h2:
             continue
-        title_link = h2.find("a")
-        raw_title = (title_link or h2).get_text(strip=True)
-        # Strip alternate original title: "German Title / ORIGINAL TITLE"
-        title = re.split(r'\s*/\s*', raw_title)[0].strip()
+        versions = [a.get_text(strip=True) for a in h2.select('a[data-k="version"]')]
+        if not versions:
+            # Fallback, falls die Fassung irgendwann wieder als Text im Titel steht
+            m = re.search(r"\(([^)]*)\)\s*$", h2.get_text(" ", strip=True))
+            versions = [m.group(1)] if m else []
+        if not any(OMU_RE.search(v) for v in versions):
+            continue
 
-        # Poster from kinopolis CDN (check data-src for lazy-loaded images)
+        film_a = h2.select_one('a[data-k="film"]')
+        title = film_a.get_text(" ", strip=True) if film_a else \
+            re.sub(r"\s*\([^)]*\)\s*$", "", h2.get_text(" ", strip=True))
+
         poster = ""
-        for img in section.find_all("img"):
-            src = img.get("data-src") or img.get("src") or ""
-            if "plakate_" in src:
-                poster = src[:MAX_URL_LEN]
-                break
+        prev = row.find_previous_sibling()
+        if prev is not None and "mp" in (prev.get("class") or []):
+            img = prev.find("img")
+            if img:
+                poster = clean_url(img.get("src") or img.get("data-src") or "", ALLEKINOS_BASE)
 
-        # Dates (.prog-nav__link) align 1:1 with day wrappers (.prog-day__wrapper)
-        nav_links   = section.select(".prog-nav__link")
-        day_wrappers = section.select(".prog-day__wrapper")
+        mi = row.select_one("div.mi")
+        mi_text = mi.get_text(" ", strip=True) if mi else ""
+        genres = [a.get_text(strip=True) for a in (mi.select('a[data-k="genre"]') if mi else [])]
+        year_m = re.search(r"\b(19\d{2}|20\d{2})\b", mi_text)
+        fsk_m = re.search(r"FSK\s*(\d+)", mi_text)
+        md = row.select_one("div.md")
+        plot = htmllib.unescape(md.get("title") or md.get_text(" ", strip=True)) if md else ""
 
-        showtimes_list: list[dict] = []
+        # Kinos und Spielzeiten: <div class="c"> + 7 <p> (ein Feld je Tag)
+        current = None
+        cell_idx = 0
+        cinema_blocks = []
+        for child in row.find_all(recursive=False):
+            classes = child.get("class") or []
+            if child.name == "div" and "c" in classes:
+                if current is not None and cell_idx != len(dates):
+                    raise StructureError(f"allekinos {city} / {title}: {cell_idx} statt {len(dates)} Tagesfelder")
+                kino_a = child.select_one('a[data-k="kino"]')
+                name = (kino_a.get("data-v") or kino_a.get_text(strip=True)) if kino_a else child.get_text(" ", strip=True)
+                addr_div = child.find("div")
+                current = {"name": name.strip(), "address": addr_div.get_text(" ", strip=True) if addr_div else "",
+                           "showtimes": []}
+                cinema_blocks.append(current)
+                cell_idx = 0
+            elif child.name == "p" and "e" not in classes and current is not None:
+                if cell_idx >= len(dates):
+                    raise StructureError(f"allekinos {city} / {title}: mehr Tagesfelder als Tage")
+                d = dates[cell_idx]
+                for el in child.find_all(["a", "span"]):
+                    if "past" in (el.get("class") or []):
+                        continue  # heute schon gelaufen
+                    t = norm_time(el.get_text(strip=True))
+                    if t:
+                        current["showtimes"].append({
+                            "date": d.isoformat(), "time": t,
+                            "url": clean_url(el.get("href") or "") if el.name == "a" else "",
+                        })
+                cell_idx += 1
+        if current is not None and cell_idx != len(dates):
+            raise StructureError(f"allekinos {city} / {title}: {cell_idx} statt {len(dates)} Tagesfelder")
 
-        for nav_link, wrapper in zip(nav_links, day_wrappers):
-            date_str = parse_kinopolis_date(nav_link.get_text())
-            if not date_str:
+        for cb in cinema_blocks:
+            if not cb["showtimes"]:
                 continue
-
-            # Each .prog2__cont is one showing; check for OmU badge
-            for cont in wrapper.select(".prog2__cont"):
-                if not cont.select(".tech__omu"):
-                    continue
-                # Booking link contains the time text
-                time_link = cont.find("a", href=re.compile(r"/vorstellung/"))
-                if not time_link:
-                    continue
-                time_text = time_link.get_text(strip=True)
-                if not TIME_RE.match(time_text):
-                    continue
-                href = time_link.get("href", "")
-                if href and not href.startswith("http"):
-                    href = KP_BASE + href
-                showtimes_list.append({
-                    "time": time_text,
-                    "date": date_str,
-                    "url":  clean_url(href),
-                })
-
-        if not showtimes_list:
-            continue
-
-        # Metadata from section text
-        meta_text = section.get_text(" ", strip=True)
-        year_m    = re.search(r'Produktionsjahr:\s*(20\d{2})', meta_text)
-        year      = year_m.group(1) if year_m else None
-        runtime_m = re.search(r'Dauer:\s*(\d+)\s*Minuten', meta_text)
-        runtime   = int(runtime_m.group(1)) if runtime_m else None
-        fsk_m     = re.search(r'FSK:\s*(?:ab\s*)?(\d+)', meta_text)
-        fsk       = fsk_m.group(1) if fsk_m else None
-
-        omdb = get_enrichment(title, year)
-
-        movies.append({
-            "title":       title,
-            "version":     "OmU",
-            "genres":      [],
-            "year":        year,
-            "runtime":     runtime,
-            "fsk":         fsk,
-            "poster":      poster or omdb.get("poster_omdb", ""),
-            "imdb_rating": omdb.get("imdb_rating", ""),
-            "tmdb_rating": omdb.get("tmdb_rating", ""),
-            "tmdb_id":     omdb.get("tmdb_id", ""),
-            "imdb_id":     omdb.get("imdb_id", ""),
-            "plot":        omdb.get("plot", ""),
-            "director":    omdb.get("director", ""),
-            "actors":      omdb.get("actors", ""),
-            "cinemas": [{
-                "name":      cinema_name,
-                "address":   "",
-                "city":      city_name,
-                "showtimes": showtimes_list,
-            }],
-        })
-
+            movies.append(new_movie(
+                title, city, cb["name"], cb["address"], cb["showtimes"],
+                genres=genres, year=year_m.group(1) if year_m else None,
+                runtime=parse_runtime(mi_text), fsk=fsk_m.group(1) if fsk_m else None,
+                poster=poster, plot=plot))
     return movies
 
-def merge_kinopolis(output: dict, kp_movies: list[dict], city_name: str, optional: bool) -> None:
-    """
-    Merge kinopolis movies into the output dict for the given city.
-    Films with the same title are merged: showtimes are added to the existing
-    cinema entry (deduped by date+time), or a new cinema entry is appended.
-    New films are appended as-is.
-    """
-    if city_name not in output["cities"]:
-        output["cities"][city_name] = {"optional": optional, "movies": []}
 
-    city_movies = output["cities"][city_name]["movies"]
+def fetch_allekinos(city_cfg: dict, ref: date) -> list[dict]:
+    r = requests.get(ALLEKINOS_URL, params={"stadt": city_cfg["slug"]}, headers=HEADERS, timeout=30)
+    r.raise_for_status()
+    return parse_allekinos(r.text, city_cfg["name"], ref)
 
-    for kp_movie in kp_movies:
-        # Look for existing film with same title (case-insensitive)
-        existing = next(
-            (m for m in city_movies if m["title"].lower() == kp_movie["title"].lower()),
-            None,
-        )
-        if existing is None:
-            city_movies.append(kp_movie)
-            continue
 
-        # Film exists → merge cinemas/showtimes
-        for kp_cinema in kp_movie["cinemas"]:
-            ex_cinema = next(
-                (c for c in existing["cinemas"] if c["name"] == kp_cinema["name"]),
-                None,
-            )
-            if ex_cinema is None:
-                existing["cinemas"].append(kp_cinema)
-            else:
-                existing_keys = {(s["date"], s["time"]) for s in ex_cinema["showtimes"]}
-                for st in kp_cinema["showtimes"]:
-                    if (st["date"], st["time"]) not in existing_keys:
-                        ex_cinema["showtimes"].append(st)
-                        existing_keys.add((st["date"], st["time"]))
+# ── Quelle 2: Caligari (offizielle Schnittstelle der Stadt Wiesbaden) ────────
 
-# ── Murnau-Filmtheater scraper (server-rendered Drupal Views) ─────────────────
+CALIGARI_QUERY = """query SearchEvents($searchInput: SearchInput!) {
+  searchEvents(input: $searchInput) {
+    total
+    results { id teaser { __typename ... on EventTeaser {
+      headline text venue link { url }
+      asset(variant: "teaser") { ... on Image { original { url } } }
+      schedulings { start }
+    } } }
+  }
+}"""
 
-MURNAU_URL      = "https://www.murnau-stiftung.de/index.php/filmtheater/kinoprogramm"
-MURNAU_CINEMA   = "Murnau-Filmtheater"
-MURNAU_CITY     = "Wiesbaden"
-MURNAU_DATE_RE  = re.compile(r'\w+\s+(\d{1,2})\.(\d{1,2})\.(\d{4})')
-MURNAU_WINDOW   = 60   # days ahead to include
 
-def parse_murnau_date(text: str) -> str | None:
-    m = MURNAU_DATE_RE.search(text)
-    if not m:
-        return None
-    day, month, year = int(m.group(1)), int(m.group(2)), int(m.group(3))
-    try:
-        return datetime(year, month, day).strftime("%Y-%m-%d")
-    except ValueError:
-        return None
+def caligari_payload(offset: int) -> dict:
+    return {
+        "operationName": "SearchEvents",
+        "query": CALIGARI_QUERY,
+        "variables": {"searchInput": {
+            "archive": False,
+            "context": {
+                "options": {"sameNavigation": True},
+                "resourceLocation": "/microsite/caligari-filmbuehne/programmuebersicht/aktuelles-programm.php",
+                "urlBasePath": "/programmuebersicht/aktuelles-programm",
+            },
+            "filter": [
+                {"groups": ["160418"], "key": "fil-1"},
+                {"categories": ["323863"], "key": "fil-2"},
+                {"key": "fil-3", "relativeDateRange": {"after": f"P{CALIGARI_DAYS}D"}},
+            ],
+            "offset": offset, "limit": 100,
+            "sort": [{"date": "ASC"}],
+        }},
+    }
 
-def fetch_parse_murnau() -> list[dict]:
-    """Fetch Murnau-Filmtheater program and return OmU movies."""
-    try:
-        r = requests.get(MURNAU_URL, headers=HEADERS, timeout=25)
-        r.raise_for_status()
-    except Exception as exc:
-        print(f"  ✗ Murnau Fehler: {exc}")
-        return []
 
-    soup = BeautifulSoup(r.text, "html.parser")
-    cutoff = (datetime.now() + timedelta(days=MURNAU_WINDOW)).strftime("%Y-%m-%d")
-
-    # Group showtimes by clean title
-    title_showtimes: dict[str, list[dict]] = {}
-
-    for row in soup.select(".views-row"):
-        date_el   = row.select_one(".views-field-field-cinema-show-date")
-        time_el   = row.select_one(".views-field-field-cinema-show-date-1")
-        title_el  = row.select_one(".views-field-field-cinema-show-movie")
-        ticket_el = row.select_one(".views-field-field-dd-cinema-show-ticket")
-
-        if not (date_el and time_el and title_el):
-            continue
-
-        title_text = title_el.get_text(strip=True)
-        if "(OMU)" not in title_text.upper():
-            continue
-
-        date_str = parse_murnau_date(date_el.get_text(strip=True))
-        time_m   = re.search(r'(\d{1,2}:\d{2})', time_el.get_text(strip=True))
-        if not date_str or not time_m:
-            continue
-        if date_str > cutoff:
-            continue
-
-        time_str = time_m.group(1)
-
-        ticket_url = ""
-        if ticket_el:
-            a = ticket_el.find("a")
-            if a:
-                href = a.get("href", "")
-                if href and not href.startswith("http"):
-                    href = "https://www.murnau-stiftung.de" + href
-                ticket_url = clean_url(href)
-
-        # Strip OmU suffix (handles "(OmU)" / "(OMU)") from end of title
-        clean_t = re.sub(r'\s*\(OmU\)\s*$', '', title_text, flags=re.IGNORECASE).strip()
-
-        # Try to extract poster img from this row (Drupal may include a thumbnail)
-        row_poster = ""
-        for img in row.find_all("img"):
-            src = img.get("src") or img.get("data-src") or ""
-            if src and not src.startswith("data:") and not src.endswith(".svg"):
-                if src.startswith("http"):
-                    row_poster = src[:MAX_URL_LEN]
-                else:
-                    row_poster = ("https://www.murnau-stiftung.de" + src)[:MAX_URL_LEN]
-                break
-
-        if clean_t not in title_showtimes:
-            title_showtimes[clean_t] = {"showtimes": [], "poster": row_poster}
-        elif row_poster and not title_showtimes[clean_t]["poster"]:
-            title_showtimes[clean_t]["poster"] = row_poster
-        title_showtimes[clean_t]["showtimes"].append({
-            "time": time_str, "date": date_str, "url": ticket_url
-        })
-
+def parse_caligari(results: list[dict], ref: date) -> list[dict]:
     movies = []
-    for title, data in title_showtimes.items():
-        showtimes = data["showtimes"]
-        site_poster = data["poster"]
-        omdb = get_enrichment(title, None)
-        movies.append({
-            "title":       title,
-            "version":     "OmU",
-            "genres":      [],
-            "year":        None,
-            "runtime":     None,
-            "fsk":         None,
-            "poster":      omdb.get("poster_omdb", "") or site_poster,
-            "imdb_rating": omdb.get("imdb_rating", ""),
-            "tmdb_rating": omdb.get("tmdb_rating", ""),
-            "tmdb_id":     omdb.get("tmdb_id", ""),
-            "imdb_id":     omdb.get("imdb_id", ""),
-            "plot":        omdb.get("plot", ""),
-            "director":    omdb.get("director", ""),
-            "actors":      omdb.get("actors", ""),
-            "cinemas": [{
-                "name":      MURNAU_CINEMA,
-                "address":   "Murnaustraße 6",
-                "city":      MURNAU_CITY,
-                "showtimes": showtimes,
-            }],
-        })
-    return movies
-
-
-# ── Caligari FilmBühne scraper (caligari.wiesbaden.de – JS-rendered event widget) ─
-
-CALIGARI_WEBSITE = "https://caligari.wiesbaden.de/programmuebersicht/aktuelles-programm"
-CALIGARI_CINEMA  = "Caligari FilmBühne"
-CALIGARI_CITY    = "Wiesbaden"
-CALIGARI_ADDR    = "Marktplatz 9"
-
-# German day-name date pattern: "Montag, 16. Juni 2026" / "Mo. 16. Jun" / "Di 17.6.2026"
-CAL_DATE_RE = re.compile(
-    r'(?:Mo(?:ntag)?|Di(?:enstag)?|Mi(?:ttwoch)?|Do(?:nnerstag)?|Fr(?:eitag)?'
-    r'|Sa(?:mstag)?|So(?:nntag)?)\w*\s*[\.,]?\s*'
-    r'(\d{1,2})\.\s*(\w+)(?:\.)?(?:\s+(\d{4}))?',
-    re.IGNORECASE,
-)
-CAL_TIME_RE = re.compile(r'\b(\d{1,2}:\d{2})\s*(?:Uhr)?\b')
-
-def parse_caligari_date(text: str) -> str | None:
-    """Parse German date like 'Montag, 16. Juni 2026' or numeric '16.06.2026'."""
-    # Strategy 1: day-name + month-name format
-    m = CAL_DATE_RE.search(text)
-    if m:
-        day       = int(m.group(1))
-        month_raw = m.group(2)
-        year_str  = m.group(3)
-        # Try full German month name (MONTH_MAP has "Januar"…"Dezember")
-        month = MONTH_MAP.get(month_raw.capitalize())
-        if not month:
-            abbr = {
-                'jan':1,'feb':2,'mär':3,'mar':3,'apr':4,'mai':5,'jun':6,
-                'jul':7,'aug':8,'sep':9,'okt':10,'nov':11,'dez':12,
-            }
-            month = abbr.get(month_raw.lower()[:3])
-        if month:
-            year = int(year_str) if year_str and year_str.isdigit() else datetime.now().year
+    for res in results:
+        t = res.get("teaser") or {}
+        headline = htmllib.unescape(t.get("headline") or "").replace("\xa0", " ").strip()
+        text = htmllib.unescape(t.get("text") or "").replace("\xa0", " ")
+        parts = [p.strip() for p in text.split("|")]
+        info = parts[0] if parts else ""
+        if not (OMU_RE.search(info) or OMU_RE.search(headline)):
+            continue
+        title = re.sub(r"\s*\*{2,}.*$", "", headline)              # "***Tickets ab …***"
+        title = re.sub(r"\s*\((?:Om[a-z]{0,2}U)\)\s*$", "", title, flags=re.I).strip()
+        showtimes = []
+        for s in t.get("schedulings") or []:
             try:
-                return datetime(year, month, day).strftime("%Y-%m-%d")
-            except ValueError:
-                pass
-    # Strategy 2: numeric "16.06.2026"
-    m2 = re.search(r'\b(\d{1,2})\.(\d{1,2})\.(20\d{2})\b', text)
-    if m2:
-        try:
-            return datetime(int(m2.group(3)), int(m2.group(2)), int(m2.group(1))).strftime("%Y-%m-%d")
-        except ValueError:
-            pass
-    return None
-
-
-def fetch_caligari_html() -> str:
-    """
-    Render caligari.wiesbaden.de with Playwright and return the full page HTML.
-    The page embeds an inet-mainz.de event-calendar widget that needs JS to load.
-    """
-    try:
-        from playwright.sync_api import sync_playwright
-    except ImportError:
-        print("  ⚠ playwright not installed – Caligari übersprungen")
-        return ""
-
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        try:
-            print(f"  → Navigiere zu {CALIGARI_WEBSITE}")
-            page.goto(CALIGARI_WEBSITE, wait_until="networkidle", timeout=45_000)
-
-            # The event calendar widget loads asynchronously; try multiple selectors
-            found = False
-            for selector in [
-                "text=OmU", "text=OmF",
-                ".sp-eventlist", ".eventlist", ".sp-content",
-                "[class*='event']", "[class*='cal-']",
-                "article",
-            ]:
-                try:
-                    page.wait_for_selector(selector, timeout=8_000)
-                    print(f"  ✓ Selector gefunden: {selector!r}")
-                    found = True
-                    break
-                except Exception:
-                    pass
-
-            if not found:
-                print("  ⚠ Kein Event-Selector gefunden – warte 5 s zusätzlich")
-                page.wait_for_timeout(5_000)
-
-            html    = page.content()
-            preview = page.inner_text("body")[:500].replace('\n', ' | ')
-            print(f"  ℹ HTML-Größe: {len(html)} Zeichen")
-            print(f"  ℹ Text-Preview: {preview}")
-
-        except Exception as exc:
-            print(f"  ⚠ Caligari Ladefehler: {exc}")
-            html = ""
-        finally:
-            browser.close()
-
-    return html
-
-
-def parse_caligari_website(html: str) -> list[dict]:
-    """
-    Parse caligari.wiesbaden.de (after JS rendering) for OmU events.
-    Two strategies: structured HTML element scan, then line-by-line text fallback.
-    """
-    if not html:
-        return []
-
-    soup   = BeautifulSoup(html, "html.parser")
-    today  = datetime.now().strftime("%Y-%m-%d")
-    cutoff = (datetime.now() + timedelta(days=90)).strftime("%Y-%m-%d")
-
-    # Remove chrome (nav/header/footer) to cut down noise
-    for tag in soup.find_all(["nav", "footer", "header"]):
-        tag.decompose()
-
-    movies_by_title: dict[str, list[dict]] = {}
-
-    # ── Strategy 1: look for structured event items ──────────────────────────
-    event_items: list = []
-    for selector in [
-        ".sp-eventlist-entry", ".eventlist-entry",
-        "[class*='eventlist']", "[class*='event-item']",
-        "[class*='veranstaltung']", "[class*='cal-entry']",
-        "article", "li",
-    ]:
-        candidates = soup.select(selector)
-        omu = [it for it in candidates
-               if "(OmU)" in it.get_text() or "(OmF)" in it.get_text()]
-        if omu:
-            event_items = omu
-            print(f"  ℹ Strategy 1: {len(omu)} OmU-Elemente via «{selector}»")
-            break
-
-    for item in event_items:
-        text = item.get_text("\n", strip=True)
-        title_line = next(
-            (l.strip() for l in text.split("\n") if "(OmU)" in l or "(OmF)" in l),
-            None,
-        )
-        if not title_line:
-            continue
-        title = re.sub(r'\s*\(OmU[^)]*\)\s*|\s*\(OmF[^)]*\)\s*', '',
-                       title_line, flags=re.IGNORECASE).strip("-– \t")
-        if not title or len(title) < 2:
-            continue
-
-        date_str = parse_caligari_date(text)
-        if not date_str or date_str < today or date_str > cutoff:
-            continue
-
-        time_m   = CAL_TIME_RE.search(text)
-        time_str = time_m.group(1) if time_m else ""
-
-        url = ""
-        for a in item.find_all("a", href=True):
-            href = a.get("href", "")
-            if any(kw in href.lower() for kw in
-                   ["ticket", "booking", "cinetixx", "kinoheld", "reservier", "kauf"]):
-                url = href if href.startswith("http") else "https://caligari.wiesbaden.de" + href
-                break
-
-        movies_by_title.setdefault(title, []).append(
-            {"time": time_str, "date": date_str, "url": url}
-        )
-
-    # ── Strategy 2: line-by-line text parsing ────────────────────────────────
-    if not movies_by_title:
-        print("  ℹ Strategy 2: zeilenweises Text-Parsing")
-        lines = [l.strip() for l in soup.get_text("\n").split("\n") if l.strip()]
-        for i, line in enumerate(lines):
-            if "(OmU)" not in line and "(OmF)" not in line:
+                dt = datetime.fromisoformat(s["start"]).astimezone(TZ)
+            except (KeyError, ValueError):
                 continue
-            title = re.sub(r'\s*\(OmU[^)]*\)\s*|\s*\(OmF[^)]*\)\s*', '',
-                           line, flags=re.IGNORECASE).strip("-– \t:|")
-            if not title or len(title) < 2:
-                continue
-            # Search a ±5-line window for date and time
-            window = lines[max(0, i - 5): i + 6]
-            date_str = None
-            for wl in window:
-                d = parse_caligari_date(wl)
-                if d and today <= d <= cutoff:
-                    date_str = d
-                    break
-            if not date_str:
-                continue
-            time_str = ""
-            for wl in window:
-                tm = CAL_TIME_RE.search(wl)
-                if tm:
-                    time_str = tm.group(1)
-                    break
-            movies_by_title.setdefault(title, []).append(
-                {"time": time_str, "date": date_str, "url": ""}
-            )
-
-    # ── Diagnostics ──────────────────────────────────────────────────────────
-    if not movies_by_title:
-        print("  ⚠ Keine OmU-Filme auf caligari.wiesbaden.de gefunden")
-        body = soup.get_text()
-        print(f"  ℹ '(OmU)' im Text vorhanden: {'(OmU)' in body or '(OmF)' in body}")
-        return []
-
-    print(f"  ℹ Gefundene Titel: {list(movies_by_title.keys())}")
-
-    movies = []
-    for title, showtimes in movies_by_title.items():
+            showtimes.append({
+                "date": dt.date().isoformat(), "time": dt.strftime("%H:%M"),
+                "url": clean_url((t.get("link") or {}).get("url") or "", CALIGARI_BASE),
+            })
         if not showtimes:
             continue
-        omdb = get_enrichment(title, None)
-        movies.append({
-            "title":       title,
-            "version":     "OmU",
-            "genres":      [],
-            "year":        None,
-            "runtime":     None,
-            "fsk":         None,
-            "poster":      omdb.get("poster_omdb", ""),
-            "imdb_rating": omdb.get("imdb_rating", ""),
-            "tmdb_rating": omdb.get("tmdb_rating", ""),
-            "tmdb_id":     omdb.get("tmdb_id", ""),
-            "imdb_id":     omdb.get("imdb_id", ""),
-            "plot":        omdb.get("plot", ""),
-            "director":    omdb.get("director", ""),
-            "actors":      omdb.get("actors", ""),
-            "cinemas": [{
-                "name":      CALIGARI_CINEMA,
-                "address":   CALIGARI_ADDR,
-                "city":      CALIGARI_CITY,
-                "showtimes": showtimes,
-            }],
-        })
+        year_m = re.search(r"\b(19\d{2}|20\d{2})\b", info)
+        fsk_m = re.search(r"FSK:\s*ab\s*(\d+)", info)
+        poster = ((t.get("asset") or {}).get("original") or {}).get("url") or ""
+        plot = " | ".join(parts[1:]).strip().rstrip("…").strip()
+        movies.append(new_movie(
+            title, "Wiesbaden", CALIGARI_CINEMA, CALIGARI_ADDRESS, showtimes,
+            year=year_m.group(1) if year_m else None, runtime=parse_runtime(info),
+            fsk=fsk_m.group(1) if fsk_m else None, poster=clean_url(poster), plot=plot))
     return movies
 
 
-# ── City scraper ──────────────────────────────────────────────────────────────
+def fetch_caligari(ref: date) -> list[dict]:
+    results, offset, total = [], 0, None
+    while total is None or offset < total:
+        r = requests.post(CALIGARI_URL, json=caligari_payload(offset),
+                          headers={**HEADERS, "Origin": CALIGARI_BASE,
+                                   "Referer": CALIGARI_BASE + "/programmuebersicht/aktuelles-programm"},
+                          timeout=30)
+        r.raise_for_status()
+        j = r.json()
+        if j.get("errors"):
+            raise StructureError(f"Caligari-Schnittstelle meldet Fehler: {j['errors']}")
+        se = j["data"]["searchEvents"]
+        total = se["total"]
+        batch = se["results"]
+        if not batch:
+            break
+        results += batch
+        offset += len(batch)
+        if offset > 1000:
+            break
+    if total and not results:
+        raise StructureError("Caligari: total > 0, aber keine Ergebnisse")
+    return parse_caligari(results, ref)
 
-def fetch_city(slug: str) -> str:
-    r = requests.get(BASE_URL, params={"stadt": slug}, headers=HEADERS, timeout=20)
-    r.raise_for_status()
-    return r.text
 
-def parse_city(html: str, city_name: str) -> list[dict]:
-    soup  = BeautifulSoup(html, "html.parser")
-    dates = extract_dates(soup)
-    print(f"  Dates: {dates}")
+# ── Quelle 3: Murnau-Filmtheater ──────────────────────────────────────────────
 
-    all_h2 = soup.find_all("h2")
-    movies: list[dict] = []
-
-    for idx, h2 in enumerate(all_h2):
-        title_text = h2.get_text(" ", strip=True)
-        if "(OmU)" not in title_text:
+def parse_murnau(html: str, ref: date) -> list[dict]:
+    soup = BeautifulSoup(html, "html.parser")
+    rows = soup.select(".views-row")
+    if not rows:
+        raise StructureError("Murnau: keine Programmzeilen gefunden")
+    cutoff = ref + timedelta(days=MURNAU_DAYS)
+    by_title: dict[str, dict] = {}
+    for row in rows:
+        date_el = row.select_one(".views-field-field-cinema-show-date")
+        time_el = row.select_one(".views-field-field-cinema-show-date-1")
+        title_el = row.select_one(".views-field-field-cinema-show-movie")
+        if not (date_el and time_el and title_el):
             continue
+        raw_title = " ".join(title_el.get_text(" ", strip=True).split())
+        vm = re.search(r"\(([^)]*)\)\s*$", raw_title)
+        if not vm or not OMU_RE.search(vm.group(1)):
+            continue
+        dm = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", date_el.get_text(strip=True))
+        t = norm_time(time_el.get_text(" ", strip=True))
+        if not dm or not t:
+            continue
+        d = date(int(dm.group(3)), int(dm.group(2)), int(dm.group(1)))
+        if d < ref or d > cutoff:
+            continue
+        title = prettify_caps(raw_title[:vm.start()].strip())
+        ticket = row.select_one(".views-field-field-dd-cinema-show-ticket a")
+        url = clean_url(ticket.get("href") or "", MURNAU_BASE) if ticket else ""
+        poster = ""
+        img = row.find("img")
+        if img:
+            poster = clean_url(img.get("src") or img.get("data-src") or "", MURNAU_BASE)
+        entry = by_title.setdefault(title, {"showtimes": [], "poster": poster})
+        entry["poster"] = entry["poster"] or poster
+        entry["showtimes"].append({"date": d.isoformat(), "time": t, "url": url})
+    return [new_movie(title, "Wiesbaden", MURNAU_CINEMA, MURNAU_ADDRESS, e["showtimes"], poster=e["poster"])
+            for title, e in by_title.items()]
 
-        next_h2 = all_h2[idx + 1] if idx + 1 < len(all_h2) else None
-        movie   = parse_film_block(h2, next_h2, dates, city_name)
-        if movie:
-            movies.append(movie)
 
+def fetch_murnau(ref: date) -> list[dict]:
+    r = requests.get(MURNAU_URL, headers=HEADERS, timeout=30)
+    r.raise_for_status()
+    return parse_murnau(r.text, ref)
+
+
+# ── Quelle 3b: CinéMayence Mainz (kommunales Kino, nicht bei allekinos.de) ───
+
+CINEMAYENCE_URL = "https://www.cinemayence.de/programm.html"
+CINEMAYENCE_BASE = "https://www.cinemayence.de/"
+CINEMAYENCE_CINEMA = "CinéMayence"
+CINEMAYENCE_ADDRESS = "Schillerstraße 11"
+CINEMAYENCE_BOOKING = "https://cinemayence.online/reservierung-online/"
+# "OmU", "OmeU" … oder ausgeschrieben "mit engl. UT" / "mit deutschen Untertiteln"
+SUBTITLE_RE = re.compile(r"mit\s+(?:dt\.|deutschen|engl\.|englischen)\s+(?:UT|Untertitel)", re.IGNORECASE)
+
+
+def parse_cinemayence(html, ref: date) -> list[dict]:
+    soup = BeautifulSoup(html, "html.parser")   # bytes → Zeichensatz aus <meta> (iso-8859-1)
+    blocks = soup.select("span.Filmdatum")
+    if not blocks:
+        # Kommt in Programmpausen vor (z. B. Weihnachten) – kein Fehler
+        print("    (CinéMayence: derzeit keine Termine auf der Programmseite)")
+        return []
+    movies = []
+    for dspan in blocks:
+        zspan = dspan.find_next("span", class_="Filmzeit")
+        title_el = dspan.find_next("div", class_="Filmtitel")
+        stab_el = dspan.find_next("div", class_="Stabtext")
+        nxt = dspan.find_next("span", class_="Filmdatum")
+        # Titel/Stabtext müssen zu diesem Termin gehören (vor dem nächsten Datum stehen)
+        if not title_el or (nxt is not None and title_el not in nxt.find_all_previous("div", class_="Filmtitel")):
+            continue
+        stab = stab_el.get_text(" ", strip=True) if stab_el else ""
+        if not (OMU_RE.search(stab) or SUBTITLE_RE.search(stab)):
+            continue
+        date_text = dspan.get_text(" ", strip=True)
+        nums = [(int(d), int(m)) for d, m in re.findall(r"(\d{1,2})\.(\d{1,2})\.", date_text)]
+        days = [resolve_year(d, m, ref) for d, m in nums]
+        days = [d for d in days if d]
+        if " bis " in date_text and len(days) == 2 and 0 <= (days[1] - days[0]).days <= 31:
+            days = [days[0] + timedelta(days=i) for i in range((days[1] - days[0]).days + 1)]
+        time_text = (zspan.get_text(" ", strip=True) if zspan else "") or \
+            re.sub(r"(\d{1,2})\.(\d{1,2})\.", " ", date_text)
+        times = [norm_time(t.replace(".", ":")) for t in re.findall(r"\d{1,2}[:.]\d{2}", time_text)]
+        times = [t for t in times if t]
+        if not days or not times:
+            continue
+        showtimes = [{"date": d.isoformat(), "time": t, "url": CINEMAYENCE_BOOKING}
+                     for d in days for t in times if d >= ref]
+        if not showtimes:
+            continue
+        poster = ""
+        pic = dspan.find_previous("span", class_="rightfloatBild")
+        if pic and pic.find_next("span", class_="Filmdatum") is dspan and pic.find("img"):
+            poster = clean_url(pic.find("img").get("src") or "", CINEMAYENCE_BASE.rstrip("/"))
+        year_m = re.search(r"\b(19\d{2}|20\d{2})\b", stab)
+        fsk_m = re.search(r"FSK:?\s*(?:ab\s*)?(\d+)", stab)
+        movies.append(new_movie(
+            title_el.get_text(" ", strip=True), "Mainz", CINEMAYENCE_CINEMA, CINEMAYENCE_ADDRESS, showtimes,
+            year=year_m.group(1) if year_m else None, runtime=parse_runtime(stab),
+            fsk=fsk_m.group(1) if fsk_m else None, poster=poster))
     return movies
 
-# ── Main ──────────────────────────────────────────────────────────────────────
 
-def main():
-    output = {"generated_at": datetime.now(timezone.utc).isoformat(), "cities": {}}
+def fetch_cinemayence(ref: date) -> list[dict]:
+    r = requests.get(CINEMAYENCE_URL, headers=HEADERS, timeout=30)
+    r.raise_for_status()
+    return parse_cinemayence(r.content, ref)
 
+
+# ── Quelle 4: Kinopolis, nächste Woche ────────────────────────────────────────
+
+KP_SECTION_COUNTS: dict[str, int] = {}
+
+
+def parse_kinopolis(html: str, cinema: str, city: str, ref: date) -> list[dict]:
+    soup = BeautifulSoup(html, "html.parser")
+    sections = soup.select("section.movie")
+    KP_SECTION_COUNTS[cinema] = len(sections)
+    movies = []
+    for sec in sections:
+        h2 = sec.find("h2")
+        if not h2:
+            continue
+        if not sec.select(".tech__omu"):
+            continue
+        raw = " ".join((h2.find("a") or h2).get_text(" ", strip=True).split())
+        title = raw.split(" / ")[0].strip()
+        title = re.sub(r"\s*\([a-zäöü]+\.\)", "", title).strip()   # "(türk.)", "(engl.)"
+
+        # Tages-Navigation: nur Einträge mit Datum (der letzte ist "» Weitere Spielzeiten")
+        navs = []
+        for n in sec.select(".prog-nav__link"):
+            d = parse_day_label(n.get_text(" ", strip=True), ref)
+            if d:
+                navs.append(d)
+        wrappers = sec.select(".prog-day__wrapper")
+        if len(navs) != len(wrappers):
+            raise StructureError(f"Kinopolis {cinema} / {title}: {len(navs)} Tage, {len(wrappers)} Spalten")
+
+        showtimes = []
+        for d, wr in zip(navs, wrappers):
+            for cont in wr.select(".prog2__cont"):
+                if not cont.select(".tech__omu"):
+                    continue
+                a = cont.select_one("a.prog2__time") or cont.find("a", href=re.compile(r"/vorstellung/"))
+                t = norm_time(a.get_text(strip=True)) if a else None
+                if t:
+                    showtimes.append({"date": d.isoformat(), "time": t,
+                                      "url": clean_url(a.get("href") or "", KP_BASE)})
+        if not showtimes:
+            continue
+        poster = ""
+        for img in sec.find_all("img"):
+            src = img.get("data-src") or img.get("src") or ""
+            if "plakate_" in src:
+                poster = clean_url(src, KP_BASE)
+                break
+        text = sec.get_text(" ", strip=True)
+        year_m = re.search(r"Produktionsjahr:\s*(\d{4})", text)
+        rt_m = re.search(r"Dauer:\s*(\d+)\s*Minuten", text)
+        fsk_m = re.search(r"FSK:\s*(?:ab\s*)?(\d+)", text)
+        movies.append(new_movie(
+            title, city, cinema, "", showtimes, year=year_m.group(1) if year_m else None,
+            runtime=int(rt_m.group(1)) if rt_m else None, fsk=fsk_m.group(1) if fsk_m else None,
+            poster=poster))
+    return movies
+
+
+def fetch_kinopolis(venue: dict, ref: date) -> list[dict]:
+    r = requests.get(f"{KP_BASE}/{venue['code']}/programm/woche-2", headers=HEADERS, timeout=30)
+    r.raise_for_status()
+    return parse_kinopolis(r.text, venue["cinema"], venue["city"], ref)
+
+
+# ── Absicherung: Cache je Quelle ──────────────────────────────────────────────
+
+def cache_path(name: str) -> Path:
+    return CACHE_DIR / (re.sub(r"[^A-Za-z0-9_-]+", "_", name) + ".json")
+
+
+def load_cache(name: str) -> list[dict] | None:
+    p = cache_path(name)
+    if not p.exists():
+        return None
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))["movies"]
+    except Exception:
+        return None
+
+
+def save_cache(name: str, movies: list[dict]) -> None:
+    CACHE_DIR.mkdir(exist_ok=True)
+    cache_path(name).write_text(json.dumps(
+        {"saved_at": datetime.now(timezone.utc).isoformat(), "movies": movies},
+        ensure_ascii=False), encoding="utf-8")
+
+
+def run_source(name: str, fn, warnings: list[str], status: dict, check_drop: bool = True) -> list[dict]:
+    """Quelle abrufen. Bei Fehler oder verdächtig wenigen Filmen: letztes gutes Ergebnis."""
+    cached = load_cache(name)
+    try:
+        movies = fn()
+    except Exception as exc:
+        msg = f"{name}: Fehler – {type(exc).__name__}: {exc}"
+        print("  ✗", msg)
+        warnings.append(msg)
+        status[name] = {"ok": False, "count": len(cached or []), "from_cache": cached is not None}
+        return cached or []
+
+    n_new = len({norm_key(m["title"]) for m in movies})
+    n_old = len({norm_key(m["title"]) for m in (cached or [])})
+    if check_drop and cached and n_old >= MIN_FOR_DROP_CHECK and n_new < n_old * DROP_RATIO:
+        msg = f"{name}: nur {n_new} Filme statt bisher {n_old} – verwende letzte gute Daten"
+        print("  ⚠", msg)
+        warnings.append(msg)
+        status[name] = {"ok": False, "count": n_old, "from_cache": True}
+        return cached
+
+    print(f"  ✓ {name}: {n_new} OmU-Filme")
+    save_cache(name, movies)
+    status[name] = {"ok": True, "count": n_new, "from_cache": False}
+    return movies
+
+
+# ── Zusammenführen ────────────────────────────────────────────────────────────
+
+def merge_all(entries: list[dict], ref: date) -> dict[str, list[dict]]:
+    """Gleiche Filme (auch mit leicht anderem Titel) je Stadt zusammenführen,
+    Kinos nach Namen zusammenführen, doppelte Zeiten entfernen, Vergangenes weglassen."""
+    canonical: dict[str, str] = {}
+    cities: dict[str, dict[str, dict]] = {}
+    today = ref.isoformat()
+
+    for m in entries:
+        key = norm_key(m["title"])
+        if not key:
+            continue
+        canonical.setdefault(key, m["title"])
+        city_movies = cities.setdefault(m["city"], {})
+        if key not in city_movies:
+            city_movies[key] = {k: v for k, v in m.items() if k not in ("city", "cinemas")}
+            city_movies[key]["title"] = canonical[key]
+            city_movies[key]["cinemas"] = []
+        target = city_movies[key]
+        for field in ("year", "runtime", "fsk", "poster", "plot"):
+            if not target.get(field) and m.get(field):
+                target[field] = m[field]
+        for g in m.get("genres") or []:
+            if g not in target["genres"]:
+                target["genres"].append(g)
+        for cin in m["cinemas"]:
+            tc = next((c for c in target["cinemas"] if c["name"].lower() == cin["name"].lower()), None)
+            if tc is None:
+                tc = {"name": cin["name"], "address": cin.get("address", ""), "city": cin["city"], "showtimes": []}
+                target["cinemas"].append(tc)
+            if not tc["address"] and cin.get("address"):
+                tc["address"] = cin["address"]
+            idx = {(s["date"], s["time"]): s for s in tc["showtimes"]}
+            for s in cin["showtimes"]:
+                if s["date"] < today:
+                    continue
+                k = (s["date"], s["time"])
+                if k not in idx:
+                    idx[k] = dict(s)
+                    tc["showtimes"].append(idx[k])
+                elif s.get("url") and not idx[k].get("url"):
+                    idx[k]["url"] = s["url"]
+
+    out = {}
+    for city, movies in cities.items():
+        lst = []
+        for mv in movies.values():
+            mv["cinemas"] = [c for c in mv["cinemas"] if c["showtimes"]]
+            for c in mv["cinemas"]:
+                c["showtimes"].sort(key=lambda s: (s["date"], s["time"]))
+            if mv["cinemas"]:
+                lst.append(mv)
+        lst.sort(key=lambda mv: min(s["date"] + s["time"] for c in mv["cinemas"] for s in c["showtimes"]))
+        out[city] = lst
+    return out
+
+
+def enrich(movies_by_city: dict[str, list[dict]]) -> None:
+    done: dict[str, dict] = {}
+    for movies in movies_by_city.values():
+        for mv in movies:
+            key = norm_key(mv["title"])
+            if key not in done:
+                try:
+                    done[key] = get_enrichment(mv["title"], mv.get("year"))
+                except Exception as exc:
+                    print(f"  (Anreicherung {mv['title']} fehlgeschlagen: {exc})")
+                    done[key] = {}
+            e = done[key]
+            mv["version"] = "OmU"
+            mv["poster"] = mv.get("poster") or e.get("poster_omdb", "") or manual_poster(mv["title"])
+            mv["plot"] = e.get("plot") or mv.get("plot", "")
+            for f in ("imdb_rating", "tmdb_rating", "tmdb_id", "imdb_id", "director", "actors"):
+                mv[f] = e.get(f, "")
+
+
+# ── Hauptprogramm ─────────────────────────────────────────────────────────────
+
+def main() -> int:
+    ref = today_local()
+    warnings: list[str] = []
+    status: dict = {}
+    entries: list[dict] = []
+
+    print("=== allekinos.de ===")
     for cfg in CITIES:
-        name, slug = cfg["name"], cfg["slug"]
-        print(f"\nFetching {name}…")
-        try:
-            html   = fetch_city(slug)
-            movies = parse_city(html, name)
-            print(f"  → {len(movies)} OmU-Film(e)")
-            output["cities"][name] = {"optional": cfg["optional"], "movies": movies}
-        except Exception as exc:
-            print(f"  ✗ Fehler: {exc}")
-            output["cities"][name] = {"optional": cfg["optional"], "movies": [], "error": str(exc)}
+        entries += run_source(f"allekinos-{cfg['name']}", lambda cfg=cfg: fetch_allekinos(cfg, ref),
+                              warnings, status)
 
-    # ── Kinopolis supplemental scraping (woche-2 = next week) ────────────────────
-    print("\n=== Kinopolis – nächste Woche (woche-2) ===")
-    for venue in KINOPOLIS_VENUES:
-        code      = venue["code"]
-        cinema    = venue["cinema"]
-        city_name = venue["city"]
-        optional  = venue["optional"]
-        print(f"\n  {cinema} ({code}/woche-2)…")
-        try:
-            html      = fetch_kinopolis(code, 2)
-            kp_movies = parse_kinopolis_page(html, cinema, city_name)
-            print(f"    → {len(kp_movies)} OmU-Film(e)")
-            merge_kinopolis(output, kp_movies, city_name, optional)
-        except Exception as exc:
-            print(f"    ✗ Fehler: {exc}")
+    print("=== Caligari FilmBühne ===")
+    entries += run_source("caligari", lambda: fetch_caligari(ref), warnings, status)
 
-    # ── Murnau-Filmtheater ────────────────────────────────────────────────────
-    print("\n=== Murnau-Filmtheater (Wiesbaden) ===")
-    try:
-        murnau_movies = fetch_parse_murnau()
-        print(f"  → {len(murnau_movies)} OmU-Film(e)")
-        merge_kinopolis(output, murnau_movies, MURNAU_CITY, optional=False)
-    except Exception as exc:
-        print(f"  ✗ Fehler: {exc}")
+    print("=== Murnau-Filmtheater ===")
+    entries += run_source("murnau", lambda: fetch_murnau(ref), warnings, status)
 
-    # ── Caligari FilmBühne (caligari.wiesbaden.de → Playwright, allekinos.de fallback) ──
-    # Targets the official Caligari website which lists all events for 365 days.
-    # If Playwright returns films, drop the (often date-imprecise) allekinos.de entries.
-    # If it returns nothing, keep allekinos.de data as fallback.
-    print("\n=== Caligari FilmBühne (caligari.wiesbaden.de) ===")
-    caligari_movies = []
-    try:
-        caligari_html   = fetch_caligari_html()
-        caligari_movies = parse_caligari_website(caligari_html)
-        print(f"  → {len(caligari_movies)} OmU-Film(e) von caligari.wiesbaden.de")
-    except Exception as exc:
-        print(f"  ✗ Caligari-Fehler: {exc}")
+    print("=== CinéMayence Mainz ===")
+    # Programm hat Pausen → kein Mengen-Check
+    entries += run_source("cinemayence", lambda: fetch_cinemayence(ref), warnings, status, check_drop=False)
 
-    if caligari_movies:
-        # Remove unreliable allekinos.de Caligari entries
-        if CALIGARI_CITY in output["cities"]:
-            for movie in output["cities"][CALIGARI_CITY]["movies"]:
-                movie["cinemas"] = [
-                    c for c in movie["cinemas"]
-                    if "Caligari" not in c["name"]
-                ]
-            output["cities"][CALIGARI_CITY]["movies"] = [
-                m for m in output["cities"][CALIGARI_CITY]["movies"] if m["cinemas"]
-            ]
-        merge_kinopolis(output, caligari_movies, CALIGARI_CITY, optional=False)
-    else:
-        # Keep allekinos.de Caligari data as fallback (dates may be imprecise)
-        print("  ⚠ Keine Caligari-Filme gefunden – allekinos.de-Daten als Fallback behalten")
+    print("=== Kinopolis (nächste Woche) ===")
+    for v in KINOPOLIS_VENUES:
+        # Nächste Woche ist anfangs oft leer → kein Mengen-Check, nur bei Fehlern Cache
+        entries += run_source(f"kinopolis-{v['code']}", lambda v=v: fetch_kinopolis(v, ref),
+                              warnings, status, check_drop=False)
+    if KP_SECTION_COUNTS and not any(KP_SECTION_COUNTS.values()):
+        warnings.append("Kinopolis: auf keiner der 4 Seiten wurden Filme gefunden – Seitenaufbau geändert?")
 
-    # Safety check
-    raw = json.dumps(output, ensure_ascii=False)
-    size_mb = len(raw) / 1_000_000
-    print(f"\nOutput: {size_mb:.2f} MB")
-    if size_mb > MAX_JSON_MB:
-        print(f"FEHLER: Output zu groß ({size_mb:.1f} MB > {MAX_JSON_MB} MB), breche ab.")
-        raise SystemExit(1)
+    merged = merge_all(entries, ref)
+    print("=== Anreicherung (TMDb/OMDb) ===")
+    enrich(merged)
 
-    with open("data.json", "w", encoding="utf-8") as f:
-        f.write(raw)
+    output = {
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "warnings": warnings,
+        "sources": status,
+        "cities": {},
+    }
+    for cfg in CITIES:
+        output["cities"][cfg["name"]] = {"optional": cfg["optional"], "movies": merged.get(cfg["name"], [])}
+
+    raw = json.dumps(output, ensure_ascii=False, indent=1)
+    if len(raw) / 1e6 > MAX_JSON_MB:
+        print("FEHLER: Output zu groß, data.json wird nicht überschrieben.")
+        return 1
+    Path("data.json").write_text(raw, encoding="utf-8")
 
     total = sum(len(c["movies"]) for c in output["cities"].values())
-    print(f"✓ data.json gespeichert ({total} OmU-Filme, {size_mb:.2f} MB)")
+    print(f"\n✓ data.json gespeichert: {total} Film-Einträge")
+    for city, c in output["cities"].items():
+        print(f"   {city}: {len(c['movies'])}")
+    if warnings:
+        print("\n⚠ Warnungen:")
+        for w in warnings:
+            print("   -", w)
+    return 0
+
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
