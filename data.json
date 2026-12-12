@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:12:20.668939+00:00",
+ "generated_at": "2026-12-12T12:21:32.182535+00:00",
  "warnings": [],
  "sources": {
   "allekinos-Wiesbaden": {
@@ -30,11 +30,6 @@
   "allekinos-Sulzbach (Taunus)": {
    "ok": true,
    "count": 3,
-   "from_cache": false
-  },
-  "allekinos-Bad Soden am Taunus": {
-   "ok": true,
-   "count": 1,
    "from_cache": false
   },
   "allekinos-Hofheim am Taunus": {
@@ -2657,43 +2652,6 @@
      "imdb_id": "tt39150157",
      "director": "Ismail Fidan",
      "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
-    }
-   ]
-  },
-  "Bad Soden am Taunus": {
-   "optional": true,
-   "movies": [
-    {
-     "title": "La Bola Negra",
-     "genres": [
-      "Drama"
-     ],
-     "year": "2026",
-     "runtime": 160,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000024810.jpg",
-     "plot": "Drei Leben, drei miteinander verwobene Schicksale, ein gemeinsames Erbe: Die Jahre 1932, 1937 und 2017 umspannend, erzählt LA BOLA NEGRA eine Geschichte von Begehren, Schmerz und der Sehnsucht von Sebastián, Rafael und Alberto, deren Lebenswege untrennbar miteinander verbunden sind. Inspiriert von einem der letzten, unvollendeten Werke Federico García Lorcas, spannt der Film einen Bogen von der Vorkriegszeit Spaniens bis in die Gegenwart.",
-     "cinemas": [
-      {
-       "name": "CasaBlanca Art House",
-       "address": "Zum Quellenpark 2",
-       "city": "Bad Soden am Taunus",
-       "showtimes": [
-        {
-         "date": "2026-12-14",
-         "time": "20:00",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2378067032&showId=3677265566&bgswitch=false&resize=false"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.0",
-     "tmdb_rating": "7.8",
-     "tmdb_id": "1422041",
-     "imdb_id": "tt35511966",
-     "director": "Javier Ambrossi, Javier Calvo",
-     "actors": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes"
     }
    ]
   },
