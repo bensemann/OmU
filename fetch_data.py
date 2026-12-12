@@ -43,7 +43,6 @@ TZ = ZoneInfo("Europe/Berlin")
 CITIES = [
     {"name": "Wiesbaden",         "slug": "Wiesbaden",         "optional": False},
     {"name": "Mainz",             "slug": "Mainz",             "optional": False},
-    {"name": "Geisenheim",        "slug": "Geisenheim",        "optional": False},
     {"name": "Frankfurt am Main", "slug": "Frankfurt am Main", "optional": True},
     {"name": "Darmstadt",         "slug": "Darmstadt",         "optional": True},
     {"name": "Sulzbach (Taunus)", "slug": "Sulzbach (Taunus)", "optional": True},
