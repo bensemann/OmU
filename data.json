@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:38:31.549862+00:00",
+ "generated_at": "2026-12-12T12:52:26.807923+00:00",
  "warnings": [],
  "sources": {
   "allekinos-Wiesbaden": {
@@ -10,11 +10,6 @@
   "allekinos-Mainz": {
    "ok": true,
    "count": 10,
-   "from_cache": false
-  },
-  "allekinos-Geisenheim": {
-   "ok": true,
-   "count": 0,
    "from_cache": false
   },
   "allekinos-Frankfurt am Main": {
@@ -1353,10 +1348,6 @@
      "actors": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes"
     }
    ]
-  },
-  "Geisenheim": {
-   "optional": false,
-   "movies": []
   },
   "Frankfurt am Main": {
    "optional": true,
