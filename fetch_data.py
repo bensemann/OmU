@@ -48,7 +48,6 @@ CITIES = [
     {"name": "Darmstadt",         "slug": "Darmstadt",         "optional": True},
     {"name": "Sulzbach (Taunus)", "slug": "Sulzbach (Taunus)", "optional": True},
     # Umland mit gelegentlichen OmU-Vorstellungen (in der App standardmäßig ausgeblendet)
-    {"name": "Bad Soden am Taunus", "slug": "Bad Soden am Taunus", "optional": True},
     {"name": "Hofheim am Taunus",   "slug": "Hofheim am Taunus",   "optional": True},
 ]
 CITY_OPTIONAL = {c["name"]: c["optional"] for c in CITIES}
