@@ -1,30 +1,57 @@
 name: Update OmU data
+
 on:
   schedule:
-    - cron: '0 8 * * *'
-  workflow_dispatch:
+    # Täglich 06:07 UTC (= 07:07 Winter / 08:07 Sommer). Nicht zur vollen Stunde,
+    # weil GitHub Läufe um :00 oft verspätet startet oder ganz auslässt.
+    - cron: '7 6 * * *'
+    # Freitags zusätzlich 16:07 UTC – dann stehen die Programme der nächsten Woche
+    - cron: '7 16 * * 5'
+  workflow_dispatch:   # "Run workflow"-Knopf
+
 permissions:
   contents: write
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
 jobs:
   scrape:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
       - name: Install dependencies
-        run: pip install requests beautifulsoup4
+        run: pip install requests beautifulsoup4 pytest
+
+      # Prüft das Skript mit gespeicherten Seitenausschnitten. Schlägt das fehl,
+      # wird nichts überschrieben.
+      - name: Selbsttest
+        run: python -m pytest tests -q
+
       - name: Run scraper
         env:
+          OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: python fetch_data.py
-      - name: Commit and push
+
+      - name: Commit & push data.json
         run: |
-          git config user.name bot
-          git config user.email bot@noreply.github.com
-          git add data.json
-          git diff --cached --quiet || git commit -m 'update data'
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data.json cache
+          git diff --cached --quiet || git commit -m "chore: update data.json [skip ci]"
           git push
+
+      # Hatte eine Quelle Probleme, wird der Lauf rot → GitHub schickt eine Mail.
+      # Die App zeigt trotzdem die letzten guten Daten dieser Quelle.
+      - name: Warnungen prüfen
+        run: |
+          python - <<'EOF'
+          import json, sys
+          w = json.load(open("data.json")).get("warnings", [])
+          for x in w:
+              print("::warning::" + x)
+          sys.exit(1 if w else 0)
+          EOF
