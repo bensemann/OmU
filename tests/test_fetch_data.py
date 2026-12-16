@@ -197,16 +197,43 @@ def test_fehler_nutzt_cache(tmp_path=None):
                 for i in range(6)]
         w, st = [], {}
         assert len(fd.run_source("x", lambda: good, w, st)) == 6 and not w
-        # Fehler → Cache
         def boom():
             raise RuntimeError("Seite nicht erreichbar")
+        # 1. Fehler → Cache, aber noch keine Warnung (kein roter Lauf)
+        assert len(fd.run_source("x", boom, w, st)) == 6 and w == []
+        # 2. Fehler in Folge → Warnung
         assert len(fd.run_source("x", boom, w, st)) == 6 and len(w) == 1
-        # plötzlich 0 Filme → Cache
-        assert len(fd.run_source("x", lambda: [], w, st)) == 6 and len(w) == 2
-        # Kinopolis (ohne Mengen-Check): 0 Filme ist ok
-        assert fd.run_source("y", lambda: [], w, st, check_drop=False) == [] and len(w) == 2
+        # Erfolg setzt den Zähler zurück
+        fd.run_source("x", lambda: good, w, st)
+        w.clear()
+        assert len(fd.run_source("x", boom, w, st)) == 6 and w == []
+        # plötzlich 0 Filme zählt auch als Fehlschlag
+        assert len(fd.run_source("x", lambda: [], w, st)) == 6 and len(w) == 1
+        # Kinopolis/CinéMayence (ohne Mengen-Check): 0 Filme ist ok
+        w.clear()
+        assert fd.run_source("y", lambda: [], w, st, check_drop=False) == [] and not w
     finally:
         os.chdir(old)
+
+
+def test_http_wiederholt_bei_aussetzer():
+    import requests
+    calls = []
+    class Resp:
+        status_code = 200
+        def raise_for_status(self): pass
+    def fake(method, url, **kw):
+        calls.append(url)
+        if len(calls) < 3:
+            raise requests.exceptions.SSLError("tlsv1 alert internal error")
+        return Resp()
+    orig, waits = fd.requests.request, fd.RETRY_WAITS
+    fd.requests.request, fd.RETRY_WAITS = fake, (0, 0)
+    try:
+        assert isinstance(fd.http("GET", "https://www.cinemayence.de/programm.html"), Resp)
+        assert len(calls) == 3
+    finally:
+        fd.requests.request, fd.RETRY_WAITS = orig, waits
 
 
 if __name__ == "__main__":

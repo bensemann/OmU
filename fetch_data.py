@@ -28,6 +28,7 @@ import json
 import os
 import re
 import sys
+import time
 import unicodedata
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -466,6 +467,33 @@ def new_movie(title, city, cinema, address, showtimes, **meta) -> dict:
     }
 
 
+# ── HTTP mit Wiederholung ─────────────────────────────────────────────────────
+# Kurze Aussetzer (Zeitüberschreitung, SSL-Fehler, 5xx) sind bei kleinen Kinoseiten
+# häufig. Darum jeden Abruf bis zu 3-mal versuchen, mit Pause dazwischen.
+
+RETRY_WAITS = (5, 20)
+
+
+def http(method: str, url: str, **kw) -> requests.Response:
+    kw.setdefault("timeout", 30)
+    kw.setdefault("headers", HEADERS)
+    last = None
+    for attempt in range(len(RETRY_WAITS) + 1):
+        try:
+            r = requests.request(method, url, **kw)
+            r.raise_for_status()
+            return r
+        except requests.RequestException as exc:
+            last = exc
+            status = getattr(getattr(exc, "response", None), "status_code", None)
+            if status is not None and 400 <= status < 500 and status != 429:
+                raise           # 404 & Co.: Wiederholen bringt nichts
+            if attempt < len(RETRY_WAITS):
+                print(f"    … {url[:60]}: {type(exc).__name__}, neuer Versuch in {RETRY_WAITS[attempt]} s")
+                time.sleep(RETRY_WAITS[attempt])
+    raise last
+
+
 # ── Quelle 1: allekinos.de ────────────────────────────────────────────────────
 
 def parse_allekinos(html: str, city: str, ref: date) -> list[dict]:
@@ -556,8 +584,7 @@ def parse_allekinos(html: str, city: str, ref: date) -> list[dict]:
 
 
 def fetch_allekinos(city_cfg: dict, ref: date) -> list[dict]:
-    r = requests.get(ALLEKINOS_URL, params={"stadt": city_cfg["slug"]}, headers=HEADERS, timeout=30)
-    r.raise_for_status()
+    r = http("GET", ALLEKINOS_URL, params={"stadt": city_cfg["slug"]})
     return parse_allekinos(r.text, city_cfg["name"], ref)
 
 
@@ -635,7 +662,7 @@ def parse_caligari(results: list[dict], ref: date) -> list[dict]:
 def fetch_caligari(ref: date) -> list[dict]:
     results, offset, total = [], 0, None
     while total is None or offset < total:
-        r = requests.post(CALIGARI_URL, json=caligari_payload(offset),
+        r = http("POST", CALIGARI_URL, json=caligari_payload(offset),
                           headers={**HEADERS, "Origin": CALIGARI_BASE,
                                    "Referer": CALIGARI_BASE + "/programmuebersicht/aktuelles-programm"},
                           timeout=30)
@@ -698,8 +725,7 @@ def parse_murnau(html: str, ref: date) -> list[dict]:
 
 
 def fetch_murnau(ref: date) -> list[dict]:
-    r = requests.get(MURNAU_URL, headers=HEADERS, timeout=30)
-    r.raise_for_status()
+    r = http("GET", MURNAU_URL)
     return parse_murnau(r.text, ref)
 
 
@@ -763,8 +789,7 @@ def parse_cinemayence(html, ref: date) -> list[dict]:
 
 
 def fetch_cinemayence(ref: date) -> list[dict]:
-    r = requests.get(CINEMAYENCE_URL, headers=HEADERS, timeout=30)
-    r.raise_for_status()
+    r = http("GET", CINEMAYENCE_URL)
     return parse_cinemayence(r.content, ref)
 
 
@@ -828,8 +853,7 @@ def parse_kinopolis(html: str, cinema: str, city: str, ref: date) -> list[dict]:
 
 
 def fetch_kinopolis(venue: dict, ref: date) -> list[dict]:
-    r = requests.get(f"{KP_BASE}/{venue['code']}/programm/woche-2", headers=HEADERS, timeout=30)
-    r.raise_for_status()
+    r = http("GET", f"{KP_BASE}/{venue['code']}/programm/woche-2")
     return parse_kinopolis(r.text, venue["cinema"], venue["city"], ref)
 
 
@@ -856,29 +880,56 @@ def save_cache(name: str, movies: list[dict]) -> None:
         ensure_ascii=False), encoding="utf-8")
 
 
+FAIL_FILE = "_fehlschlaege.json"
+WARN_AFTER_FAILS = 2   # erst beim 2. Fehlschlag in Folge warnen (rot + Mail)
+
+
+def _load_fails() -> dict:
+    try:
+        return json.loads((CACHE_DIR / FAIL_FILE).read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def _save_fails(fails: dict) -> None:
+    CACHE_DIR.mkdir(exist_ok=True)
+    (CACHE_DIR / FAIL_FILE).write_text(json.dumps(fails, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def run_source(name: str, fn, warnings: list[str], status: dict, check_drop: bool = True) -> list[dict]:
-    """Quelle abrufen. Bei Fehler oder verdächtig wenigen Filmen: letztes gutes Ergebnis."""
+    """Quelle abrufen. Bei Fehler oder verdächtig wenigen Filmen: letztes gutes Ergebnis.
+    Eine Warnung (→ roter Lauf, Mail) gibt es erst, wenn die Quelle mehrmals hintereinander
+    Probleme hat – ein einzelner Aussetzer wird still mit dem Cache überbrückt."""
     cached = load_cache(name)
+    fails = _load_fails()
+
+    def failed(msg: str, result: list[dict]) -> list[dict]:
+        n = fails.get(name, 0) + 1
+        fails[name] = n
+        _save_fails(fails)
+        if n >= WARN_AFTER_FAILS:
+            print("  ✗", msg, f"({n}. Mal in Folge)")
+            warnings.append(f"{msg} ({n}. Mal in Folge)")
+        else:
+            print("  ·", msg, "(1. Mal – noch keine Warnung, letzte gute Daten werden genutzt)")
+        status[name] = {"ok": False, "count": len({norm_key(m['title']) for m in result}),
+                        "from_cache": cached is not None, "fails_in_row": n}
+        return result
+
     try:
         movies = fn()
     except Exception as exc:
-        msg = f"{name}: Fehler – {type(exc).__name__}: {exc}"
-        print("  ✗", msg)
-        warnings.append(msg)
-        status[name] = {"ok": False, "count": len(cached or []), "from_cache": cached is not None}
-        return cached or []
+        return failed(f"{name}: Fehler – {type(exc).__name__}: {str(exc)[:200]}", cached or [])
 
     n_new = len({norm_key(m["title"]) for m in movies})
     n_old = len({norm_key(m["title"]) for m in (cached or [])})
     if check_drop and cached and n_old >= MIN_FOR_DROP_CHECK and n_new < n_old * DROP_RATIO:
-        msg = f"{name}: nur {n_new} Filme statt bisher {n_old} – verwende letzte gute Daten"
-        print("  ⚠", msg)
-        warnings.append(msg)
-        status[name] = {"ok": False, "count": n_old, "from_cache": True}
-        return cached
+        return failed(f"{name}: nur {n_new} Filme statt bisher {n_old} – verwende letzte gute Daten", cached)
 
     print(f"  ✓ {name}: {n_new} OmU-Filme")
     save_cache(name, movies)
+    if fails.pop(name, None) is not None:
+        _save_fails(fails)
     status[name] = {"ok": True, "count": n_new, "from_cache": False}
     return movies
 
