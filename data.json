@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:59:32.603185+00:00",
+ "generated_at": "2026-12-16T18:58:00.614595+00:00",
  "warnings": [],
  "sources": {
   "allekinos-Wiesbaden": {
@@ -14,7 +14,7 @@
   },
   "allekinos-Frankfurt am Main": {
    "ok": true,
-   "count": 22,
+   "count": 21,
    "from_cache": false
   },
   "allekinos-Darmstadt": {
@@ -103,6 +103,39 @@
      "actors": "Koji Yakusho, Tokio Emoto, Arisa Nakano, Aoi Yamada"
     },
     {
+     "title": "Chopin - Eine Sonate in Paris",
+     "genres": [
+      "Drama",
+      "Musik"
+     ],
+     "year": "2025",
+     "runtime": 134,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/1000004500.jpg",
+     "plot": "Paris, 1835. Europa ist in Aufruhr. Frédéric Chopin, 25, ist der Star der Stadt: In Salons gefeiert und vom König verehrt, gilt er als Genie, das mit sensibler Virtuosität mehr bewegt als andere mit donnerndem Pathos. Doch hinter dem Glanz liegen Schatten: Seine Gesundheit ist fragil, und seine kühne, poetische Musik verrät eine Schwermut, genährt von der Sehnsucht nach der polnischen Heimat. Chopin verliebt sich in die Schriftstellerin George Sand, eine unkonventionelle, scharfzüngige und furchtlose Stimme ihrer Zeit. Mit ihr erlebt er kreative Höhenflüge und schmerzhafte Krisen. Je schwächer sein Körper wird, desto entschlossener wird sein musikalischer Wille. In den späten Nocturnes und Klaviersonaten bündelt er alles, was ihn ausmacht: Sehnsucht, Stolz, Verletzlichkeit und eine künstlerische Freiheit, die ihrer Zeit weit voraus ist.",
+     "cinemas": [
+      {
+       "name": "Caligari FilmBühne Wiesbaden",
+       "address": "Markplatz 9",
+       "city": "Wiesbaden",
+       "showtimes": [
+        {
+         "date": "2026-12-17",
+         "time": "17:30",
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2079319745&showId=3679738982&bgswitch=false&resize=false"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "6.4",
+     "tmdb_rating": "6.6",
+     "tmdb_id": "1299799",
+     "imdb_id": "tt33305572",
+     "director": "Michał Kwieciński",
+     "actors": "Eryk Kulm, Joséphine de la Baume, Victor Meutelet, Lambert Wilson"
+    },
+    {
      "title": "You Can See Everything",
      "genres": [
       "Dokumentation"
@@ -118,11 +151,6 @@
        "address": "Moritzstrasse 6",
        "city": "Wiesbaden",
        "showtimes": [
-        {
-         "date": "2026-12-16",
-         "time": "19:00",
-         "url": "https://tickets.cineplex.de/checkout/344/AD2A3000023DPIEDDD"
-        },
         {
          "date": "2026-12-17",
          "time": "19:00",
@@ -185,39 +213,6 @@
      "imdb_id": "tt45368240",
      "director": "Nathan Fielder, Lance Oppenheim",
      "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
-    },
-    {
-     "title": "Chopin - Eine Sonate in Paris",
-     "genres": [
-      "Drama",
-      "Musik"
-     ],
-     "year": "2025",
-     "runtime": 134,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000004500.jpg",
-     "plot": "Paris, 1835. Europa ist in Aufruhr. Frédéric Chopin, 25, ist der Star der Stadt: In Salons gefeiert und vom König verehrt, gilt er als Genie, das mit sensibler Virtuosität mehr bewegt als andere mit donnerndem Pathos. Doch hinter dem Glanz liegen Schatten: Seine Gesundheit ist fragil, und seine kühne, poetische Musik verrät eine Schwermut, genährt von der Sehnsucht nach der polnischen Heimat. Chopin verliebt sich in die Schriftstellerin George Sand, eine unkonventionelle, scharfzüngige und furchtlose Stimme ihrer Zeit. Mit ihr erlebt er kreative Höhenflüge und schmerzhafte Krisen. Je schwächer sein Körper wird, desto entschlossener wird sein musikalischer Wille. In den späten Nocturnes und Klaviersonaten bündelt er alles, was ihn ausmacht: Sehnsucht, Stolz, Verletzlichkeit und eine künstlerische Freiheit, die ihrer Zeit weit voraus ist.",
-     "cinemas": [
-      {
-       "name": "Caligari FilmBühne Wiesbaden",
-       "address": "Markplatz 9",
-       "city": "Wiesbaden",
-       "showtimes": [
-        {
-         "date": "2026-12-17",
-         "time": "17:30",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2079319745&showId=3679738982&bgswitch=false&resize=false"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "6.4",
-     "tmdb_rating": "6.6",
-     "tmdb_id": "1299799",
-     "imdb_id": "tt33305572",
-     "director": "Michał Kwieciński",
-     "actors": "Eryk Kulm, Joséphine de la Baume, Victor Meutelet, Lambert Wilson"
     },
     {
      "title": "Ein Talent Fürs Morden (A Talent For Murder)",
@@ -1294,38 +1289,6 @@
   "Frankfurt am Main": {
    "optional": true,
    "movies": [
-    {
-     "title": "Der Fremde",
-     "genres": [
-      "Drama"
-     ],
-     "year": "2025",
-     "runtime": 123,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000019380.jpg",
-     "plot": "Wenn die Schönen tanzen und die Bollywood-Boys singen, ist Rakeeb in seinem Element: Mit zehn Jahren steht er hinter dem Filmprojektor des alten Kinos in einem Vorort von Dakar und spricht die entscheidenen Dialoge routiniert mit",
-     "cinemas": [
-      {
-       "name": "Kino im DFF (Filmmuseum)",
-       "address": "Schaumainkai 41",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-16",
-         "time": "18:00",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3700248534&bgswitch=false&resize=false"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "",
-     "tmdb_id": "1531110",
-     "imdb_id": "tt0189532",
-     "director": "Shaheen Dill-Riaz",
-     "actors": "Günther Grabbert, Harry Hindemith, Günther Simon"
-    },
     {
      "title": "Avengers 5: Doomsday",
      "genres": [
@@ -2811,11 +2774,6 @@
        "address": "Main-Taunus-Zentrum",
        "city": "Sulzbach (Taunus)",
        "showtimes": [
-        {
-         "date": "2026-12-16",
-         "time": "18:00",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/2D285000023SXHKWMD"
-        },
         {
          "date": "2026-12-18",
          "time": "14:50",
