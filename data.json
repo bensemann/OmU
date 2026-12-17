@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:58:00.614595+00:00",
+ "generated_at": "2026-12-17T12:46:55.855253+00:00",
  "warnings": [],
  "sources": {
   "allekinos-Wiesbaden": {
@@ -19,7 +19,7 @@
   },
   "allekinos-Darmstadt": {
    "ok": true,
-   "count": 10,
+   "count": 9,
    "from_cache": false
   },
   "allekinos-Sulzbach (Taunus)": {
@@ -34,7 +34,7 @@
   },
   "caligari": {
    "ok": true,
-   "count": 14,
+   "count": 13,
    "from_cache": false
   },
   "murnau": {
@@ -59,7 +59,7 @@
   },
   "kinopolis-cd": {
    "ok": true,
-   "count": 3,
+   "count": 1,
    "from_cache": false
   },
   "kinopolis-rx": {
@@ -72,36 +72,6 @@
   "Wiesbaden": {
    "optional": false,
    "movies": [
-    {
-     "title": "Perfect Days",
-     "genres": [],
-     "year": "2023",
-     "runtime": 125,
-     "fsk": "0",
-     "poster": "https://vk-wiesbaden.inet-mainz.de/xml/get_image/169356",
-     "plot": "Hirayama scheint mit seinem einfachen Leben als Toilettenreiniger in Tokio vollauf zufrieden zu sein. Außerhalb seines sehr strukturierten Alltags genießt er seine Leidenschaft für Musik und für Bücher. Und er liebt Bäume und fotografiert sie. Eine Reihe unerwarteter Begegnungen enthüllt nach und nach mehr über seine Vergangenheit.",
-     "cinemas": [
-      {
-       "name": "Caligari FilmBühne Wiesbaden",
-       "address": "Marktplatz 9",
-       "city": "Wiesbaden",
-       "showtimes": [
-        {
-         "date": "2026-12-16",
-         "time": "17:00",
-         "url": "https://caligari.wiesbaden.de/info-networking-event?id=169356&eventId=283329&spfix%3AscheduleId=0&p=sig%3AFNzXBf3dZ6fYl2-T%2C164573%2C%2Fmicrosite%2Fcaligari-filmbuehne%2Fprogrammuebersicht%2Faktuelles-programm.php%2C160416"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.9",
-     "tmdb_rating": "7.8",
-     "tmdb_id": "976893",
-     "imdb_id": "tt27503384",
-     "director": "Wim Wenders",
-     "actors": "Koji Yakusho, Tokio Emoto, Arisa Nakano, Aoi Yamada"
-    },
     {
      "title": "Chopin - Eine Sonate in Paris",
      "genres": [
@@ -276,7 +246,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "6.9",
+     "tmdb_rating": "6.8",
      "tmdb_id": "1301248",
      "imdb_id": "tt43350807",
      "director": "Ozan Açıktan",
@@ -374,7 +344,7 @@
      "tmdb_rating": "",
      "tmdb_id": "1103660",
      "imdb_id": "",
-     "director": "Fernanda Pineda Palencia, Hanz Rippe Gabriele",
+     "director": "Hanz Rippe Gabriele, Fernanda Pineda Palencia",
      "actors": "Bonays, Colacho, Rhianna, Mafalda"
     },
     {
@@ -645,7 +615,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "8.5",
+     "tmdb_rating": "8.7",
      "tmdb_id": "1649403",
      "imdb_id": "tt40564737",
      "director": "David Austin, Andrew Morahan",
@@ -710,7 +680,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "8.3",
-     "tmdb_rating": "7.5",
+     "tmdb_rating": "7.6",
      "tmdb_id": "31767",
      "imdb_id": "tt0066993",
      "director": "Ken Russell",
@@ -770,7 +740,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "",
-     "tmdb_rating": "6.9",
+     "tmdb_rating": "7.0",
      "tmdb_id": "1452168",
      "imdb_id": "tt36415529",
      "director": "Tony Gilroy",
@@ -1244,7 +1214,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "6.9",
+     "tmdb_rating": "6.8",
      "tmdb_id": "1301248",
      "imdb_id": "tt43350807",
      "director": "Ozan Açıktan",
@@ -1306,11 +1276,6 @@
        "address": "Schäfergasse 29",
        "city": "Frankfurt am Main",
        "showtimes": [
-        {
-         "date": "2026-12-16",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/202936/avengers-doomsday"
-        },
         {
          "date": "2026-12-17",
          "time": "14:15",
@@ -1396,80 +1361,11 @@
      ],
      "version": "OmU",
      "imdb_rating": "",
-     "tmdb_rating": "7.0",
+     "tmdb_rating": "6.9",
      "tmdb_id": "1003596",
      "imdb_id": "tt21357150",
      "director": "Joe Russo, Anthony Russo",
      "actors": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal"
-    },
-    {
-     "title": "Dune: Part Three",
-     "genres": [
-      "Abenteuer",
-      "Action",
-      "Sci-Fi"
-     ],
-     "year": "2026",
-     "runtime": 151,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/324508.jpg",
-     "plot": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
-     "cinemas": [
-      {
-       "name": "Harmonie in Sachsenhausen",
-       "address": "Dreieichstrasse 54",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-16",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23768/dune-part-three"
-        },
-        {
-         "date": "2026-12-17",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23773/dune-part-three"
-        },
-        {
-         "date": "2026-12-18",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23774/dune-part-three"
-        },
-        {
-         "date": "2026-12-19",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23775/dune-part-three"
-        },
-        {
-         "date": "2026-12-20",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23777/dune-part-three"
-        },
-        {
-         "date": "2026-12-21",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23778/dune-part-three"
-        },
-        {
-         "date": "2026-12-22",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23776/dune-part-three"
-        },
-        {
-         "date": "2026-12-23",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23772/dune-part-three"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "6.7",
-     "tmdb_id": "1170608",
-     "imdb_id": "tt31378509",
-     "director": "Denis Villeneuve",
-     "actors": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh"
     },
     {
      "title": "La Bola Negra",
@@ -1700,6 +1596,70 @@
      "actors": "Antonio Arcidiacono, Giuseppe Arcidiacono, Venera Bonaccorso, Nicola Castorino"
     },
     {
+     "title": "Dune: Part Three",
+     "genres": [
+      "Abenteuer",
+      "Action",
+      "Sci-Fi"
+     ],
+     "year": "2026",
+     "runtime": 151,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/324508.jpg",
+     "plot": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
+     "cinemas": [
+      {
+       "name": "Harmonie in Sachsenhausen",
+       "address": "Dreieichstrasse 54",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-17",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23773/dune-part-three"
+        },
+        {
+         "date": "2026-12-18",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23774/dune-part-three"
+        },
+        {
+         "date": "2026-12-19",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23775/dune-part-three"
+        },
+        {
+         "date": "2026-12-20",
+         "time": "17:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23777/dune-part-three"
+        },
+        {
+         "date": "2026-12-21",
+         "time": "17:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23778/dune-part-three"
+        },
+        {
+         "date": "2026-12-22",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23776/dune-part-three"
+        },
+        {
+         "date": "2026-12-23",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23772/dune-part-three"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "7.1",
+     "tmdb_id": "1170608",
+     "imdb_id": "tt31378509",
+     "director": "Denis Villeneuve",
+     "actors": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh"
+    },
+    {
      "title": "Wild Horse Nine",
      "genres": [
       "Thriller"
@@ -1888,7 +1848,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "8.3",
-     "tmdb_rating": "7.5",
+     "tmdb_rating": "7.6",
      "tmdb_id": "31767",
      "imdb_id": "tt0066993",
      "director": "Ken Russell",
@@ -1955,7 +1915,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "",
-     "tmdb_rating": "7.0",
+     "tmdb_rating": "7.1",
      "tmdb_id": "1365683",
      "imdb_id": "tt33586629",
      "director": "Damiano Michieletto",
@@ -2063,7 +2023,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "",
-     "tmdb_rating": "6.9",
+     "tmdb_rating": "7.0",
      "tmdb_id": "1452168",
      "imdb_id": "tt36415529",
      "director": "Tony Gilroy",
@@ -2128,7 +2088,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "7.5",
+     "tmdb_rating": "7.3",
      "tmdb_id": "1458099",
      "imdb_id": "tt36482679",
      "director": "Noah Segan",
@@ -2272,90 +2232,6 @@
   "Darmstadt": {
    "optional": true,
    "movies": [
-    {
-     "title": "Der Festländer",
-     "genres": [
-      "Drama",
-      "Fantasy",
-      "Komödie"
-     ],
-     "year": "2026",
-     "runtime": 103,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000037197.jpg",
-     "plot": "Auf einer der Orkney-Inseln schlagen sich die Geschwister Isla und Sandy mit der Jagd auf Seevögel, dem Weitererzählen der Geschichten ihrer Vorfahren und der Verteidigung der Insel gegen die gefürchteten „Festländer“ durch. Ihre Welt wird durch die Ankunft eines unbeholfenen Gemeindemitarbeiters auf den Kopf gestellt, der gekommen ist, um sie aus ihrer Heimat zu vertreiben.",
-     "cinemas": [
-      {
-       "name": "Citydome Darmstadt",
-       "address": "Wilhelminenstrasse 9 Fussgängerzone",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2026-12-16",
-         "time": "20:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/CDB54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-20",
-         "time": "20:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/97C54000023SPADYMD"
-        }
-       ]
-      },
-      {
-       "name": "programmkino rex",
-       "address": "Wilhelminenstrasse 9",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "17:15",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/87C54000023SPADYMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "7.2",
-     "tmdb_id": "1554956",
-     "imdb_id": "tt36980182",
-     "director": "Louis Paxton",
-     "actors": "Domhnall Gleeson, Gayle Rankin, Grant O'Rourke, Emun Elliott"
-    },
-    {
-     "title": "No Good Men",
-     "genres": [
-      "Komödie",
-      "Romanze"
-     ],
-     "year": "2026",
-     "runtime": 109,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/318151.jpg",
-     "plot": "Naru arbeitet als Kamerafrau beim Fernsehen und hat gelernt, sich auf niemanden zu verlassen außer sich selbst. Zwischen Redaktionstrubel und dem Sorgerechtstreit um ihren kleinen Sohn hält Naru alle auf Abstand – besonders Männer. Für die geschiedene Frau steht fest: Es gibt keine guten Männer. Doch als sie ausgerechnet mit einem Starreporter zusammenarbeiten muss, die beide auf der Suche nach der nächsten guten Story quer durch die Stadt jagen und sich Wortgefechte liefern, gerät Narus feste Überzeugung zusehend ins Wanken.",
-     "cinemas": [
-      {
-       "name": "Citydome Darmstadt",
-       "address": "Wilhelminenstrasse 9 Fussgängerzone",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2026-12-16",
-         "time": "20:15",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/6EB54000023SPADYMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.5",
-     "tmdb_rating": "6.7",
-     "tmdb_id": "1241574",
-     "imdb_id": "tt13868840",
-     "director": "Shahrbanoo Sadat",
-     "actors": "Shahrbanoo Sadat, Anwar Hashimi, Liam Hussaini, Yasin Negah"
-    },
     {
      "title": "You Can See Everything",
      "genres": [
@@ -2534,7 +2410,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "",
-     "tmdb_rating": "6.9",
+     "tmdb_rating": "7.0",
      "tmdb_id": "1452168",
      "imdb_id": "tt36415529",
      "director": "Tony Gilroy",
@@ -2577,11 +2453,57 @@
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "6.9",
+     "tmdb_rating": "6.8",
      "tmdb_id": "1301248",
      "imdb_id": "tt43350807",
      "director": "Ozan Açıktan",
      "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
+    },
+    {
+     "title": "Der Festländer",
+     "genres": [
+      "Drama",
+      "Fantasy",
+      "Komödie"
+     ],
+     "year": "2026",
+     "runtime": 103,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/1000037197.jpg",
+     "plot": "Auf einer der Orkney-Inseln schlagen sich die Geschwister Isla und Sandy mit der Jagd auf Seevögel, dem Weitererzählen der Geschichten ihrer Vorfahren und der Verteidigung der Insel gegen die gefürchteten „Festländer“ durch. Ihre Welt wird durch die Ankunft eines unbeholfenen Gemeindemitarbeiters auf den Kopf gestellt, der gekommen ist, um sie aus ihrer Heimat zu vertreiben.",
+     "cinemas": [
+      {
+       "name": "Citydome Darmstadt",
+       "address": "Wilhelminenstrasse 9 Fussgängerzone",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2026-12-20",
+         "time": "20:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/97C54000023SPADYMD"
+        }
+       ]
+      },
+      {
+       "name": "programmkino rex",
+       "address": "Wilhelminenstrasse 9",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2026-12-19",
+         "time": "17:15",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/87C54000023SPADYMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "7.2",
+     "tmdb_id": "1554956",
+     "imdb_id": "tt36980182",
+     "director": "Louis Paxton",
+     "actors": "Domhnall Gleeson, Gayle Rankin, Grant O'Rourke, Emun Elliott"
     },
     {
      "title": "La Bola Negra",
@@ -2654,7 +2576,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "8.3",
-     "tmdb_rating": "7.9",
+     "tmdb_rating": "8.0",
      "tmdb_id": "1658555",
      "imdb_id": "tt43638234",
      "director": "مازن أشرف",
@@ -2697,7 +2619,7 @@
      "title": "King (Hindi)",
      "genres": [],
      "year": "2026",
-     "runtime": 162,
+     "runtime": 197,
      "fsk": null,
      "poster": "https://trailer.kinopolis.de/grafiken/plakate_608x860/292193.jpg",
      "plot": "Kabir, a 17-year-old teenage boy, is conflicted about his cultural identity and struggles with a language barrier when his Indian grandmother comes to live with him in Sydney. The relationship between the two is strained, but they bond over music. When grandma suffers a cardiac arrest, Kabir sets out on a mission to learn Hindi and wants to surprise her with a Hindi rap song at an inter-college festival. This experience transforms Kabir, instilling in him a deep appreciation for language and cultural connection. After 2 years, Kabir is a global icon and a renowned musician who promotes language and culture through music and performs Hindi rap at an International music festival in Mumbai to honour his grandmother.",
@@ -2847,7 +2769,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "6.9",
+     "tmdb_rating": "6.8",
      "tmdb_id": "1301248",
      "imdb_id": "tt43350807",
      "director": "Ozan Açıktan",
@@ -2857,7 +2779,7 @@
      "title": "King (Hindi)",
      "genres": [],
      "year": "2026",
-     "runtime": 162,
+     "runtime": 197,
      "fsk": null,
      "poster": "https://trailer.kinopolis.de/grafiken/plakate_608x860/292193.jpg",
      "plot": "Kabir, a 17-year-old teenage boy, is conflicted about his cultural identity and struggles with a language barrier when his Indian grandmother comes to live with him in Sydney. The relationship between the two is strained, but they bond over music. When grandma suffers a cardiac arrest, Kabir sets out on a mission to learn Hindi and wants to surprise her with a Hindi rap song at an inter-college festival. This experience transforms Kabir, instilling in him a deep appreciation for language and cultural connection. After 2 years, Kabir is a global icon and a renowned musician who promotes language and culture through music and performs Hindi rap at an International music festival in Mumbai to honour his grandmother.",
@@ -2956,7 +2878,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "6.7",
+     "tmdb_rating": "7.1",
      "tmdb_id": "1170608",
      "imdb_id": "tt31378509",
      "director": "Denis Villeneuve",
