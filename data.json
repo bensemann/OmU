@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:28:27.457092+00:00",
+ "generated_at": "2026-12-19T11:49:06.887816+00:00",
  "warnings": [],
  "sources": {
   "allekinos-Wiesbaden": {
@@ -14,7 +14,7 @@
   },
   "allekinos-Frankfurt am Main": {
    "ok": true,
-   "count": 22,
+   "count": 21,
    "from_cache": false
   },
   "allekinos-Darmstadt": {
@@ -72,44 +72,6 @@
   "Wiesbaden": {
    "optional": false,
    "movies": [
-    {
-     "title": "2 Aile Arasında",
-     "genres": [
-      "Familie",
-      "Komödie"
-     ],
-     "year": "2026",
-     "runtime": 143,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/324523.jpg",
-     "plot": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
-     "cinemas": [
-      {
-       "name": "Cineplex Apollo-Center Wiesbaden",
-       "address": "Moritzstrasse 6",
-       "city": "Wiesbaden",
-       "showtimes": [
-        {
-         "date": "2026-12-18",
-         "time": "22:30",
-         "url": "https://tickets.cineplex.de/checkout/344/413A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-19",
-         "time": "22:30",
-         "url": "https://tickets.cineplex.de/checkout/344/513A3000023DPIEDDD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1301248",
-     "imdb_id": "tt43350807",
-     "director": "Ozan Açıktan",
-     "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
-    },
     {
      "title": "You Can See Everything",
      "genres": [
@@ -178,6 +140,39 @@
      "imdb_id": "tt45368240",
      "director": "Nathan Fielder, Lance Oppenheim",
      "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
+    },
+    {
+     "title": "2 Aile Arasında",
+     "genres": [
+      "Familie",
+      "Komödie"
+     ],
+     "year": "2026",
+     "runtime": 143,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/324523.jpg",
+     "plot": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
+     "cinemas": [
+      {
+       "name": "Cineplex Apollo-Center Wiesbaden",
+       "address": "Moritzstrasse 6",
+       "city": "Wiesbaden",
+       "showtimes": [
+        {
+         "date": "2026-12-19",
+         "time": "22:30",
+         "url": "https://tickets.cineplex.de/checkout/344/513A3000023DPIEDDD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "6.8",
+     "tmdb_id": "1301248",
+     "imdb_id": "tt43350807",
+     "director": "Ozan Açıktan",
+     "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
     },
     {
      "title": "Tampopo",
@@ -271,7 +266,7 @@
      "tmdb_rating": "",
      "tmdb_id": "1103660",
      "imdb_id": "",
-     "director": "Fernanda Pineda Palencia, Hanz Rippe Gabriele",
+     "director": "Hanz Rippe Gabriele, Fernanda Pineda Palencia",
      "actors": "Bonays, Colacho, Rhianna, Mafalda"
     },
     {
@@ -421,7 +416,7 @@
      "tmdb_id": "891621",
      "imdb_id": "tt15799564",
      "director": "Martin McDonagh",
-     "actors": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana di Girolamo"
+     "actors": "Sam Rockwell, John Malkovich, Steve Buscemi, Mariana di Girolamo"
     },
     {
      "title": "Amarcord",
@@ -934,48 +929,6 @@
    "optional": false,
    "movies": [
     {
-     "title": "From Inside Out – Die Architektur von Peter Zumthor",
-     "genres": [
-      "Dokumentation"
-     ],
-     "year": "2026",
-     "runtime": 119,
-     "fsk": "6",
-     "poster": "https://allekinos.de/posters/285136.jpg",
-     "plot": "Wim Wenders’ neuer Film widmet sich dem Werk eines der einflussreichsten zeitgenössischen Architekten, des Pritzker-Preisträgers Peter Zumthor. Der immersive Ansatz in 3D zeigt seine Architektur aus der Perspektive von Besucher:innen, Nutzer:innen, Bewohner:innen oder Handwerker:innen. Das Publikum erlebt die Gebäude, als könne es sich selbst darin bewegen, und gewinnt ein Verständnis dafür, wie sehr Architektur unsere Wahrnehmung der Welt beeinflusst und unser Leben prägt.",
-     "cinemas": [
-      {
-       "name": "Capitol Arthouse Mainz",
-       "address": "Neubrunnenstrasse 9",
-       "city": "Mainz",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "10:15",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15446/from-inside-out-die-architektur-von-peter-zumthor"
-        },
-        {
-         "date": "2026-12-20",
-         "time": "10:15",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15447/from-inside-out-die-architektur-von-peter-zumthor"
-        },
-        {
-         "date": "2026-12-22",
-         "time": "15:15",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15448/from-inside-out-die-architektur-von-peter-zumthor"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.0",
-     "tmdb_rating": "9.0",
-     "tmdb_id": "1355885",
-     "imdb_id": "tt43704808",
-     "director": "Wim Wenders",
-     "actors": "Peter Zumthor"
-    },
-    {
      "title": "Wir, das Orchester",
      "genres": [
       "Dokumentation",
@@ -1076,6 +1029,43 @@
      "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
     },
     {
+     "title": "From Inside Out – Die Architektur von Peter Zumthor",
+     "genres": [
+      "Dokumentation"
+     ],
+     "year": "2026",
+     "runtime": 119,
+     "fsk": "6",
+     "poster": "https://allekinos.de/posters/285136.jpg",
+     "plot": "Wim Wenders’ neuer Film widmet sich dem Werk eines der einflussreichsten zeitgenössischen Architekten, des Pritzker-Preisträgers Peter Zumthor. Der immersive Ansatz in 3D zeigt seine Architektur aus der Perspektive von Besucher:innen, Nutzer:innen, Bewohner:innen oder Handwerker:innen. Das Publikum erlebt die Gebäude, als könne es sich selbst darin bewegen, und gewinnt ein Verständnis dafür, wie sehr Architektur unsere Wahrnehmung der Welt beeinflusst und unser Leben prägt.",
+     "cinemas": [
+      {
+       "name": "Capitol Arthouse Mainz",
+       "address": "Neubrunnenstrasse 9",
+       "city": "Mainz",
+       "showtimes": [
+        {
+         "date": "2026-12-20",
+         "time": "10:15",
+         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15447/from-inside-out-die-architektur-von-peter-zumthor"
+        },
+        {
+         "date": "2026-12-22",
+         "time": "15:15",
+         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15448/from-inside-out-die-architektur-von-peter-zumthor"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.0",
+     "tmdb_rating": "9.0",
+     "tmdb_id": "1355885",
+     "imdb_id": "tt43704808",
+     "director": "Wim Wenders",
+     "actors": "Peter Zumthor"
+    },
+    {
      "title": "Wild Horse Nine",
      "genres": [
       "Thriller"
@@ -1110,7 +1100,7 @@
      "tmdb_id": "891621",
      "imdb_id": "tt15799564",
      "director": "Martin McDonagh",
-     "actors": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana di Girolamo"
+     "actors": "Sam Rockwell, John Malkovich, Steve Buscemi, Mariana di Girolamo"
     },
     {
      "title": "2 Aile Arasında",
@@ -1222,185 +1212,6 @@
    "optional": true,
    "movies": [
     {
-     "title": "Wir, das Orchester",
-     "genres": [
-      "Dokumentation",
-      "Musik"
-     ],
-     "year": "2025",
-     "runtime": 90,
-     "fsk": "0",
-     "poster": "https://allekinos.de/posters/313953.jpg",
-     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
-     "cinemas": [
-      {
-       "name": "Cinema am Rossmarkt",
-       "address": "Rossmarkt 7",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "10:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41611/wir-das-orchester"
-        },
-        {
-         "date": "2026-12-19",
-         "time": "18:50",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41679/wir-das-orchester"
-        },
-        {
-         "date": "2026-12-20",
-         "time": "18:50",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41680/wir-das-orchester"
-        },
-        {
-         "date": "2026-12-22",
-         "time": "16:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41642/wir-das-orchester"
-        },
-        {
-         "date": "2026-12-23",
-         "time": "16:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41643/wir-das-orchester"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1459622",
-     "imdb_id": "tt39183481",
-     "director": "Philippe Béziat",
-     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
-    },
-    {
-     "title": "You Can See Everything",
-     "genres": [
-      "Dokumentation"
-     ],
-     "year": "2026",
-     "runtime": 174,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000051707.jpg",
-     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
-     "cinemas": [
-      {
-       "name": "Cinema am Rossmarkt",
-       "address": "Rossmarkt 7",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "15:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41670/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-19",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41706/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-20",
-         "time": "15:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41671/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-20",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41707/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-21",
-         "time": "15:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41672/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-21",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41708/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-22",
-         "time": "15:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41673/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-22",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41709/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-23",
-         "time": "15:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41674/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-23",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41710/you-can-see-everything"
-        }
-       ]
-      },
-      {
-       "name": "Harmonie in Sachsenhausen",
-       "address": "Dreieichstrasse 54",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "10:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24012/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-20",
-         "time": "10:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24013/you-can-see-everything"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.9",
-     "tmdb_rating": "8.3",
-     "tmdb_id": "1765072",
-     "imdb_id": "tt45368240",
-     "director": "Nathan Fielder, Lance Oppenheim",
-     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
-    },
-    {
-     "title": "Tre Ciotole",
-     "genres": [
-      "Drama"
-     ],
-     "year": "2025",
-     "runtime": 120,
-     "fsk": null,
-     "poster": "https://allekinos.de/posters/1000019852.png",
-     "plot": "After what seemed like an insignificant argument, Marta and Antonio separate. He, a promising chef, takes refuge in his kitchen; she, in her silence, begins to feel something more than sadness: she has lost her appetite… and not only because of heartbreak. When she discovers that there is a health problem behind it, everything takes an unexpected turn: food tastes better, music reaches her like never before, and desire awakens her will to live without fear.",
-     "cinemas": [
-      {
-       "name": "Kino im DFF (Filmmuseum)",
-       "address": "Schaumainkai 41",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "12:30",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3738970225&bgswitch=false&resize=false"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "7.1",
-     "tmdb_id": "1433339",
-     "imdb_id": "tt35705184",
-     "director": "Isabel Coixet",
-     "actors": "Alba Rohrwacher, Elio Germano, Francesco Carril, Silvia D'Amico"
-    },
-    {
      "title": "Avengers 5: Doomsday",
      "genres": [
       "Abenteuer",
@@ -1477,6 +1288,95 @@
      "imdb_id": "tt21357150",
      "director": "Joe Russo, Anthony Russo",
      "actors": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal"
+    },
+    {
+     "title": "You Can See Everything",
+     "genres": [
+      "Dokumentation"
+     ],
+     "year": "2026",
+     "runtime": 174,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/1000051707.jpg",
+     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
+     "cinemas": [
+      {
+       "name": "Cinema am Rossmarkt",
+       "address": "Rossmarkt 7",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-19",
+         "time": "15:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41670/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-19",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41706/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-20",
+         "time": "15:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41671/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-20",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41707/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-21",
+         "time": "15:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41672/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-21",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41708/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-22",
+         "time": "15:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41673/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-22",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41709/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-23",
+         "time": "15:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41674/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-23",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41710/you-can-see-everything"
+        }
+       ]
+      },
+      {
+       "name": "Harmonie in Sachsenhausen",
+       "address": "Dreieichstrasse 54",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-20",
+         "time": "10:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24013/you-can-see-everything"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.9",
+     "tmdb_rating": "8.3",
+     "tmdb_id": "1765072",
+     "imdb_id": "tt45368240",
+     "director": "Nathan Fielder, Lance Oppenheim",
+     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
     },
     {
      "title": "Ludwig II.",
@@ -1575,6 +1475,54 @@
      "actors": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes"
     },
     {
+     "title": "Wir, das Orchester",
+     "genres": [
+      "Dokumentation",
+      "Musik"
+     ],
+     "year": "2025",
+     "runtime": 90,
+     "fsk": "0",
+     "poster": "https://allekinos.de/posters/313953.jpg",
+     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
+     "cinemas": [
+      {
+       "name": "Cinema am Rossmarkt",
+       "address": "Rossmarkt 7",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-19",
+         "time": "18:50",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41679/wir-das-orchester"
+        },
+        {
+         "date": "2026-12-20",
+         "time": "18:50",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41680/wir-das-orchester"
+        },
+        {
+         "date": "2026-12-22",
+         "time": "16:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41642/wir-das-orchester"
+        },
+        {
+         "date": "2026-12-23",
+         "time": "16:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41643/wir-das-orchester"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "6.8",
+     "tmdb_id": "1459622",
+     "imdb_id": "tt39183481",
+     "director": "Philippe Béziat",
+     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
+    },
+    {
      "title": "Dune: Part Three",
      "genres": [
       "Abenteuer",
@@ -1621,8 +1569,8 @@
       }
      ],
      "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "7.2",
+     "imdb_rating": "7.9",
+     "tmdb_rating": "7.3",
      "tmdb_id": "1170608",
      "imdb_id": "tt31378509",
      "director": "Denis Villeneuve",
@@ -1678,7 +1626,7 @@
      "tmdb_id": "891621",
      "imdb_id": "tt15799564",
      "director": "Martin McDonagh",
-     "actors": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana di Girolamo"
+     "actors": "Sam Rockwell, John Malkovich, Steve Buscemi, Mariana di Girolamo"
     },
     {
      "title": "Die Teufel",
@@ -1948,7 +1896,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "7.3",
+     "tmdb_rating": "7.1",
      "tmdb_id": "1458099",
      "imdb_id": "tt36482679",
      "director": "Noah Segan",
@@ -2203,11 +2151,6 @@
        "address": "",
        "city": "Darmstadt",
        "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "15:15",
-         "url": "https://www.kinopolis.de/rx/programm/vorstellung/13D54000023SPADYMD"
-        },
         {
          "date": "2026-12-26",
          "time": "15:15",
@@ -2489,7 +2432,7 @@
      "tmdb_id": "891621",
      "imdb_id": "tt15799564",
      "director": "Martin McDonagh",
-     "actors": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana di Girolamo"
+     "actors": "Sam Rockwell, John Malkovich, Steve Buscemi, Mariana di Girolamo"
     },
     {
      "title": "Hadoota",
@@ -2938,8 +2881,8 @@
       }
      ],
      "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "7.2",
+     "imdb_rating": "7.9",
+     "tmdb_rating": "7.3",
      "tmdb_id": "1170608",
      "imdb_id": "tt31378509",
      "director": "Denis Villeneuve",
