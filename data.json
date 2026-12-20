@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T11:49:06.887816+00:00",
+ "generated_at": "2026-12-20T11:55:48.990551+00:00",
  "warnings": [],
  "sources": {
   "allekinos-Wiesbaden": {
    "ok": true,
-   "count": 3,
+   "count": 2,
    "from_cache": false
   },
   "allekinos-Mainz": {
@@ -14,7 +14,7 @@
   },
   "allekinos-Frankfurt am Main": {
    "ok": true,
-   "count": 21,
+   "count": 18,
    "from_cache": false
   },
   "allekinos-Darmstadt": {
@@ -72,108 +72,6 @@
   "Wiesbaden": {
    "optional": false,
    "movies": [
-    {
-     "title": "You Can See Everything",
-     "genres": [
-      "Dokumentation"
-     ],
-     "year": "2026",
-     "runtime": 174,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000051707.jpg",
-     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
-     "cinemas": [
-      {
-       "name": "Cineplex Apollo-Center Wiesbaden",
-       "address": "Moritzstrasse 6",
-       "city": "Wiesbaden",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "19:00",
-         "url": "https://tickets.cineplex.de/checkout/344/423A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-21",
-         "time": "19:00",
-         "url": "https://tickets.cineplex.de/checkout/344/623A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-22",
-         "time": "19:00",
-         "url": "https://tickets.cineplex.de/checkout/344/723A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-23",
-         "time": "19:00",
-         "url": "https://tickets.cineplex.de/checkout/344/313A3000023DPIEDDD"
-        }
-       ]
-      },
-      {
-       "name": "Murnau-Filmtheater",
-       "address": "Murnaustraße 6",
-       "city": "Wiesbaden",
-       "showtimes": [
-        {
-         "date": "2027-01-21",
-         "time": "19:45",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2280429231&showId=3556529902&bgswitch=false&resize=false#/show/2280429231/3740021116"
-        },
-        {
-         "date": "2027-01-23",
-         "time": "16:15",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2280429231&showId=3556529902&bgswitch=false&resize=false#/show/2280429231/3740021298"
-        },
-        {
-         "date": "2027-01-24",
-         "time": "19:00",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2280429231&showId=3556529902&bgswitch=false&resize=false#/show/2280429231/3740021392"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.9",
-     "tmdb_rating": "8.3",
-     "tmdb_id": "1765072",
-     "imdb_id": "tt45368240",
-     "director": "Nathan Fielder, Lance Oppenheim",
-     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
-    },
-    {
-     "title": "2 Aile Arasında",
-     "genres": [
-      "Familie",
-      "Komödie"
-     ],
-     "year": "2026",
-     "runtime": 143,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/324523.jpg",
-     "plot": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
-     "cinemas": [
-      {
-       "name": "Cineplex Apollo-Center Wiesbaden",
-       "address": "Moritzstrasse 6",
-       "city": "Wiesbaden",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "22:30",
-         "url": "https://tickets.cineplex.de/checkout/344/513A3000023DPIEDDD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1301248",
-     "imdb_id": "tt43350807",
-     "director": "Ozan Açıktan",
-     "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
-    },
     {
      "title": "Tampopo",
      "genres": [],
@@ -238,6 +136,70 @@
      "imdb_id": "",
      "director": "",
      "actors": ""
+    },
+    {
+     "title": "You Can See Everything",
+     "genres": [
+      "Dokumentation"
+     ],
+     "year": "2026",
+     "runtime": 174,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/1000051707.jpg",
+     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
+     "cinemas": [
+      {
+       "name": "Cineplex Apollo-Center Wiesbaden",
+       "address": "Moritzstrasse 6",
+       "city": "Wiesbaden",
+       "showtimes": [
+        {
+         "date": "2026-12-21",
+         "time": "19:00",
+         "url": "https://tickets.cineplex.de/checkout/344/623A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-22",
+         "time": "19:00",
+         "url": "https://tickets.cineplex.de/checkout/344/723A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-23",
+         "time": "19:00",
+         "url": "https://tickets.cineplex.de/checkout/344/313A3000023DPIEDDD"
+        }
+       ]
+      },
+      {
+       "name": "Murnau-Filmtheater",
+       "address": "Murnaustraße 6",
+       "city": "Wiesbaden",
+       "showtimes": [
+        {
+         "date": "2027-01-21",
+         "time": "19:45",
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2280429231&showId=3556529902&bgswitch=false&resize=false#/show/2280429231/3740021116"
+        },
+        {
+         "date": "2027-01-23",
+         "time": "16:15",
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2280429231&showId=3556529902&bgswitch=false&resize=false#/show/2280429231/3740021298"
+        },
+        {
+         "date": "2027-01-24",
+         "time": "19:00",
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2280429231&showId=3556529902&bgswitch=false&resize=false#/show/2280429231/3740021392"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.9",
+     "tmdb_rating": "8.3",
+     "tmdb_id": "1765072",
+     "imdb_id": "tt45368240",
+     "director": "Nathan Fielder, Lance Oppenheim",
+     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
     },
     {
      "title": "Unless We Dance – Queere Filme zur längsten Nacht",
@@ -782,7 +744,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "",
-     "tmdb_rating": "7.5",
+     "tmdb_rating": "7.8",
      "tmdb_id": "1666864",
      "imdb_id": "tt41593500",
      "director": "Pegah Ahangarani",
@@ -946,11 +908,6 @@
        "city": "Mainz",
        "showtimes": [
         {
-         "date": "2026-12-19",
-         "time": "16:15",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15429/wir-das-orchester"
-        },
-        {
          "date": "2026-12-20",
          "time": "16:15",
          "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15430/wir-das-orchester"
@@ -980,90 +937,6 @@
      "imdb_id": "tt39183481",
      "director": "Philippe Béziat",
      "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
-    },
-    {
-     "title": "You Can See Everything",
-     "genres": [
-      "Dokumentation"
-     ],
-     "year": "2026",
-     "runtime": 174,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000051707.jpg",
-     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
-     "cinemas": [
-      {
-       "name": "Capitol Arthouse Mainz",
-       "address": "Neubrunnenstrasse 9",
-       "city": "Mainz",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15439/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-20",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15440/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-22",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15441/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-23",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15442/you-can-see-everything"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.9",
-     "tmdb_rating": "8.3",
-     "tmdb_id": "1765072",
-     "imdb_id": "tt45368240",
-     "director": "Nathan Fielder, Lance Oppenheim",
-     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
-    },
-    {
-     "title": "From Inside Out – Die Architektur von Peter Zumthor",
-     "genres": [
-      "Dokumentation"
-     ],
-     "year": "2026",
-     "runtime": 119,
-     "fsk": "6",
-     "poster": "https://allekinos.de/posters/285136.jpg",
-     "plot": "Wim Wenders’ neuer Film widmet sich dem Werk eines der einflussreichsten zeitgenössischen Architekten, des Pritzker-Preisträgers Peter Zumthor. Der immersive Ansatz in 3D zeigt seine Architektur aus der Perspektive von Besucher:innen, Nutzer:innen, Bewohner:innen oder Handwerker:innen. Das Publikum erlebt die Gebäude, als könne es sich selbst darin bewegen, und gewinnt ein Verständnis dafür, wie sehr Architektur unsere Wahrnehmung der Welt beeinflusst und unser Leben prägt.",
-     "cinemas": [
-      {
-       "name": "Capitol Arthouse Mainz",
-       "address": "Neubrunnenstrasse 9",
-       "city": "Mainz",
-       "showtimes": [
-        {
-         "date": "2026-12-20",
-         "time": "10:15",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15447/from-inside-out-die-architektur-von-peter-zumthor"
-        },
-        {
-         "date": "2026-12-22",
-         "time": "15:15",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15448/from-inside-out-die-architektur-von-peter-zumthor"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.0",
-     "tmdb_rating": "9.0",
-     "tmdb_id": "1355885",
-     "imdb_id": "tt43704808",
-     "director": "Wim Wenders",
-     "actors": "Peter Zumthor"
     },
     {
      "title": "Wild Horse Nine",
@@ -1136,6 +1009,48 @@
      "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
     },
     {
+     "title": "You Can See Everything",
+     "genres": [
+      "Dokumentation"
+     ],
+     "year": "2026",
+     "runtime": 174,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/1000051707.jpg",
+     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
+     "cinemas": [
+      {
+       "name": "Capitol Arthouse Mainz",
+       "address": "Neubrunnenstrasse 9",
+       "city": "Mainz",
+       "showtimes": [
+        {
+         "date": "2026-12-20",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15440/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-22",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15441/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-23",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15442/you-can-see-everything"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.9",
+     "tmdb_rating": "8.3",
+     "tmdb_id": "1765072",
+     "imdb_id": "tt45368240",
+     "director": "Nathan Fielder, Lance Oppenheim",
+     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
+    },
+    {
      "title": "Der Festländer",
      "genres": [
       "Drama",
@@ -1205,6 +1120,38 @@
      "imdb_id": "tt35511966",
      "director": "Javier Ambrossi, Javier Calvo",
      "actors": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes"
+    },
+    {
+     "title": "From Inside Out – Die Architektur von Peter Zumthor",
+     "genres": [
+      "Dokumentation"
+     ],
+     "year": "2026",
+     "runtime": 119,
+     "fsk": "6",
+     "poster": "https://allekinos.de/posters/285136.jpg",
+     "plot": "Wim Wenders’ neuer Film widmet sich dem Werk eines der einflussreichsten zeitgenössischen Architekten, des Pritzker-Preisträgers Peter Zumthor. Der immersive Ansatz in 3D zeigt seine Architektur aus der Perspektive von Besucher:innen, Nutzer:innen, Bewohner:innen oder Handwerker:innen. Das Publikum erlebt die Gebäude, als könne es sich selbst darin bewegen, und gewinnt ein Verständnis dafür, wie sehr Architektur unsere Wahrnehmung der Welt beeinflusst und unser Leben prägt.",
+     "cinemas": [
+      {
+       "name": "Capitol Arthouse Mainz",
+       "address": "Neubrunnenstrasse 9",
+       "city": "Mainz",
+       "showtimes": [
+        {
+         "date": "2026-12-22",
+         "time": "15:15",
+         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15448/from-inside-out-die-architektur-von-peter-zumthor"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.0",
+     "tmdb_rating": "9.0",
+     "tmdb_id": "1355885",
+     "imdb_id": "tt43704808",
+     "director": "Wim Wenders",
+     "actors": "Peter Zumthor"
     }
    ]
   },
@@ -1228,21 +1175,6 @@
        "address": "Schäfergasse 29",
        "city": "Frankfurt am Main",
        "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "14:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/202944/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-19",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/202939/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-19",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/202950/avengers-doomsday"
-        },
         {
          "date": "2026-12-20",
          "time": "14:15",
@@ -1306,16 +1238,6 @@
        "city": "Frankfurt am Main",
        "showtimes": [
         {
-         "date": "2026-12-19",
-         "time": "15:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41670/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-19",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41706/you-can-see-everything"
-        },
-        {
          "date": "2026-12-20",
          "time": "15:00",
          "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41671/you-can-see-everything"
@@ -1356,18 +1278,6 @@
          "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41710/you-can-see-everything"
         }
        ]
-      },
-      {
-       "name": "Harmonie in Sachsenhausen",
-       "address": "Dreieichstrasse 54",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-20",
-         "time": "10:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24013/you-can-see-everything"
-        }
-       ]
       }
      ],
      "version": "OmU",
@@ -1377,40 +1287,6 @@
      "imdb_id": "tt45368240",
      "director": "Nathan Fielder, Lance Oppenheim",
      "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
-    },
-    {
-     "title": "Ludwig II.",
-     "genres": [
-      "Biopic",
-      "Drama",
-      "Historie"
-     ],
-     "year": "2012",
-     "runtime": 143,
-     "fsk": "6",
-     "poster": "https://allekinos.de/posters/194796.jpg",
-     "plot": "Kronprinz Ludwig entwickelt sich, anders als sein jüngerer Bruder Prinz Otto, gar nicht nach dem Geschmack seines Vaters, König Max II.. Anstatt sich um die Aufrüstung des bayerischen Heeres zu kümmern, schwärmt Ludwig für die Kunst und Musik, besonders für den \"Lohengrin\" von Richard Wagner. Doch früher als erwartet muss Ludwig die Verantwortung für sein Land übernehmen, denn sein Vater stirbt überraschend.  Als Ludwig II. von Bayern fühlt er sich von den Staatsgeschäften überfordert und von dem Ministerpräsidenten gegängelt, der seine hochtrabenden Ideen, die Kunst im gesamten Staat zu fördern, nicht mitmacht. Besonders als er den nicht nur als Komponisten, sondern auch als Revolutionär bekannten Richard Wagner nach München holt, dem er zudem seine Schulden bezahlt, schwört er Widerstand herauf. Als dann noch Preußen Österreich den Krieg erklärt, wird er gezwungen, gegen seine Überzeugungen zu handeln...",
-     "cinemas": [
-      {
-       "name": "Kino im DFF (Filmmuseum)",
-       "address": "Schaumainkai 41",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "16:30",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3700219439&bgswitch=false&resize=false"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "6.1",
-     "tmdb_rating": "5.6",
-     "tmdb_id": "152135",
-     "imdb_id": "tt2180463",
-     "director": "Marie Noëlle, Peter Sehr",
-     "actors": "Sabin Tambrea, Sebastian Schipper, Tom Schilling, Uwe Ochsenknecht"
     },
     {
      "title": "La Bola Negra",
@@ -1428,16 +1304,6 @@
        "address": "Dreieichstrasse 54",
        "city": "Frankfurt am Main",
        "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "17:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24045/la-bola-negra"
-        },
-        {
-         "date": "2026-12-19",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24052/la-bola-negra"
-        },
         {
          "date": "2026-12-20",
          "time": "17:00",
@@ -1475,55 +1341,7 @@
      "actors": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes"
     },
     {
-     "title": "Wir, das Orchester",
-     "genres": [
-      "Dokumentation",
-      "Musik"
-     ],
-     "year": "2025",
-     "runtime": 90,
-     "fsk": "0",
-     "poster": "https://allekinos.de/posters/313953.jpg",
-     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
-     "cinemas": [
-      {
-       "name": "Cinema am Rossmarkt",
-       "address": "Rossmarkt 7",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "18:50",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41679/wir-das-orchester"
-        },
-        {
-         "date": "2026-12-20",
-         "time": "18:50",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41680/wir-das-orchester"
-        },
-        {
-         "date": "2026-12-22",
-         "time": "16:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41642/wir-das-orchester"
-        },
-        {
-         "date": "2026-12-23",
-         "time": "16:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41643/wir-das-orchester"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1459622",
-     "imdb_id": "tt39183481",
-     "director": "Philippe Béziat",
-     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
-    },
-    {
-     "title": "Dune: Part Three",
+     "title": "Dune 3",
      "genres": [
       "Abenteuer",
       "Action",
@@ -1540,11 +1358,6 @@
        "address": "Dreieichstrasse 54",
        "city": "Frankfurt am Main",
        "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/23775/dune-part-three"
-        },
         {
          "date": "2026-12-20",
          "time": "17:30",
@@ -1569,165 +1382,12 @@
       }
      ],
      "version": "OmU",
-     "imdb_rating": "7.9",
-     "tmdb_rating": "7.3",
+     "imdb_rating": "",
+     "tmdb_rating": "7.4",
      "tmdb_id": "1170608",
      "imdb_id": "tt31378509",
      "director": "Denis Villeneuve",
      "actors": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh"
-    },
-    {
-     "title": "Wild Horse Nine",
-     "genres": [
-      "Thriller"
-     ],
-     "year": "2026",
-     "runtime": 118,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/298024.jpg",
-     "plot": "Kurz vor dem Militär-Putsch in Chile im Jahr 1973 werden die CIA-Agenten Chris und Lee von ihrem Büroleiter MJ von Santiago auf die Osterinsel entsandt. Vor dem Hintergrund der ikonischen Skulpturen der Insel ringen die langjährigen Partner mit ihrer dunklen Vergangenheit und aktuellen Verschwörungen. Dabei droht Chris’ neu gefundene Freundschaft mit zwei rebellischen Studentinnen die Reise aller in dieses abgelegene Paradies völlig aus dem Ruder laufen zu lassen.",
-     "cinemas": [
-      {
-       "name": "Cinema am Rossmarkt",
-       "address": "Rossmarkt 7",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41699/wild-horse-nine"
-        },
-        {
-         "date": "2026-12-20",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41700/wild-horse-nine"
-        },
-        {
-         "date": "2026-12-21",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41701/wild-horse-nine"
-        },
-        {
-         "date": "2026-12-22",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41702/wild-horse-nine"
-        },
-        {
-         "date": "2026-12-23",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41703/wild-horse-nine"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "7.9",
-     "tmdb_id": "891621",
-     "imdb_id": "tt15799564",
-     "director": "Martin McDonagh",
-     "actors": "Sam Rockwell, John Malkovich, Steve Buscemi, Mariana di Girolamo"
-    },
-    {
-     "title": "Die Teufel",
-     "genres": [
-      "Drama",
-      "Historie",
-      "Horror"
-     ],
-     "year": "1971",
-     "runtime": 114,
-     "fsk": null,
-     "poster": "https://allekinos.de/posters/1841.jpg",
-     "plot": "Frankreich im 17. Jahrhundert. Kardinal Richelieu versucht, seine Machtposition zu stärken. Er überzeugt König Ludwig XIII. davon, die Befestigungsanlagen der französischen Städte zu zerstören. In der Stadt Loudun leistet der einflussreiche Priester Urbain Grandier jedoch Widerstand, wodurch er den Zorn Richelieus auf sich zieht.",
-     "cinemas": [
-      {
-       "name": "Kino im DFF (Filmmuseum)",
-       "address": "Schaumainkai 41",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "21:00",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3715867856&bgswitch=false&resize=false"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "8.3",
-     "tmdb_rating": "7.6",
-     "tmdb_id": "31767",
-     "imdb_id": "tt0066993",
-     "director": "Ken Russell",
-     "actors": "Vanessa Redgrave, Oliver Reed, Dudley Sutton, Max Adrian"
-    },
-    {
-     "title": "The Banshees Of Inisherin",
-     "genres": [
-      "Drama",
-      "Komödie"
-     ],
-     "year": "2022",
-     "runtime": 114,
-     "fsk": "16",
-     "poster": "https://allekinos.de/posters/281293.jpg",
-     "plot": "Der gutherzige, wenn auch nicht allzu helle Pádraic Súilleabháin  lebt im Jahr 1923 auf Inisherin, einer kleinen Insel vor der irischen Küste in der Galwaybucht. Jeden Tag um Punkt 14 Uhr holt er seinen besten Freund Colm Doherty bei ihm Zuhause ab, um den restlichen Tag mit ein paar Pints im örtlichen Pub zu verbringen. Aber diesmal öffnet Colm nicht die Tür. Stattdessen eröffnet Colm seinem (ehemals) besten Freund, dass er, ohne dass es dafür eine konkreten Anlass gäbe, einfach nichts mehr mit ihm zu tun haben wolle. Und er geht sogar noch weiter: Wenn Pádraic ihn trotzdem anspricht, wolle er sich in Zukunft jedes Mal selbst einen Finger abschneiden, bis er seine geliebte Geige irgendwann gar nicht mehr spielen kann.",
-     "cinemas": [
-      {
-       "name": "Cinema am Rossmarkt",
-       "address": "Rossmarkt 7",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-20",
-         "time": "12:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41327/the-banshees-of-inisherin"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.6",
-     "tmdb_rating": "7.5",
-     "tmdb_id": "674324",
-     "imdb_id": "tt11813216",
-     "director": "Martin McDonagh",
-     "actors": "Colin Farrell, Brendan Gleeson, Kerry Condon, Barry Keoghan"
-    },
-    {
-     "title": "Vivaldi und Ich",
-     "genres": [
-      "Biopic",
-      "Historie",
-      "Musik"
-     ],
-     "year": "2025",
-     "runtime": 111,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000018672.jpg",
-     "plot": "Im Venedig des 18. Jahrhunderts wächst die talentierte Violinistin Cecilia  im Ospedale della Pietà auf – einem Heim für verwaiste Mädchen, das die dort lebenden Kinder in das Studium der Musik einführt und dessen Orchester weltweit angesehen ist. Bei ihren Auftritten für wohlhabende Gönner bleibt Cecilia stets hinter einer Maske verborgen",
-     "cinemas": [
-      {
-       "name": "Kino im DFF (Filmmuseum)",
-       "address": "Schaumainkai 41",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-20",
-         "time": "12:30",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3708818699&bgswitch=false&resize=false"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "7.1",
-     "tmdb_id": "1365683",
-     "imdb_id": "tt33586629",
-     "director": "Damiano Michieletto",
-     "actors": "Tecla Insolia, Michele Riondino, Andrea Pennacchi, Fabrizia Sacchi"
     },
     {
      "title": "Der Festländer",
@@ -1769,6 +1429,49 @@
      "actors": "Domhnall Gleeson, Gayle Rankin, Grant O'Rourke, Emun Elliott"
     },
     {
+     "title": "Wir, das Orchester",
+     "genres": [
+      "Dokumentation",
+      "Musik"
+     ],
+     "year": "2025",
+     "runtime": 90,
+     "fsk": "0",
+     "poster": "https://allekinos.de/posters/313953.jpg",
+     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
+     "cinemas": [
+      {
+       "name": "Cinema am Rossmarkt",
+       "address": "Rossmarkt 7",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-20",
+         "time": "18:50",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41680/wir-das-orchester"
+        },
+        {
+         "date": "2026-12-22",
+         "time": "16:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41642/wir-das-orchester"
+        },
+        {
+         "date": "2026-12-23",
+         "time": "16:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41643/wir-das-orchester"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "6.8",
+     "tmdb_id": "1459622",
+     "imdb_id": "tt39183481",
+     "director": "Philippe Béziat",
+     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
+    },
+    {
      "title": "Nur geträumt",
      "genres": [
       "Tragikomödie"
@@ -1804,6 +1507,53 @@
      "imdb_id": "tt36842933",
      "director": "Olivier Nakache, Éric Toledano",
      "actors": "Louis Garrel, Camille Cottin, Simon Boublil, Alexis Rosenstiehl"
+    },
+    {
+     "title": "Wild Horse Nine",
+     "genres": [
+      "Thriller"
+     ],
+     "year": "2026",
+     "runtime": 118,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/298024.jpg",
+     "plot": "Kurz vor dem Militär-Putsch in Chile im Jahr 1973 werden die CIA-Agenten Chris und Lee von ihrem Büroleiter MJ von Santiago auf die Osterinsel entsandt. Vor dem Hintergrund der ikonischen Skulpturen der Insel ringen die langjährigen Partner mit ihrer dunklen Vergangenheit und aktuellen Verschwörungen. Dabei droht Chris’ neu gefundene Freundschaft mit zwei rebellischen Studentinnen die Reise aller in dieses abgelegene Paradies völlig aus dem Ruder laufen zu lassen.",
+     "cinemas": [
+      {
+       "name": "Cinema am Rossmarkt",
+       "address": "Rossmarkt 7",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-20",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41700/wild-horse-nine"
+        },
+        {
+         "date": "2026-12-21",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41701/wild-horse-nine"
+        },
+        {
+         "date": "2026-12-22",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41702/wild-horse-nine"
+        },
+        {
+         "date": "2026-12-23",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41703/wild-horse-nine"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "7.9",
+     "tmdb_id": "891621",
+     "imdb_id": "tt15799564",
+     "director": "Martin McDonagh",
+     "actors": "Sam Rockwell, John Malkovich, Steve Buscemi, Mariana di Girolamo"
     },
     {
      "title": "Behemoth! Stücke eines Lebens",
@@ -2101,195 +1851,46 @@
      "imdb_id": "tt0103874",
      "director": "Francis Ford Coppola",
      "actors": "Gary Oldman, Winona Ryder, Anthony Hopkins, Keanu Reeves"
+    },
+    {
+     "title": "Der Leopard",
+     "genres": [
+      "Drama",
+      "Historie",
+      "Krieg"
+     ],
+     "year": "1963",
+     "runtime": 185,
+     "fsk": null,
+     "poster": "https://allekinos.de/posters/1766.jpg",
+     "plot": "Zur Zeit der Einigungsbestrebungen Garibaldis in Italien um die Mitte des 19. Jahrhunderts: Ein alter Fürst arrangiert sich oberflächlich mit den aufstrebenden bürgerlich-liberalen Kräften, indem er seinen Neffen mit der Tochter des opportunistischen Bürgermeisters verheiratet. Gleichzeitig aber verweigert er seine Mitarbeit am neuen Königreich Italien. Bei einem Ball begegnen sich schließlich alte und neue Gesellschaft zu einem grandiosen Totentanz. Ein bewegendes historisches und gesellschaftliches Panoramabild von faszinierender Schönheit und analytischer Schärfe. Viscontis Sympathie gilt der überlebten Herrschaftsschicht, die dem Volk nähersteht als die bürgerlichen Emporkömmlinge, die für ihn eine direkte Verbindungslinie zum Mussolini-Faschismus darstellen. Dieser Dialektik entsprechend bewegt sich der Stil des Films zwischen blühender Pracht und morbidem Glanz.",
+     "cinemas": [
+      {
+       "name": "Kino im DFF (Filmmuseum)",
+       "address": "Schaumainkai 41",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-26",
+         "time": "18:30",
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3708819376&bgswitch=false&resize=false"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "7.7",
+     "tmdb_id": "1040",
+     "imdb_id": "tt0057091",
+     "director": "Luchino Visconti",
+     "actors": "Burt Lancaster, Claudia Cardinale, Alain Delon, Paolo Stoppa"
     }
    ]
   },
   "Darmstadt": {
    "optional": true,
    "movies": [
-    {
-     "title": "Wir, das Orchester",
-     "genres": [
-      "Dokumentation",
-      "Musik"
-     ],
-     "year": "2025",
-     "runtime": 90,
-     "fsk": "0",
-     "poster": "https://allekinos.de/posters/313953.jpg",
-     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
-     "cinemas": [
-      {
-       "name": "Citydome Darmstadt",
-       "address": "Wilhelminenstrasse 9 Fussgängerzone",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "15:15",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/EAC54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-20",
-         "time": "18:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/1BC54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-22",
-         "time": "17:30",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/FAC54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-25",
-         "time": "15:15",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/13D54000023SPADYMD"
-        }
-       ]
-      },
-      {
-       "name": "programmkino rex",
-       "address": "",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2026-12-26",
-         "time": "15:15",
-         "url": "https://www.kinopolis.de/rx/programm/vorstellung/23D54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "15:15",
-         "url": "https://www.kinopolis.de/rx/programm/vorstellung/33D54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "17:30",
-         "url": "https://www.kinopolis.de/rx/programm/vorstellung/43D54000023SPADYMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1459622",
-     "imdb_id": "tt39183481",
-     "director": "Philippe Béziat",
-     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
-    },
-    {
-     "title": "You Can See Everything",
-     "genres": [
-      "Dokumentation"
-     ],
-     "year": "2026",
-     "runtime": 174,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000051707.jpg",
-     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
-     "cinemas": [
-      {
-       "name": "Citydome Darmstadt",
-       "address": "Wilhelminenstrasse 9 Fussgängerzone",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "17:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/6CC54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-20",
-         "time": "17:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/7CC54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-21",
-         "time": "16:30",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/4CC54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-22",
-         "time": "16:30",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/5CC54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-23",
-         "time": "17:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/1CC54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "16:40",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/F4D54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "16:30",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/E4D54000023SPADYMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.9",
-     "tmdb_rating": "8.3",
-     "tmdb_id": "1765072",
-     "imdb_id": "tt45368240",
-     "director": "Nathan Fielder, Lance Oppenheim",
-     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
-    },
-    {
-     "title": "Der Festländer",
-     "genres": [
-      "Drama",
-      "Fantasy",
-      "Komödie"
-     ],
-     "year": "2026",
-     "runtime": 103,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000037197.jpg",
-     "plot": "Auf einer der Orkney-Inseln schlagen sich die Geschwister Isla und Sandy mit der Jagd auf Seevögel, dem Weitererzählen der Geschichten ihrer Vorfahren und der Verteidigung der Insel gegen die gefürchteten „Festländer“ durch. Ihre Welt wird durch die Ankunft eines unbeholfenen Gemeindemitarbeiters auf den Kopf gestellt, der gekommen ist, um sie aus ihrer Heimat zu vertreiben.",
-     "cinemas": [
-      {
-       "name": "Citydome Darmstadt",
-       "address": "Wilhelminenstrasse 9 Fussgängerzone",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2026-12-20",
-         "time": "20:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/97C54000023SPADYMD"
-        }
-       ]
-      },
-      {
-       "name": "programmkino rex",
-       "address": "Wilhelminenstrasse 9",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "17:15",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/87C54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "20:00",
-         "url": "https://www.kinopolis.de/rx/programm/vorstellung/B1D54000023SPADYMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "7.2",
-     "tmdb_id": "1554956",
-     "imdb_id": "tt36980182",
-     "director": "Louis Paxton",
-     "actors": "Domhnall Gleeson, Gayle Rankin, Grant O'Rourke, Emun Elliott"
-    },
     {
      "title": "La Bola Negra",
      "genres": [
@@ -2338,6 +1939,63 @@
      "imdb_id": "tt35511966",
      "director": "Javier Ambrossi, Javier Calvo",
      "actors": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes"
+    },
+    {
+     "title": "You Can See Everything",
+     "genres": [
+      "Dokumentation"
+     ],
+     "year": "2026",
+     "runtime": 174,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/1000051707.jpg",
+     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
+     "cinemas": [
+      {
+       "name": "Citydome Darmstadt",
+       "address": "Wilhelminenstrasse 9 Fussgängerzone",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2026-12-20",
+         "time": "17:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/7CC54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-21",
+         "time": "16:30",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/4CC54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-22",
+         "time": "16:30",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/5CC54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-23",
+         "time": "17:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/1CC54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "16:40",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/F4D54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "16:30",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/E4D54000023SPADYMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.9",
+     "tmdb_rating": "8.3",
+     "tmdb_id": "1765072",
+     "imdb_id": "tt45368240",
+     "director": "Nathan Fielder, Lance Oppenheim",
+     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
     },
     {
      "title": "2 Aile Arasında",
@@ -2391,6 +2049,117 @@
      "imdb_id": "tt43350807",
      "director": "Ozan Açıktan",
      "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
+    },
+    {
+     "title": "Wir, das Orchester",
+     "genres": [
+      "Dokumentation",
+      "Musik"
+     ],
+     "year": "2025",
+     "runtime": 90,
+     "fsk": "0",
+     "poster": "https://allekinos.de/posters/313953.jpg",
+     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
+     "cinemas": [
+      {
+       "name": "Citydome Darmstadt",
+       "address": "Wilhelminenstrasse 9 Fussgängerzone",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2026-12-20",
+         "time": "18:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/1BC54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-22",
+         "time": "17:30",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/FAC54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-25",
+         "time": "15:15",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/13D54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-26",
+         "time": "15:15",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/23D54000023SPADYMD"
+        }
+       ]
+      },
+      {
+       "name": "programmkino rex",
+       "address": "",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2026-12-27",
+         "time": "15:15",
+         "url": "https://www.kinopolis.de/rx/programm/vorstellung/33D54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "17:30",
+         "url": "https://www.kinopolis.de/rx/programm/vorstellung/43D54000023SPADYMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "6.8",
+     "tmdb_id": "1459622",
+     "imdb_id": "tt39183481",
+     "director": "Philippe Béziat",
+     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
+    },
+    {
+     "title": "Der Festländer",
+     "genres": [
+      "Drama",
+      "Fantasy",
+      "Komödie"
+     ],
+     "year": "2026",
+     "runtime": 103,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/1000037197.jpg",
+     "plot": "Auf einer der Orkney-Inseln schlagen sich die Geschwister Isla und Sandy mit der Jagd auf Seevögel, dem Weitererzählen der Geschichten ihrer Vorfahren und der Verteidigung der Insel gegen die gefürchteten „Festländer“ durch. Ihre Welt wird durch die Ankunft eines unbeholfenen Gemeindemitarbeiters auf den Kopf gestellt, der gekommen ist, um sie aus ihrer Heimat zu vertreiben.",
+     "cinemas": [
+      {
+       "name": "Citydome Darmstadt",
+       "address": "Wilhelminenstrasse 9 Fussgängerzone",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2026-12-20",
+         "time": "20:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/97C54000023SPADYMD"
+        }
+       ]
+      },
+      {
+       "name": "programmkino rex",
+       "address": "",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2026-12-27",
+         "time": "20:00",
+         "url": "https://www.kinopolis.de/rx/programm/vorstellung/B1D54000023SPADYMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "7.2",
+     "tmdb_id": "1554956",
+     "imdb_id": "tt36980182",
+     "director": "Louis Paxton",
+     "actors": "Domhnall Gleeson, Gayle Rankin, Grant O'Rourke, Emun Elliott"
     },
     {
      "title": "Wild Horse Nine",
@@ -2519,6 +2288,11 @@
        "city": "Darmstadt",
        "showtimes": [
         {
+         "date": "2026-12-24",
+         "time": "13:45",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/7FC54000023SPADYMD"
+        },
+        {
          "date": "2026-12-25",
          "time": "13:30",
          "url": "https://www.kinopolis.de/cd/programm/vorstellung/6FC54000023SPADYMD"
@@ -2643,11 +2417,6 @@
        "address": "Main-Taunus-Zentrum",
        "city": "Sulzbach (Taunus)",
        "showtimes": [
-        {
-         "date": "2026-12-19",
-         "time": "14:50",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/5B385000023SXHKWMD"
-        },
         {
          "date": "2026-12-20",
          "time": "14:50",
@@ -2850,7 +2619,7 @@
    "optional": true,
    "movies": [
     {
-     "title": "Dune: Part Three",
+     "title": "Dune 3",
      "genres": [
       "Abenteuer",
       "Action",
@@ -2881,8 +2650,8 @@
       }
      ],
      "version": "OmU",
-     "imdb_rating": "7.9",
-     "tmdb_rating": "7.3",
+     "imdb_rating": "",
+     "tmdb_rating": "7.4",
      "tmdb_id": "1170608",
      "imdb_id": "tt31378509",
      "director": "Denis Villeneuve",
