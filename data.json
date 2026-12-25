@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T13:29:17.993669+00:00",
+ "generated_at": "2026-12-25T21:16:46.420715+00:00",
  "warnings": [],
  "sources": {
   "allekinos-Wiesbaden": {
    "ok": true,
-   "count": 3,
+   "count": 4,
    "from_cache": false
   },
   "allekinos-Mainz": {
@@ -14,12 +14,12 @@
   },
   "allekinos-Frankfurt am Main": {
    "ok": true,
-   "count": 19,
+   "count": 18,
    "from_cache": false
   },
   "allekinos-Darmstadt": {
    "ok": true,
-   "count": 9,
+   "count": 10,
    "from_cache": false
   },
   "allekinos-Sulzbach (Taunus)": {
@@ -72,80 +72,6 @@
   "Wiesbaden": {
    "optional": false,
    "movies": [
-    {
-     "title": "You Can See Everything",
-     "genres": [
-      "Dokumentation"
-     ],
-     "year": "2026",
-     "runtime": 174,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000051707.jpg",
-     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
-     "cinemas": [
-      {
-       "name": "Cineplex Apollo-Center Wiesbaden",
-       "address": "Moritzstrasse 6",
-       "city": "Wiesbaden",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "19:30",
-         "url": "https://tickets.cineplex.de/checkout/344/FA3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "19:30",
-         "url": "https://tickets.cineplex.de/checkout/344/0C3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-28",
-         "time": "19:30",
-         "url": "https://tickets.cineplex.de/checkout/344/2C3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "19:30",
-         "url": "https://tickets.cineplex.de/checkout/344/3C3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "19:30",
-         "url": "https://tickets.cineplex.de/checkout/344/4C3A3000023DPIEDDD"
-        }
-       ]
-      },
-      {
-       "name": "Murnau-Filmtheater",
-       "address": "Murnaustraße 6",
-       "city": "Wiesbaden",
-       "showtimes": [
-        {
-         "date": "2027-01-21",
-         "time": "19:45",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2280429231&showId=3556529902&bgswitch=false&resize=false#/show/2280429231/3740021116"
-        },
-        {
-         "date": "2027-01-23",
-         "time": "16:15",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2280429231&showId=3556529902&bgswitch=false&resize=false#/show/2280429231/3740021298"
-        },
-        {
-         "date": "2027-01-24",
-         "time": "19:00",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2280429231&showId=3556529902&bgswitch=false&resize=false#/show/2280429231/3740021392"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.9",
-     "tmdb_rating": "8.3",
-     "tmdb_id": "1765072",
-     "imdb_id": "tt45368240",
-     "director": "Nathan Fielder, Lance Oppenheim",
-     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
-    },
     {
      "title": "2 Aile Arasında",
      "genres": [
@@ -211,7 +137,7 @@
       "Animation",
       "Familie"
      ],
-     "year": "2025",
+     "year": "2026",
      "runtime": 90,
      "fsk": null,
      "poster": "https://allekinos.de/posters/1000029965.jpg",
@@ -259,23 +185,94 @@
      "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
     },
     {
-     "title": "We Are All Strangers",
-     "genres": [],
+     "title": "You Can See Everything",
+     "genres": [
+      "Dokumentation"
+     ],
      "year": "2026",
-     "runtime": 160,
+     "runtime": 174,
      "fsk": "12",
-     "poster": "https://vk-wiesbaden.inet-mainz.de/xml/get_image/169614",
+     "poster": "https://allekinos.de/posters/1000051707.jpg",
+     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
+     "cinemas": [
+      {
+       "name": "Cineplex Apollo-Center Wiesbaden",
+       "address": "Moritzstrasse 6",
+       "city": "Wiesbaden",
+       "showtimes": [
+        {
+         "date": "2026-12-26",
+         "time": "19:30",
+         "url": "https://tickets.cineplex.de/checkout/344/0C3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-28",
+         "time": "19:30",
+         "url": "https://tickets.cineplex.de/checkout/344/2C3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "19:30",
+         "url": "https://tickets.cineplex.de/checkout/344/3C3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "19:30",
+         "url": "https://tickets.cineplex.de/checkout/344/4C3A3000023DPIEDDD"
+        }
+       ]
+      },
+      {
+       "name": "Murnau-Filmtheater",
+       "address": "Murnaustraße 6",
+       "city": "Wiesbaden",
+       "showtimes": [
+        {
+         "date": "2027-01-21",
+         "time": "19:45",
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2280429231&showId=3556529902&bgswitch=false&resize=false#/show/2280429231/3740021116"
+        },
+        {
+         "date": "2027-01-23",
+         "time": "16:15",
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2280429231&showId=3556529902&bgswitch=false&resize=false#/show/2280429231/3740021298"
+        },
+        {
+         "date": "2027-01-24",
+         "time": "19:00",
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2280429231&showId=3556529902&bgswitch=false&resize=false#/show/2280429231/3740021392"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.9",
+     "tmdb_rating": "8.3",
+     "tmdb_id": "1765072",
+     "imdb_id": "tt45368240",
+     "director": "Nathan Fielder, Lance Oppenheim",
+     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
+    },
+    {
+     "title": "We Are All Strangers",
+     "genres": [
+      "Tragikomödie"
+     ],
+     "year": "2026",
+     "runtime": 157,
+     "fsk": "6",
+     "poster": "https://allekinos.de/posters/294374.webp",
      "plot": "Ein einschneidendes Ereignis zwingt den 21-jährigen Junyang und seine Freundin, sich der Realität zu stellen. Während Junyangs Vater gleichzeitig darum kämpft, ihr bescheidenes Leben zusammenzuhalten, tritt eine Frau in sein Leben, und beide Generationen sind gezwungen, ihre Familie neu zu definieren.",
      "cinemas": [
       {
        "name": "Caligari FilmBühne Wiesbaden",
-       "address": "Marktplatz 9",
+       "address": "Markplatz 9",
        "city": "Wiesbaden",
        "showtimes": [
         {
          "date": "2027-01-01",
          "time": "19:00",
-         "url": "https://caligari.wiesbaden.de/info-networking-event?id=169614&eventId=283852&spfix%3AscheduleId=0&p=sig%3AFNzXBf3dZ6fYl2-T%2C164573%2C%2Fmicrosite%2Fcaligari-filmbuehne%2Fprogrammuebersicht%2Faktuelles-programm.php%2C160416"
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2079319745&showId=3716627619&bgswitch=false&resize=false"
         },
         {
          "date": "2027-01-06",
@@ -1059,63 +1056,6 @@
    "optional": false,
    "movies": [
     {
-     "title": "You Can See Everything",
-     "genres": [
-      "Dokumentation"
-     ],
-     "year": "2026",
-     "runtime": 174,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000051707.jpg",
-     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
-     "cinemas": [
-      {
-       "name": "Capitol Arthouse Mainz",
-       "address": "Neubrunnenstrasse 9",
-       "city": "Mainz",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "15:00",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15457/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15458/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15459/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-28",
-         "time": "15:00",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15460/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15461/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15462/you-can-see-everything"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.9",
-     "tmdb_rating": "8.3",
-     "tmdb_id": "1765072",
-     "imdb_id": "tt45368240",
-     "director": "Nathan Fielder, Lance Oppenheim",
-     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
-    },
-    {
      "title": "From Inside Out – Die Architektur von Peter Zumthor",
      "genres": [
       "Dokumentation"
@@ -1151,6 +1091,58 @@
      "imdb_id": "tt43704808",
      "director": "Wim Wenders",
      "actors": "Peter Zumthor, Werner Herzog, Ava DuVernay, Hikari"
+    },
+    {
+     "title": "You Can See Everything",
+     "genres": [
+      "Dokumentation"
+     ],
+     "year": "2026",
+     "runtime": 174,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/1000051707.jpg",
+     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
+     "cinemas": [
+      {
+       "name": "Capitol Arthouse Mainz",
+       "address": "Neubrunnenstrasse 9",
+       "city": "Mainz",
+       "showtimes": [
+        {
+         "date": "2026-12-26",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15458/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15459/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-28",
+         "time": "15:00",
+         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15460/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15461/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15462/you-can-see-everything"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.9",
+     "tmdb_rating": "8.3",
+     "tmdb_id": "1765072",
+     "imdb_id": "tt45368240",
+     "director": "Nathan Fielder, Lance Oppenheim",
+     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
     },
     {
      "title": "2 Aile Arasında",
@@ -1192,7 +1184,7 @@
       "Animation",
       "Familie"
      ],
-     "year": "2025",
+     "year": "2026",
      "runtime": 90,
      "fsk": null,
      "poster": "https://allekinos.de/posters/1000029965.jpg",
@@ -1389,16 +1381,6 @@
        "city": "Frankfurt am Main",
        "showtimes": [
         {
-         "date": "2026-12-25",
-         "time": "14:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41763/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-25",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41799/you-can-see-everything"
-        },
-        {
          "date": "2026-12-26",
          "time": "14:30",
          "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41764/you-can-see-everything"
@@ -1470,374 +1452,6 @@
      "imdb_id": "tt45368240",
      "director": "Nathan Fielder, Lance Oppenheim",
      "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
-    },
-    {
-     "title": "La Bola Negra",
-     "genres": [
-      "Drama"
-     ],
-     "year": "2026",
-     "runtime": 160,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000024810.jpg",
-     "plot": "Drei Leben, drei miteinander verwobene Schicksale, ein gemeinsames Erbe: Die Jahre 1932, 1937 und 2017 umspannend, erzählt LA BOLA NEGRA eine Geschichte von Begehren, Schmerz und der Sehnsucht von Sebastián, Rafael und Alberto, deren Lebenswege untrennbar miteinander verbunden sind. Inspiriert von einem der letzten, unvollendeten Werke Federico García Lorcas, spannt der Film einen Bogen von der Vorkriegszeit Spaniens bis in die Gegenwart.",
-     "cinemas": [
-      {
-       "name": "Harmonie in Sachsenhausen",
-       "address": "Dreieichstrasse 54",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "17:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24106/la-bola-negra"
-        },
-        {
-         "date": "2026-12-25",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24118/la-bola-negra"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "17:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24110/la-bola-negra"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24123/la-bola-negra"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "17:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24111/la-bola-negra"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24124/la-bola-negra"
-        },
-        {
-         "date": "2026-12-28",
-         "time": "17:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24107/la-bola-negra"
-        },
-        {
-         "date": "2026-12-28",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24119/la-bola-negra"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "17:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24108/la-bola-negra"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24120/la-bola-negra"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "17:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24109/la-bola-negra"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.0",
-     "tmdb_rating": "7.8",
-     "tmdb_id": "1422041",
-     "imdb_id": "tt35511966",
-     "director": "Javier Ambrossi, Javier Calvo",
-     "actors": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes"
-    },
-    {
-     "title": "Avengers 5: Doomsday",
-     "genres": [
-      "Abenteuer",
-      "Action"
-     ],
-     "year": "2026",
-     "runtime": 151,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/269068.jpg",
-     "plot": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
-     "cinemas": [
-      {
-       "name": "Eldorado Frankfurt am Main",
-       "address": "Schäfergasse 29",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203083/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-25",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203077/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "14:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203072/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203084/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203078/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "14:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203073/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "14:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203074/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203085/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203079/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "14:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203075/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203086/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203080/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-31",
-         "time": "13:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203062/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-31",
-         "time": "17:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203063/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-31",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203064/avengers-doomsday"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "6.6",
-     "tmdb_id": "1003596",
-     "imdb_id": "tt21357150",
-     "director": "Joe Russo, Anthony Russo",
-     "actors": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal"
-    },
-    {
-     "title": "Weiße Nächte",
-     "genres": [
-      "Drama",
-      "Romanze"
-     ],
-     "year": "1957",
-     "runtime": 102,
-     "fsk": null,
-     "poster": "https://allekinos.de/posters/3597.jpg",
-     "plot": "Mario und Natalia mögen sich, doch eigentlich wartet Natalia Tag für Tag und Nacht für Nacht auf die Rückkehr ihres Geliebten. Luchino Viscontis italienisch-französischer Film mit Maria Schell und Marcello Mastroianni in den Hauptrollen sowie Jean Marais in einer gewichtigen Nebenrolle - nahe an Dostojewskis Vorlage und doch anders.",
-     "cinemas": [
-      {
-       "name": "Kino im DFF (Filmmuseum)",
-       "address": "Schaumainkai 41",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "18:00",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3700247479&bgswitch=false&resize=false"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "7.5",
-     "tmdb_id": "43231",
-     "imdb_id": "tt0050782",
-     "director": "Luchino Visconti",
-     "actors": "Maria Schell, Marcello Mastroianni, Jean Marais, Marcella Rovena"
-    },
-    {
-     "title": "Bram Stoker's Dracula",
-     "genres": [
-      "Drama",
-      "Horror",
-      "Romanze"
-     ],
-     "year": "1992",
-     "runtime": 128,
-     "fsk": null,
-     "poster": "https://allekinos.de/posters/5434.jpg",
-     "plot": "In den Wirren des Krieges mit den Türken verliert der rumänische Prinz Vlad Dracula seine Geliebte und verschwört sich mit den Mächten des Bösen. 400 Jahre später entdeckt der Untote beim Besuch seines Maklers Jonathan Harker ein Bild von dessen Verlobter Mina, das dem seiner Geliebten gleicht. Dracula setzt über nach London, um diese Lucy für sich zu gewinnen. Obwohl ihm die Vampirjäger unter der Führung von Professor Van Helsing auf den Fersen sind, ver- und entführt der Graf die Schöne.",
-     "cinemas": [
-      {
-       "name": "Kino im DFF (Filmmuseum)",
-       "address": "Schaumainkai 41",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "20:30",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3715900409&bgswitch=false&resize=false"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "6.9",
-     "tmdb_rating": "7.4",
-     "tmdb_id": "6114",
-     "imdb_id": "tt0103874",
-     "director": "Francis Ford Coppola",
-     "actors": "Gary Oldman, Winona Ryder, Anthony Hopkins, Keanu Reeves"
-    },
-    {
-     "title": "Wild Horse Nine",
-     "genres": [
-      "Thriller"
-     ],
-     "year": "2026",
-     "runtime": 118,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/298024.jpg",
-     "plot": "Kurz vor dem Militär-Putsch in Chile im Jahr 1973 werden die CIA-Agenten Chris und Lee von ihrem Büroleiter MJ von Santiago auf die Osterinsel entsandt. Vor dem Hintergrund der ikonischen Skulpturen der Insel ringen die langjährigen Partner mit ihrer dunklen Vergangenheit und aktuellen Verschwörungen. Dabei droht Chris’ neu gefundene Freundschaft mit zwei rebellischen Studentinnen die Reise aller in dieses abgelegene Paradies völlig aus dem Ruder laufen zu lassen.",
-     "cinemas": [
-      {
-       "name": "Cinema am Rossmarkt",
-       "address": "Rossmarkt 7",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41793/wild-horse-nine"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41794/wild-horse-nine"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41795/wild-horse-nine"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41797/wild-horse-nine"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41798/wild-horse-nine"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "7.9",
-     "tmdb_id": "891621",
-     "imdb_id": "tt15799564",
-     "director": "Martin McDonagh",
-     "actors": "Sam Rockwell, John Malkovich, Steve Buscemi, Mariana di Girolamo"
-    },
-    {
-     "title": "Dune 3",
-     "genres": [
-      "Abenteuer",
-      "Action",
-      "Sci-Fi"
-     ],
-     "year": "2026",
-     "runtime": 151,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/324508.jpg",
-     "plot": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
-     "cinemas": [
-      {
-       "name": "Harmonie in Sachsenhausen",
-       "address": "Dreieichstrasse 54",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24112/dune-part-three"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24103/dune-part-three"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24104/dune-part-three"
-        },
-        {
-         "date": "2026-12-28",
-         "time": "17:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24105/dune-part-three"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24113/dune-part-three"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24114/dune-part-three"
-        },
-        {
-         "date": "2026-12-31",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24055/dune-part-three"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "7.4",
-     "tmdb_id": "1170608",
-     "imdb_id": "tt31378509",
-     "director": "Denis Villeneuve",
-     "actors": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh"
     },
     {
      "title": "No Good Men",
@@ -1949,6 +1563,230 @@
      "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
     },
     {
+     "title": "Avengers 5: Doomsday",
+     "genres": [
+      "Abenteuer",
+      "Action"
+     ],
+     "year": "2026",
+     "runtime": 151,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/269068.jpg",
+     "plot": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
+     "cinemas": [
+      {
+       "name": "Eldorado Frankfurt am Main",
+       "address": "Schäfergasse 29",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-26",
+         "time": "14:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203072/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-26",
+         "time": "17:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203084/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-26",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203078/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "14:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203073/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "14:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203074/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "17:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203085/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203079/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "14:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203075/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "17:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203086/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203080/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-31",
+         "time": "13:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203062/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-31",
+         "time": "17:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203063/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-31",
+         "time": "20:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203064/avengers-doomsday"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "6.6",
+     "tmdb_id": "1003596",
+     "imdb_id": "tt21357150",
+     "director": "Joe Russo, Anthony Russo",
+     "actors": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal"
+    },
+    {
+     "title": "La Bola Negra",
+     "genres": [
+      "Drama"
+     ],
+     "year": "2026",
+     "runtime": 160,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/1000024810.jpg",
+     "plot": "Drei Leben, drei miteinander verwobene Schicksale, ein gemeinsames Erbe: Die Jahre 1932, 1937 und 2017 umspannend, erzählt LA BOLA NEGRA eine Geschichte von Begehren, Schmerz und der Sehnsucht von Sebastián, Rafael und Alberto, deren Lebenswege untrennbar miteinander verbunden sind. Inspiriert von einem der letzten, unvollendeten Werke Federico García Lorcas, spannt der Film einen Bogen von der Vorkriegszeit Spaniens bis in die Gegenwart.",
+     "cinemas": [
+      {
+       "name": "Harmonie in Sachsenhausen",
+       "address": "Dreieichstrasse 54",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-26",
+         "time": "17:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24110/la-bola-negra"
+        },
+        {
+         "date": "2026-12-26",
+         "time": "20:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24123/la-bola-negra"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "17:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24111/la-bola-negra"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "20:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24124/la-bola-negra"
+        },
+        {
+         "date": "2026-12-28",
+         "time": "17:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24107/la-bola-negra"
+        },
+        {
+         "date": "2026-12-28",
+         "time": "20:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24119/la-bola-negra"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "17:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24108/la-bola-negra"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "20:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24120/la-bola-negra"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "17:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24109/la-bola-negra"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.0",
+     "tmdb_rating": "7.8",
+     "tmdb_id": "1422041",
+     "imdb_id": "tt35511966",
+     "director": "Javier Ambrossi, Javier Calvo",
+     "actors": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes"
+    },
+    {
+     "title": "Dune 3",
+     "genres": [
+      "Abenteuer",
+      "Action",
+      "Sci-Fi"
+     ],
+     "year": "2026",
+     "runtime": 151,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/324508.jpg",
+     "plot": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
+     "cinemas": [
+      {
+       "name": "Harmonie in Sachsenhausen",
+       "address": "Dreieichstrasse 54",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-26",
+         "time": "17:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24103/dune-part-three"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "17:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24104/dune-part-three"
+        },
+        {
+         "date": "2026-12-28",
+         "time": "17:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24105/dune-part-three"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24113/dune-part-three"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24114/dune-part-three"
+        },
+        {
+         "date": "2026-12-31",
+         "time": "20:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24055/dune-part-three"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "7.4",
+     "tmdb_id": "1170608",
+     "imdb_id": "tt31378509",
+     "director": "Denis Villeneuve",
+     "actors": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh"
+    },
+    {
      "title": "Der Leopard",
      "genres": [
       "Drama",
@@ -1981,6 +1819,53 @@
      "imdb_id": "tt0057091",
      "director": "Luchino Visconti",
      "actors": "Burt Lancaster, Claudia Cardinale, Alain Delon, Paolo Stoppa"
+    },
+    {
+     "title": "Wild Horse Nine",
+     "genres": [
+      "Thriller"
+     ],
+     "year": "2026",
+     "runtime": 118,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/298024.jpg",
+     "plot": "Kurz vor dem Militär-Putsch in Chile im Jahr 1973 werden die CIA-Agenten Chris und Lee von ihrem Büroleiter MJ von Santiago auf die Osterinsel entsandt. Vor dem Hintergrund der ikonischen Skulpturen der Insel ringen die langjährigen Partner mit ihrer dunklen Vergangenheit und aktuellen Verschwörungen. Dabei droht Chris’ neu gefundene Freundschaft mit zwei rebellischen Studentinnen die Reise aller in dieses abgelegene Paradies völlig aus dem Ruder laufen zu lassen.",
+     "cinemas": [
+      {
+       "name": "Cinema am Rossmarkt",
+       "address": "Rossmarkt 7",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-26",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41794/wild-horse-nine"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41795/wild-horse-nine"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41797/wild-horse-nine"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41798/wild-horse-nine"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "7.9",
+     "tmdb_id": "891621",
+     "imdb_id": "tt15799564",
+     "director": "Martin McDonagh",
+     "actors": "Sam Rockwell, John Malkovich, Steve Buscemi, Mariana di Girolamo"
     },
     {
      "title": "Die Legende der Prinzessin Kaguya",
@@ -2258,6 +2143,39 @@
      "imdb_id": "tt2326554",
      "director": "Ana Lily Amirpour",
      "actors": "Sheila Vand, Arasch Marandi, Marshall Manesh, Mozhan Navabi"
+    },
+    {
+     "title": "Father Mother Sister Brother",
+     "genres": [
+      "Drama",
+      "Komödie"
+     ],
+     "year": "2025",
+     "runtime": 111,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/326117.jpg",
+     "plot": "Drei Geschichten kreisen um die Beziehungen erwachsener Kinder zu ihren teils distanzierten Eltern und untereinander. Jedes der drei Kapitel spielt in der Gegenwart, jedes in einem anderen Land: FATHER ist im Nordosten der USA angesiedelt, MOTHER in Dublin und SISTER BROTHER in Paris.",
+     "cinemas": [
+      {
+       "name": "Kino im DFF (Filmmuseum)",
+       "address": "Schaumainkai 41",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2027-01-01",
+         "time": "17:00",
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3738276513&bgswitch=false&resize=false"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "6.5",
+     "tmdb_rating": "6.4",
+     "tmdb_id": "1159206",
+     "imdb_id": "tt31189315",
+     "director": "Jim Jarmusch",
+     "actors": "Tom Waits, Adam Driver, Mayim Bialik, Charlotte Rampling"
     }
    ]
   },
@@ -2265,184 +2183,13 @@
    "optional": true,
    "movies": [
     {
-     "title": "Wir, das Orchester",
-     "genres": [
-      "Dokumentation",
-      "Musik"
-     ],
-     "year": "2025",
-     "runtime": 90,
-     "fsk": "0",
-     "poster": "https://allekinos.de/posters/313953.jpg",
-     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
-     "cinemas": [
-      {
-       "name": "Citydome Darmstadt",
-       "address": "Wilhelminenstrasse 9 Fussgängerzone",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "15:15",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/13D54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "15:15",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/23D54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "15:15",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/33D54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "17:30",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/43D54000023SPADYMD"
-        }
-       ]
-      },
-      {
-       "name": "programmkino rex",
-       "address": "",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2027-01-01",
-         "time": "15:00",
-         "url": "https://www.kinopolis.de/rx/programm/vorstellung/AAD54000023SPADYMD"
-        },
-        {
-         "date": "2027-01-04",
-         "time": "17:30",
-         "url": "https://www.kinopolis.de/rx/programm/vorstellung/9AD54000023SPADYMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1459622",
-     "imdb_id": "tt39183481",
-     "director": "Philippe Béziat",
-     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
-    },
-    {
-     "title": "King",
-     "genres": [
-      "Action",
-      "Thriller"
-     ],
-     "year": "2026",
-     "runtime": 197,
-     "fsk": "18",
-     "poster": "https://allekinos.de/posters/1000039097.webp",
-     "plot": "Mentor und Schüler begeben sich auf eine gefährliche Reise, auf der sie ihre Überlebensfähigkeiten angesichts überwältigender Widrigkeiten und einer gnadenlosen Umgebung bis an ihre Grenzen ausreizen.",
-     "cinemas": [
-      {
-       "name": "Citydome Darmstadt",
-       "address": "Wilhelminenstrasse 9 Fussgängerzone",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "19:30",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/1EC54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "20:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/B5D54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "20:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/C5D54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-31",
-         "time": "16:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/C0E54000023SPADYMD"
-        },
-        {
-         "date": "2027-01-03",
-         "time": "19:45",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/D0E54000023SPADYMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "7.3",
-     "tmdb_id": "1145110",
-     "imdb_id": "tt28228084",
-     "director": "Siddharth Anand",
-     "actors": "Shah Rukh Khan, Suhana Khan, Deepika Padukone, अनिल कपूर"
-    },
-    {
-     "title": "2 Aile Arasında",
-     "genres": [
-      "Familie",
-      "Komödie"
-     ],
-     "year": "2026",
-     "runtime": 143,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/324523.jpg",
-     "plot": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
-     "cinemas": [
-      {
-       "name": "Citydome Darmstadt",
-       "address": "Wilhelminenstrasse 9 Fussgängerzone",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "20:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/73D54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "17:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/63D54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "20:15",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/83D54000023SPADYMD"
-        },
-        {
-         "date": "2027-01-01",
-         "time": "19:30",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/88D54000023SPADYMD"
-        },
-        {
-         "date": "2027-01-03",
-         "time": "20:15",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/98D54000023SPADYMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1301248",
-     "imdb_id": "tt43350807",
-     "director": "Ozan Açıktan",
-     "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
-    },
-    {
      "title": "Rafadan Tayfa: Gordion",
      "genres": [
       "Abenteuer",
       "Animation",
       "Familie"
      ],
-     "year": "2025",
+     "year": "2026",
      "runtime": 90,
      "fsk": "6",
      "poster": "https://allekinos.de/posters/1000029965.jpg",
@@ -2498,6 +2245,119 @@
      "imdb_id": "tt39150157",
      "director": "Ismail Fidan",
      "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
+    },
+    {
+     "title": "Wir, das Orchester",
+     "genres": [
+      "Dokumentation",
+      "Musik"
+     ],
+     "year": "2025",
+     "runtime": 90,
+     "fsk": "0",
+     "poster": "https://allekinos.de/posters/313953.jpg",
+     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
+     "cinemas": [
+      {
+       "name": "Citydome Darmstadt",
+       "address": "Wilhelminenstrasse 9 Fussgängerzone",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2026-12-26",
+         "time": "15:15",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/23D54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "15:15",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/33D54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "17:30",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/43D54000023SPADYMD"
+        },
+        {
+         "date": "2027-01-01",
+         "time": "15:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/AAD54000023SPADYMD"
+        }
+       ]
+      },
+      {
+       "name": "programmkino rex",
+       "address": "",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2027-01-01",
+         "time": "15:00",
+         "url": "https://www.kinopolis.de/rx/programm/vorstellung/AAD54000023SPADYMD"
+        },
+        {
+         "date": "2027-01-04",
+         "time": "17:30",
+         "url": "https://www.kinopolis.de/rx/programm/vorstellung/9AD54000023SPADYMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "6.8",
+     "tmdb_id": "1459622",
+     "imdb_id": "tt39183481",
+     "director": "Philippe Béziat",
+     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
+    },
+    {
+     "title": "2 Aile Arasında",
+     "genres": [
+      "Familie",
+      "Komödie"
+     ],
+     "year": "2026",
+     "runtime": 143,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/324523.jpg",
+     "plot": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
+     "cinemas": [
+      {
+       "name": "Citydome Darmstadt",
+       "address": "Wilhelminenstrasse 9 Fussgängerzone",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2026-12-26",
+         "time": "17:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/63D54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "20:15",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/83D54000023SPADYMD"
+        },
+        {
+         "date": "2027-01-01",
+         "time": "19:30",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/88D54000023SPADYMD"
+        },
+        {
+         "date": "2027-01-03",
+         "time": "20:15",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/98D54000023SPADYMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "6.8",
+     "tmdb_id": "1301248",
+     "imdb_id": "tt43350807",
+     "director": "Ozan Açıktan",
+     "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
     },
     {
      "title": "You Can See Everything",
@@ -2623,6 +2483,54 @@
      "actors": "Domhnall Gleeson, Gayle Rankin, Grant O'Rourke, Emun Elliott"
     },
     {
+     "title": "King",
+     "genres": [
+      "Action",
+      "Thriller"
+     ],
+     "year": "2026",
+     "runtime": 197,
+     "fsk": "18",
+     "poster": "https://allekinos.de/posters/1000039097.webp",
+     "plot": "Mentor und Schüler begeben sich auf eine gefährliche Reise, auf der sie ihre Überlebensfähigkeiten angesichts überwältigender Widrigkeiten und einer gnadenlosen Umgebung bis an ihre Grenzen ausreizen.",
+     "cinemas": [
+      {
+       "name": "Citydome Darmstadt",
+       "address": "Wilhelminenstrasse 9 Fussgängerzone",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2026-12-27",
+         "time": "20:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/B5D54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "20:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/C5D54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-31",
+         "time": "16:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/C0E54000023SPADYMD"
+        },
+        {
+         "date": "2027-01-03",
+         "time": "19:45",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/D0E54000023SPADYMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "7.0",
+     "tmdb_id": "1145110",
+     "imdb_id": "tt28228084",
+     "director": "सिद्धार्थ आनंद",
+     "actors": "Shah Rukh Khan, Suhana Khan, Deepika Padukone, अनिल कपूर"
+    },
+    {
      "title": "BTS World Tour ‘ARIRANG’ In Jakarta",
      "genres": [
       "Konzert"
@@ -2687,17 +2595,21 @@
      "actors": "Sam Rockwell, John Malkovich, Steve Buscemi, Mariana di Girolamo"
     },
     {
-     "title": "Kazim: Yarim Kalan",
-     "genres": [],
+     "title": "Kazım: Yarım Kalan",
+     "genres": [
+      "Biopic",
+      "Drama",
+      "Musik"
+     ],
      "year": "2026",
-     "runtime": 142,
+     "runtime": 135,
      "fsk": "12",
-     "poster": "https://trailer.kinopolis.de/grafiken/plakate_608x860/307931.jpg",
+     "poster": "https://allekinos.de/posters/1000054377.jpg",
      "plot": "Das Drama erzählt die Lebensgeschichte des türkischen Musikers Kazım Koyuncu, einem Pionier des Schwarzmeer-Rocks. Aufgewachsen im Schatten der Tschernobyl-Katastrophe und geprägt von den Volksliedern seiner Heimat, verbindet er im Istanbul (Beyoğlu) der 1990er-Jahre die lasische Sprache und Kultur mit moderner Rockmusik. Der Film beleuchtet seinen Weg zwischen Rebellion, Freundschaft, Liebe sowie seinem Engagement für die Gesundheit der Menschen an der Schwarzmeerküste.",
      "cinemas": [
       {
        "name": "Citydome Darmstadt",
-       "address": "",
+       "address": "Wilhelminenstrasse 9 Fussgängerzone",
        "city": "Darmstadt",
        "showtimes": [
         {
@@ -2792,146 +2704,13 @@
    "optional": true,
    "movies": [
     {
-     "title": "You Can See Everything",
-     "genres": [
-      "Dokumentation"
-     ],
-     "year": "2026",
-     "runtime": 174,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000051707.jpg",
-     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
-     "cinemas": [
-      {
-       "name": "Kinopolis Main-Taunus",
-       "address": "Main-Taunus-Zentrum",
-       "city": "Sulzbach (Taunus)",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "16:25",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/33485000023SXHKWMD"
-        },
-        {
-         "date": "2026-12-28",
-         "time": "19:45",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/9D385000023SXHKWMD"
-        },
-        {
-         "date": "2027-01-04",
-         "time": "19:40",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/25585000023SXHKWMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.9",
-     "tmdb_rating": "8.3",
-     "tmdb_id": "1765072",
-     "imdb_id": "tt45368240",
-     "director": "Nathan Fielder, Lance Oppenheim",
-     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
-    },
-    {
-     "title": "King",
-     "genres": [
-      "Action",
-      "Thriller"
-     ],
-     "year": "2026",
-     "runtime": 197,
-     "fsk": "18",
-     "poster": "https://allekinos.de/posters/1000039097.webp",
-     "plot": "Mentor und Schüler begeben sich auf eine gefährliche Reise, auf der sie ihre Überlebensfähigkeiten angesichts überwältigender Widrigkeiten und einer gnadenlosen Umgebung bis an ihre Grenzen ausreizen.",
-     "cinemas": [
-      {
-       "name": "Kinopolis Main-Taunus",
-       "address": "Main-Taunus-Zentrum",
-       "city": "Sulzbach (Taunus)",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "17:15",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/99585000023SXHKWMD"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "20:15",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/09485000023SXHKWMD"
-        },
-        {
-         "date": "2026-12-31",
-         "time": "13:30",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/AC485000023SXHKWMD"
-        },
-        {
-         "date": "2027-01-02",
-         "time": "19:25",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/B9585000023SXHKWMD"
-        },
-        {
-         "date": "2027-01-03",
-         "time": "20:15",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/BC485000023SXHKWMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "7.3",
-     "tmdb_id": "1145110",
-     "imdb_id": "tt28228084",
-     "director": "Siddharth Anand",
-     "actors": "Shah Rukh Khan, Suhana Khan, Deepika Padukone, अनिल कपूर"
-    },
-    {
-     "title": "2 Aile Arasında",
-     "genres": [
-      "Familie",
-      "Komödie"
-     ],
-     "year": "2026",
-     "runtime": 143,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/324523.jpg",
-     "plot": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
-     "cinemas": [
-      {
-       "name": "Kinopolis Main-Taunus",
-       "address": "Main-Taunus-Zentrum",
-       "city": "Sulzbach (Taunus)",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "19:45",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/F7485000023SXHKWMD"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "19:45",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/08485000023SXHKWMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1301248",
-     "imdb_id": "tt43350807",
-     "director": "Ozan Açıktan",
-     "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
-    },
-    {
      "title": "Rafadan Tayfa: Gordion",
      "genres": [
       "Abenteuer",
       "Animation",
       "Familie"
      ],
-     "year": "2025",
+     "year": "2026",
      "runtime": 90,
      "fsk": "6",
      "poster": "https://allekinos.de/posters/1000029965.jpg",
@@ -2984,6 +2763,91 @@
      "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
     },
     {
+     "title": "King",
+     "genres": [
+      "Action",
+      "Thriller"
+     ],
+     "year": "2026",
+     "runtime": 197,
+     "fsk": "18",
+     "poster": "https://allekinos.de/posters/1000039097.webp",
+     "plot": "Mentor und Schüler begeben sich auf eine gefährliche Reise, auf der sie ihre Überlebensfähigkeiten angesichts überwältigender Widrigkeiten und einer gnadenlosen Umgebung bis an ihre Grenzen ausreizen.",
+     "cinemas": [
+      {
+       "name": "Kinopolis Main-Taunus",
+       "address": "Main-Taunus-Zentrum",
+       "city": "Sulzbach (Taunus)",
+       "showtimes": [
+        {
+         "date": "2026-12-27",
+         "time": "20:15",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/09485000023SXHKWMD"
+        },
+        {
+         "date": "2026-12-31",
+         "time": "13:30",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/AC485000023SXHKWMD"
+        },
+        {
+         "date": "2027-01-02",
+         "time": "19:25",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/B9585000023SXHKWMD"
+        },
+        {
+         "date": "2027-01-03",
+         "time": "20:15",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/BC485000023SXHKWMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "7.0",
+     "tmdb_id": "1145110",
+     "imdb_id": "tt28228084",
+     "director": "सिद्धार्थ आनंद",
+     "actors": "Shah Rukh Khan, Suhana Khan, Deepika Padukone, अनिल कपूर"
+    },
+    {
+     "title": "You Can See Everything",
+     "genres": [
+      "Dokumentation"
+     ],
+     "year": "2026",
+     "runtime": 174,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/1000051707.jpg",
+     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
+     "cinemas": [
+      {
+       "name": "Kinopolis Main-Taunus",
+       "address": "Main-Taunus-Zentrum",
+       "city": "Sulzbach (Taunus)",
+       "showtimes": [
+        {
+         "date": "2026-12-28",
+         "time": "19:45",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/9D385000023SXHKWMD"
+        },
+        {
+         "date": "2027-01-04",
+         "time": "19:40",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/25585000023SXHKWMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.9",
+     "tmdb_rating": "8.3",
+     "tmdb_id": "1765072",
+     "imdb_id": "tt45368240",
+     "director": "Nathan Fielder, Lance Oppenheim",
+     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
+    },
+    {
      "title": "BTS World Tour ‘ARIRANG’ In Jakarta",
      "genres": [
       "Konzert"
@@ -3014,6 +2878,39 @@
      "imdb_id": "tt50488328",
      "director": "Ha Jung-jae",
      "actors": "RM, Jin, SUGA, j-hope"
+    },
+    {
+     "title": "2 Aile Arasında",
+     "genres": [
+      "Familie",
+      "Komödie"
+     ],
+     "year": "2026",
+     "runtime": 143,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/324523.jpg",
+     "plot": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
+     "cinemas": [
+      {
+       "name": "Kinopolis Main-Taunus",
+       "address": "Main-Taunus-Zentrum",
+       "city": "Sulzbach (Taunus)",
+       "showtimes": [
+        {
+         "date": "2026-12-29",
+         "time": "19:45",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/08485000023SXHKWMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "6.8",
+     "tmdb_id": "1301248",
+     "imdb_id": "tt43350807",
+     "director": "Ozan Açıktan",
+     "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
     }
    ]
   },
@@ -3038,11 +2935,6 @@
        "address": "Chinonplatz 6",
        "city": "Hofheim am Taunus",
        "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "19:30",
-         "url": "https://kinotickets.express/hofheim-filmpalast/booking/16518"
-        },
         {
          "date": "2026-12-29",
          "time": "19:30",
