@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:38:54.186200+00:00",
+ "generated_at": "2026-12-25T13:29:17.993669+00:00",
  "warnings": [],
  "sources": {
   "allekinos-Wiesbaden": {
@@ -9,7 +9,7 @@
   },
   "allekinos-Mainz": {
    "ok": true,
-   "count": 9,
+   "count": 8,
    "from_cache": false
   },
   "allekinos-Frankfurt am Main": {
@@ -34,7 +34,7 @@
   },
   "caligari": {
    "ok": true,
-   "count": 15,
+   "count": 16,
    "from_cache": false
   },
   "murnau": {
@@ -72,143 +72,6 @@
   "Wiesbaden": {
    "optional": false,
    "movies": [
-    {
-     "title": "2 Aile Arasında",
-     "genres": [
-      "Familie",
-      "Komödie"
-     ],
-     "year": "2026",
-     "runtime": 143,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/324523.jpg",
-     "plot": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
-     "cinemas": [
-      {
-       "name": "Cineplex Apollo-Center Wiesbaden",
-       "address": "Moritzstrasse 6",
-       "city": "Wiesbaden",
-       "showtimes": [
-        {
-         "date": "2026-12-24",
-         "time": "17:00",
-         "url": "https://tickets.cineplex.de/checkout/344/4F3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-24",
-         "time": "17:30",
-         "url": "https://tickets.cineplex.de/checkout/344/0F3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-24",
-         "time": "20:00",
-         "url": "https://tickets.cineplex.de/checkout/344/5F3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-24",
-         "time": "20:30",
-         "url": "https://tickets.cineplex.de/checkout/344/1F3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-25",
-         "time": "22:45",
-         "url": "https://tickets.cineplex.de/checkout/344/0E3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-25",
-         "time": "23:00",
-         "url": "https://tickets.cineplex.de/checkout/344/5C3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "22:45",
-         "url": "https://tickets.cineplex.de/checkout/344/BC3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "23:00",
-         "url": "https://tickets.cineplex.de/checkout/344/0B3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "19:30",
-         "url": "https://tickets.cineplex.de/checkout/344/1C3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "20:30",
-         "url": "https://tickets.cineplex.de/checkout/344/CD3A3000023DPIEDDD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1301248",
-     "imdb_id": "tt43350807",
-     "director": "Ozan Açıktan",
-     "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
-    },
-    {
-     "title": "Rafadan Tayfa: Gordion",
-     "genres": [
-      "Abenteuer",
-      "Animation",
-      "Familie"
-     ],
-     "year": "2025",
-     "runtime": 90,
-     "fsk": null,
-     "poster": "https://allekinos.de/posters/1000029965.jpg",
-     "plot": "Im sechsten Kinoabenteuer der beliebten Rafadan Tayfa-Reihe tauchen die Freunde in die faszinierende Geschichte der antiken phrygischen Hauptstadt Gordion ein. Mit viel Witz, Spannung und Neugier entdecken sie die Geheimnisse der Vergangenheit und bringen Kindern auf unterhaltsame Weise unser historisches und kulturelles Erbe näher. Ein lehrreiches und spannendes Familienabenteuer aus dem Herzen Anatoliens!",
-     "cinemas": [
-      {
-       "name": "Cineplex Apollo-Center Wiesbaden",
-       "address": "Moritzstrasse 6",
-       "city": "Wiesbaden",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/7C3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/CC3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/DC3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-28",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/EC3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/FC3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/0D3A3000023DPIEDDD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "",
-     "tmdb_id": "1234054",
-     "imdb_id": "tt39150157",
-     "director": "Ismail Fidan",
-     "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
-    },
     {
      "title": "You Can See Everything",
      "genres": [
@@ -282,6 +145,118 @@
      "imdb_id": "tt45368240",
      "director": "Nathan Fielder, Lance Oppenheim",
      "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
+    },
+    {
+     "title": "2 Aile Arasında",
+     "genres": [
+      "Familie",
+      "Komödie"
+     ],
+     "year": "2026",
+     "runtime": 143,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/324523.jpg",
+     "plot": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
+     "cinemas": [
+      {
+       "name": "Cineplex Apollo-Center Wiesbaden",
+       "address": "Moritzstrasse 6",
+       "city": "Wiesbaden",
+       "showtimes": [
+        {
+         "date": "2026-12-25",
+         "time": "22:45",
+         "url": "https://tickets.cineplex.de/checkout/344/0E3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-25",
+         "time": "23:00",
+         "url": "https://tickets.cineplex.de/checkout/344/5C3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-26",
+         "time": "22:45",
+         "url": "https://tickets.cineplex.de/checkout/344/BC3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-26",
+         "time": "23:00",
+         "url": "https://tickets.cineplex.de/checkout/344/0B3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "19:30",
+         "url": "https://tickets.cineplex.de/checkout/344/1C3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "20:30",
+         "url": "https://tickets.cineplex.de/checkout/344/CD3A3000023DPIEDDD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "6.8",
+     "tmdb_id": "1301248",
+     "imdb_id": "tt43350807",
+     "director": "Ozan Açıktan",
+     "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
+    },
+    {
+     "title": "Rafadan Tayfa: Gordion",
+     "genres": [
+      "Abenteuer",
+      "Animation",
+      "Familie"
+     ],
+     "year": "2025",
+     "runtime": 90,
+     "fsk": null,
+     "poster": "https://allekinos.de/posters/1000029965.jpg",
+     "plot": "Im sechsten Kinoabenteuer der beliebten Rafadan Tayfa-Reihe tauchen die Freunde in die faszinierende Geschichte der antiken phrygischen Hauptstadt Gordion ein. Mit viel Witz, Spannung und Neugier entdecken sie die Geheimnisse der Vergangenheit und bringen Kindern auf unterhaltsame Weise unser historisches und kulturelles Erbe näher. Ein lehrreiches und spannendes Familienabenteuer aus dem Herzen Anatoliens!",
+     "cinemas": [
+      {
+       "name": "Cineplex Apollo-Center Wiesbaden",
+       "address": "Moritzstrasse 6",
+       "city": "Wiesbaden",
+       "showtimes": [
+        {
+         "date": "2026-12-26",
+         "time": "13:00",
+         "url": "https://tickets.cineplex.de/checkout/344/CC3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "13:00",
+         "url": "https://tickets.cineplex.de/checkout/344/DC3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-28",
+         "time": "13:00",
+         "url": "https://tickets.cineplex.de/checkout/344/EC3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "13:00",
+         "url": "https://tickets.cineplex.de/checkout/344/FC3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "13:00",
+         "url": "https://tickets.cineplex.de/checkout/344/0D3A3000023DPIEDDD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "",
+     "tmdb_id": "1234054",
+     "imdb_id": "tt39150157",
+     "director": "Ismail Fidan",
+     "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
     },
     {
      "title": "We Are All Strangers",
@@ -914,6 +889,36 @@
      "actors": "Pegah Ahangarani, Jamshid Ahangarani, Manijeh Hekmat"
     },
     {
+     "title": "Homonale: Iván & Hadoum",
+     "genres": [],
+     "year": "2026",
+     "runtime": 103,
+     "fsk": "12",
+     "poster": "https://vk-wiesbaden.inet-mainz.de/xml/get_image/169670",
+     "plot": "Sommer in Südspanien. Iván arbeitet in einer großen Gewächshausanlage und steht kurz vor der langersehnten Beförderung zum Manager, die ihm und seiner Familie ein besseres Leben ermöglichen soll. Doch als die schöne Hadoum als neue Saisonkraft in den Betrieb kommt, erwachen",
+     "cinemas": [
+      {
+       "name": "Caligari FilmBühne Wiesbaden",
+       "address": "Marktplatz 9",
+       "city": "Wiesbaden",
+       "showtimes": [
+        {
+         "date": "2027-01-24",
+         "time": "17:30",
+         "url": "https://caligari.wiesbaden.de/info-networking-event?id=169670&eventId=283908&spfix%3AscheduleId=0&p=sig%3AFNzXBf3dZ6fYl2-T%2C164573%2C%2Fmicrosite%2Fcaligari-filmbuehne%2Fprogrammuebersicht%2Faktuelles-programm.php%2C160416"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "",
+     "tmdb_id": "",
+     "imdb_id": "",
+     "director": "",
+     "actors": ""
+    },
+    {
      "title": "Leica – Ein Jahrhundert In Bildern",
      "genres": [],
      "year": null,
@@ -1053,39 +1058,6 @@
   "Mainz": {
    "optional": false,
    "movies": [
-    {
-     "title": "Wir, das Orchester",
-     "genres": [
-      "Dokumentation",
-      "Musik"
-     ],
-     "year": "2025",
-     "runtime": 90,
-     "fsk": "0",
-     "poster": "https://allekinos.de/posters/313953.jpg",
-     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
-     "cinemas": [
-      {
-       "name": "Capitol Arthouse Mainz",
-       "address": "Neubrunnenstrasse 9",
-       "city": "Mainz",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "13:00",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15456/wir-das-orchester"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1459622",
-     "imdb_id": "tt39183481",
-     "director": "Philippe Béziat",
-     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
-    },
     {
      "title": "You Can See Everything",
      "genres": [
@@ -1401,142 +1373,6 @@
    "optional": true,
    "movies": [
     {
-     "title": "Wir, das Orchester",
-     "genres": [
-      "Dokumentation",
-      "Musik"
-     ],
-     "year": "2025",
-     "runtime": 90,
-     "fsk": "0",
-     "poster": "https://allekinos.de/posters/313953.jpg",
-     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
-     "cinemas": [
-      {
-       "name": "Cinema am Rossmarkt",
-       "address": "Rossmarkt 7",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "12:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41731/wir-das-orchester"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "12:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41732/wir-das-orchester"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "12:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41733/wir-das-orchester"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1459622",
-     "imdb_id": "tt39183481",
-     "director": "Philippe Béziat",
-     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
-    },
-    {
-     "title": "Avengers 5: Doomsday",
-     "genres": [
-      "Abenteuer",
-      "Action"
-     ],
-     "year": "2026",
-     "runtime": 151,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/269068.jpg",
-     "plot": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
-     "cinemas": [
-      {
-       "name": "Eldorado Frankfurt am Main",
-       "address": "Schäfergasse 29",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "14:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203071/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-25",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203083/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-25",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203077/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "14:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203072/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203084/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203078/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "14:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203073/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "14:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203074/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203085/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203079/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "14:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203075/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203086/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203080/avengers-doomsday"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "6.6",
-     "tmdb_id": "1003596",
-     "imdb_id": "tt21357150",
-     "director": "Joe Russo, Anthony Russo",
-     "actors": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal"
-    },
-    {
      "title": "You Can See Everything",
      "genres": [
       "Dokumentation"
@@ -1718,6 +1554,109 @@
      "actors": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes"
     },
     {
+     "title": "Avengers 5: Doomsday",
+     "genres": [
+      "Abenteuer",
+      "Action"
+     ],
+     "year": "2026",
+     "runtime": 151,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/269068.jpg",
+     "plot": "Geliebte Helden aus drei unterschiedlichen Universen befinden sich auf einem tödlichen Kollisionskurs und sehen sich einer existenziellen Bedrohung gegenüber, wie sie sie noch nie zuvor erlebt haben.",
+     "cinemas": [
+      {
+       "name": "Eldorado Frankfurt am Main",
+       "address": "Schäfergasse 29",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-25",
+         "time": "17:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203083/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-25",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203077/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-26",
+         "time": "14:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203072/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-26",
+         "time": "17:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203084/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-26",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203078/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "14:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203073/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "14:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203074/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "17:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203085/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203079/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "14:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203075/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "17:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203086/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203080/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-31",
+         "time": "13:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203062/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-31",
+         "time": "17:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203063/avengers-doomsday"
+        },
+        {
+         "date": "2026-12-31",
+         "time": "20:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203064/avengers-doomsday"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "6.6",
+     "tmdb_id": "1003596",
+     "imdb_id": "tt21357150",
+     "director": "Joe Russo, Anthony Russo",
+     "actors": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal"
+    },
+    {
      "title": "Weiße Nächte",
      "genres": [
       "Drama",
@@ -1883,13 +1822,18 @@
          "date": "2026-12-30",
          "time": "20:45",
          "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24114/dune-part-three"
+        },
+        {
+         "date": "2026-12-31",
+         "time": "20:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24055/dune-part-three"
         }
        ]
       }
      ],
      "version": "OmU",
      "imdb_rating": "",
-     "tmdb_rating": "7.5",
+     "tmdb_rating": "7.4",
      "tmdb_id": "1170608",
      "imdb_id": "tt31378509",
      "director": "Denis Villeneuve",
@@ -1965,6 +1909,44 @@
      "imdb_id": "tt0106332",
      "director": "陈凯歌",
      "actors": "Leslie Cheung, Zhang Fengyi, Gong Li, 吕齐"
+    },
+    {
+     "title": "Wir, das Orchester",
+     "genres": [
+      "Dokumentation",
+      "Musik"
+     ],
+     "year": "2025",
+     "runtime": 90,
+     "fsk": "0",
+     "poster": "https://allekinos.de/posters/313953.jpg",
+     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
+     "cinemas": [
+      {
+       "name": "Cinema am Rossmarkt",
+       "address": "Rossmarkt 7",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-26",
+         "time": "12:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41732/wir-das-orchester"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "12:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41733/wir-das-orchester"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "6.8",
+     "tmdb_id": "1459622",
+     "imdb_id": "tt39183481",
+     "director": "Philippe Béziat",
+     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
     },
     {
      "title": "Der Leopard",
@@ -2283,75 +2265,6 @@
    "optional": true,
    "movies": [
     {
-     "title": "Rafadan Tayfa: Gordion",
-     "genres": [
-      "Abenteuer",
-      "Animation",
-      "Familie"
-     ],
-     "year": "2025",
-     "runtime": 90,
-     "fsk": "6",
-     "poster": "https://allekinos.de/posters/1000029965.jpg",
-     "plot": "Im sechsten Kinoabenteuer der beliebten Rafadan Tayfa-Reihe tauchen die Freunde in die faszinierende Geschichte der antiken phrygischen Hauptstadt Gordion ein. Mit viel Witz, Spannung und Neugier entdecken sie die Geheimnisse der Vergangenheit und bringen Kindern auf unterhaltsame Weise unser historisches und kulturelles Erbe näher. Ein lehrreiches und spannendes Familienabenteuer aus dem Herzen Anatoliens!",
-     "cinemas": [
-      {
-       "name": "Citydome Darmstadt",
-       "address": "Wilhelminenstrasse 9 Fussgängerzone",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "13:30",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/6FC54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "14:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/8FC54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-28",
-         "time": "17:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/AFC54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "17:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/9FC54000023SPADYMD"
-        },
-        {
-         "date": "2026-12-31",
-         "time": "13:30",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/09D54000023SPADYMD"
-        },
-        {
-         "date": "2027-01-02",
-         "time": "13:30",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/D8D54000023SPADYMD"
-        },
-        {
-         "date": "2027-01-04",
-         "time": "13:30",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/E8D54000023SPADYMD"
-        },
-        {
-         "date": "2027-01-06",
-         "time": "13:30",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/F8D54000023SPADYMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "",
-     "tmdb_id": "1234054",
-     "imdb_id": "tt39150157",
-     "director": "Ismail Fidan",
-     "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
-    },
-    {
      "title": "Wir, das Orchester",
      "genres": [
       "Dokumentation",
@@ -2463,11 +2376,11 @@
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "5.0",
+     "tmdb_rating": "7.3",
      "tmdb_id": "1145110",
      "imdb_id": "tt28228084",
      "director": "Siddharth Anand",
-     "actors": "Shah Rukh Khan, Suhana Khan, Deepika Padukone, Abhishek Bachchan"
+     "actors": "Shah Rukh Khan, Suhana Khan, Deepika Padukone, अनिल कपूर"
     },
     {
      "title": "2 Aile Arasında",
@@ -2521,6 +2434,70 @@
      "imdb_id": "tt43350807",
      "director": "Ozan Açıktan",
      "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
+    },
+    {
+     "title": "Rafadan Tayfa: Gordion",
+     "genres": [
+      "Abenteuer",
+      "Animation",
+      "Familie"
+     ],
+     "year": "2025",
+     "runtime": 90,
+     "fsk": "6",
+     "poster": "https://allekinos.de/posters/1000029965.jpg",
+     "plot": "Im sechsten Kinoabenteuer der beliebten Rafadan Tayfa-Reihe tauchen die Freunde in die faszinierende Geschichte der antiken phrygischen Hauptstadt Gordion ein. Mit viel Witz, Spannung und Neugier entdecken sie die Geheimnisse der Vergangenheit und bringen Kindern auf unterhaltsame Weise unser historisches und kulturelles Erbe näher. Ein lehrreiches und spannendes Familienabenteuer aus dem Herzen Anatoliens!",
+     "cinemas": [
+      {
+       "name": "Citydome Darmstadt",
+       "address": "Wilhelminenstrasse 9 Fussgängerzone",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2026-12-26",
+         "time": "14:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/8FC54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-28",
+         "time": "17:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/AFC54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "17:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/9FC54000023SPADYMD"
+        },
+        {
+         "date": "2026-12-31",
+         "time": "13:30",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/09D54000023SPADYMD"
+        },
+        {
+         "date": "2027-01-02",
+         "time": "13:30",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/D8D54000023SPADYMD"
+        },
+        {
+         "date": "2027-01-04",
+         "time": "13:30",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/E8D54000023SPADYMD"
+        },
+        {
+         "date": "2027-01-06",
+         "time": "13:30",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/F8D54000023SPADYMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "",
+     "tmdb_id": "1234054",
+     "imdb_id": "tt39150157",
+     "director": "Ismail Fidan",
+     "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
     },
     {
      "title": "You Can See Everything",
@@ -2815,75 +2792,6 @@
    "optional": true,
    "movies": [
     {
-     "title": "Rafadan Tayfa: Gordion",
-     "genres": [
-      "Abenteuer",
-      "Animation",
-      "Familie"
-     ],
-     "year": "2025",
-     "runtime": 90,
-     "fsk": "6",
-     "poster": "https://allekinos.de/posters/1000029965.jpg",
-     "plot": "Im sechsten Kinoabenteuer der beliebten Rafadan Tayfa-Reihe tauchen die Freunde in die faszinierende Geschichte der antiken phrygischen Hauptstadt Gordion ein. Mit viel Witz, Spannung und Neugier entdecken sie die Geheimnisse der Vergangenheit und bringen Kindern auf unterhaltsame Weise unser historisches und kulturelles Erbe näher. Ein lehrreiches und spannendes Familienabenteuer aus dem Herzen Anatoliens!",
-     "cinemas": [
-      {
-       "name": "Kinopolis Main-Taunus",
-       "address": "Main-Taunus-Zentrum",
-       "city": "Sulzbach (Taunus)",
-       "showtimes": [
-        {
-         "date": "2026-12-24",
-         "time": "14:45",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/FD285000023SXHKWMD"
-        },
-        {
-         "date": "2026-12-25",
-         "time": "14:00",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/DD385000023SXHKWMD"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "14:00",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/ED385000023SXHKWMD"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "14:00",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/7E385000023SXHKWMD"
-        },
-        {
-         "date": "2026-12-28",
-         "time": "14:00",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/FD385000023SXHKWMD"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "14:00",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/0E385000023SXHKWMD"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "14:00",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/1E385000023SXHKWMD"
-        },
-        {
-         "date": "2027-01-01",
-         "time": "13:30",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/06585000023SXHKWMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "",
-     "tmdb_id": "1234054",
-     "imdb_id": "tt39150157",
-     "director": "Ismail Fidan",
-     "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
-    },
-    {
      "title": "You Can See Everything",
      "genres": [
       "Dokumentation"
@@ -2926,6 +2834,59 @@
      "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
     },
     {
+     "title": "King",
+     "genres": [
+      "Action",
+      "Thriller"
+     ],
+     "year": "2026",
+     "runtime": 197,
+     "fsk": "18",
+     "poster": "https://allekinos.de/posters/1000039097.webp",
+     "plot": "Mentor und Schüler begeben sich auf eine gefährliche Reise, auf der sie ihre Überlebensfähigkeiten angesichts überwältigender Widrigkeiten und einer gnadenlosen Umgebung bis an ihre Grenzen ausreizen.",
+     "cinemas": [
+      {
+       "name": "Kinopolis Main-Taunus",
+       "address": "Main-Taunus-Zentrum",
+       "city": "Sulzbach (Taunus)",
+       "showtimes": [
+        {
+         "date": "2026-12-25",
+         "time": "17:15",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/99585000023SXHKWMD"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "20:15",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/09485000023SXHKWMD"
+        },
+        {
+         "date": "2026-12-31",
+         "time": "13:30",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/AC485000023SXHKWMD"
+        },
+        {
+         "date": "2027-01-02",
+         "time": "19:25",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/B9585000023SXHKWMD"
+        },
+        {
+         "date": "2027-01-03",
+         "time": "20:15",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/BC485000023SXHKWMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "7.3",
+     "tmdb_id": "1145110",
+     "imdb_id": "tt28228084",
+     "director": "Siddharth Anand",
+     "actors": "Shah Rukh Khan, Suhana Khan, Deepika Padukone, अनिल कपूर"
+    },
+    {
      "title": "2 Aile Arasında",
      "genres": [
       "Familie",
@@ -2964,16 +2925,17 @@
      "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
     },
     {
-     "title": "King",
+     "title": "Rafadan Tayfa: Gordion",
      "genres": [
-      "Action",
-      "Thriller"
+      "Abenteuer",
+      "Animation",
+      "Familie"
      ],
-     "year": "2026",
-     "runtime": 197,
-     "fsk": "18",
-     "poster": "https://allekinos.de/posters/1000039097.webp",
-     "plot": "Mentor und Schüler begeben sich auf eine gefährliche Reise, auf der sie ihre Überlebensfähigkeiten angesichts überwältigender Widrigkeiten und einer gnadenlosen Umgebung bis an ihre Grenzen ausreizen.",
+     "year": "2025",
+     "runtime": 90,
+     "fsk": "6",
+     "poster": "https://allekinos.de/posters/1000029965.jpg",
+     "plot": "Im sechsten Kinoabenteuer der beliebten Rafadan Tayfa-Reihe tauchen die Freunde in die faszinierende Geschichte der antiken phrygischen Hauptstadt Gordion ein. Mit viel Witz, Spannung und Neugier entdecken sie die Geheimnisse der Vergangenheit und bringen Kindern auf unterhaltsame Weise unser historisches und kulturelles Erbe näher. Ein lehrreiches und spannendes Familienabenteuer aus dem Herzen Anatoliens!",
      "cinemas": [
       {
        "name": "Kinopolis Main-Taunus",
@@ -2981,35 +2943,45 @@
        "city": "Sulzbach (Taunus)",
        "showtimes": [
         {
+         "date": "2026-12-26",
+         "time": "14:00",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/ED385000023SXHKWMD"
+        },
+        {
          "date": "2026-12-27",
-         "time": "20:15",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/09485000023SXHKWMD"
+         "time": "14:00",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/7E385000023SXHKWMD"
         },
         {
-         "date": "2026-12-31",
+         "date": "2026-12-28",
+         "time": "14:00",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/FD385000023SXHKWMD"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "14:00",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/0E385000023SXHKWMD"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "14:00",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/1E385000023SXHKWMD"
+        },
+        {
+         "date": "2027-01-01",
          "time": "13:30",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/AC485000023SXHKWMD"
-        },
-        {
-         "date": "2027-01-02",
-         "time": "19:25",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/B9585000023SXHKWMD"
-        },
-        {
-         "date": "2027-01-03",
-         "time": "20:15",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/BC485000023SXHKWMD"
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/06585000023SXHKWMD"
         }
        ]
       }
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "5.0",
-     "tmdb_id": "1145110",
-     "imdb_id": "tt28228084",
-     "director": "Siddharth Anand",
-     "actors": "Shah Rukh Khan, Suhana Khan, Deepika Padukone, Abhishek Bachchan"
+     "tmdb_rating": "",
+     "tmdb_id": "1234054",
+     "imdb_id": "tt39150157",
+     "director": "Ismail Fidan",
+     "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
     },
     {
      "title": "BTS World Tour ‘ARIRANG’ In Jakarta",
@@ -3081,7 +3053,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "",
-     "tmdb_rating": "7.5",
+     "tmdb_rating": "7.4",
      "tmdb_id": "1170608",
      "imdb_id": "tt31378509",
      "director": "Denis Villeneuve",
