@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:16:46.420715+00:00",
+ "generated_at": "2026-12-26T12:47:48.448129+00:00",
  "warnings": [],
  "sources": {
   "allekinos-Wiesbaden": {
@@ -14,7 +14,7 @@
   },
   "allekinos-Frankfurt am Main": {
    "ok": true,
-   "count": 18,
+   "count": 17,
    "from_cache": false
   },
   "allekinos-Darmstadt": {
@@ -34,7 +34,7 @@
   },
   "caligari": {
    "ok": true,
-   "count": 16,
+   "count": 17,
    "from_cache": false
   },
   "murnau": {
@@ -49,7 +49,7 @@
   },
   "kinopolis-su": {
    "ok": true,
-   "count": 3,
+   "count": 2,
    "from_cache": false
   },
   "kinopolis-kp": {
@@ -72,118 +72,6 @@
   "Wiesbaden": {
    "optional": false,
    "movies": [
-    {
-     "title": "2 Aile Arasında",
-     "genres": [
-      "Familie",
-      "Komödie"
-     ],
-     "year": "2026",
-     "runtime": 143,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/324523.jpg",
-     "plot": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
-     "cinemas": [
-      {
-       "name": "Cineplex Apollo-Center Wiesbaden",
-       "address": "Moritzstrasse 6",
-       "city": "Wiesbaden",
-       "showtimes": [
-        {
-         "date": "2026-12-25",
-         "time": "22:45",
-         "url": "https://tickets.cineplex.de/checkout/344/0E3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-25",
-         "time": "23:00",
-         "url": "https://tickets.cineplex.de/checkout/344/5C3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "22:45",
-         "url": "https://tickets.cineplex.de/checkout/344/BC3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "23:00",
-         "url": "https://tickets.cineplex.de/checkout/344/0B3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "19:30",
-         "url": "https://tickets.cineplex.de/checkout/344/1C3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "20:30",
-         "url": "https://tickets.cineplex.de/checkout/344/CD3A3000023DPIEDDD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1301248",
-     "imdb_id": "tt43350807",
-     "director": "Ozan Açıktan",
-     "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
-    },
-    {
-     "title": "Rafadan Tayfa: Gordion",
-     "genres": [
-      "Abenteuer",
-      "Animation",
-      "Familie"
-     ],
-     "year": "2026",
-     "runtime": 90,
-     "fsk": null,
-     "poster": "https://allekinos.de/posters/1000029965.jpg",
-     "plot": "Im sechsten Kinoabenteuer der beliebten Rafadan Tayfa-Reihe tauchen die Freunde in die faszinierende Geschichte der antiken phrygischen Hauptstadt Gordion ein. Mit viel Witz, Spannung und Neugier entdecken sie die Geheimnisse der Vergangenheit und bringen Kindern auf unterhaltsame Weise unser historisches und kulturelles Erbe näher. Ein lehrreiches und spannendes Familienabenteuer aus dem Herzen Anatoliens!",
-     "cinemas": [
-      {
-       "name": "Cineplex Apollo-Center Wiesbaden",
-       "address": "Moritzstrasse 6",
-       "city": "Wiesbaden",
-       "showtimes": [
-        {
-         "date": "2026-12-26",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/CC3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/DC3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-28",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/EC3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/FC3A3000023DPIEDDD"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/0D3A3000023DPIEDDD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "",
-     "tmdb_id": "1234054",
-     "imdb_id": "tt39150157",
-     "director": "Ismail Fidan",
-     "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
-    },
     {
      "title": "You Can See Everything",
      "genres": [
@@ -247,11 +135,108 @@
      ],
      "version": "OmU",
      "imdb_rating": "7.9",
-     "tmdb_rating": "8.3",
+     "tmdb_rating": "8.2",
      "tmdb_id": "1765072",
      "imdb_id": "tt45368240",
      "director": "Nathan Fielder, Lance Oppenheim",
      "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
+    },
+    {
+     "title": "2 Aile Arasında",
+     "genres": [
+      "Familie",
+      "Komödie"
+     ],
+     "year": "2026",
+     "runtime": 143,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/324523.jpg",
+     "plot": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
+     "cinemas": [
+      {
+       "name": "Cineplex Apollo-Center Wiesbaden",
+       "address": "Moritzstrasse 6",
+       "city": "Wiesbaden",
+       "showtimes": [
+        {
+         "date": "2026-12-26",
+         "time": "22:45",
+         "url": "https://tickets.cineplex.de/checkout/344/BC3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-26",
+         "time": "23:00",
+         "url": "https://tickets.cineplex.de/checkout/344/0B3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "19:30",
+         "url": "https://tickets.cineplex.de/checkout/344/1C3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "20:30",
+         "url": "https://tickets.cineplex.de/checkout/344/CD3A3000023DPIEDDD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "6.8",
+     "tmdb_id": "1301248",
+     "imdb_id": "tt43350807",
+     "director": "Ozan Açıktan",
+     "actors": "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
+    },
+    {
+     "title": "Rafadan Tayfa: Gordion",
+     "genres": [
+      "Abenteuer",
+      "Animation",
+      "Familie"
+     ],
+     "year": "2026",
+     "runtime": 90,
+     "fsk": null,
+     "poster": "https://allekinos.de/posters/1000029965.jpg",
+     "plot": "Im sechsten Kinoabenteuer der beliebten Rafadan Tayfa-Reihe tauchen die Freunde in die faszinierende Geschichte der antiken phrygischen Hauptstadt Gordion ein. Mit viel Witz, Spannung und Neugier entdecken sie die Geheimnisse der Vergangenheit und bringen Kindern auf unterhaltsame Weise unser historisches und kulturelles Erbe näher. Ein lehrreiches und spannendes Familienabenteuer aus dem Herzen Anatoliens!",
+     "cinemas": [
+      {
+       "name": "Cineplex Apollo-Center Wiesbaden",
+       "address": "Moritzstrasse 6",
+       "city": "Wiesbaden",
+       "showtimes": [
+        {
+         "date": "2026-12-27",
+         "time": "13:00",
+         "url": "https://tickets.cineplex.de/checkout/344/DC3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-28",
+         "time": "13:00",
+         "url": "https://tickets.cineplex.de/checkout/344/EC3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "13:00",
+         "url": "https://tickets.cineplex.de/checkout/344/FC3A3000023DPIEDDD"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "13:00",
+         "url": "https://tickets.cineplex.de/checkout/344/0D3A3000023DPIEDDD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "",
+     "tmdb_id": "1234054",
+     "imdb_id": "tt39150157",
+     "director": "Ismail Fidan",
+     "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
     },
     {
      "title": "We Are All Strangers",
@@ -916,6 +901,36 @@
      "actors": ""
     },
     {
+     "title": "Homonale: Polarized",
+     "genres": [],
+     "year": "2023",
+     "runtime": 104,
+     "fsk": "12",
+     "poster": "https://vk-wiesbaden.inet-mainz.de/xml/get_image/169672",
+     "plot": "Nachdem der landwirtschaftliche Betrieb ihrer Eltern geschlossen wurde, findet die aufstrebende Sängerin Lisa bald Arbeit auf der nach modernen Methoden betriebenen Farm einer palästinensischen Familie, die in der konservativen Kleinstadt vielen Vorurteilen ausgesetzt ist.",
+     "cinemas": [
+      {
+       "name": "Caligari FilmBühne Wiesbaden",
+       "address": "Marktplatz 9",
+       "city": "Wiesbaden",
+       "showtimes": [
+        {
+         "date": "2027-01-25",
+         "time": "17:30",
+         "url": "https://caligari.wiesbaden.de/info-networking-event?id=169672&eventId=283910&spfix%3AscheduleId=0&p=sig%3AFNzXBf3dZ6fYl2-T%2C164573%2C%2Fmicrosite%2Fcaligari-filmbuehne%2Fprogrammuebersicht%2Faktuelles-programm.php%2C160416"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "",
+     "tmdb_id": "",
+     "imdb_id": "",
+     "director": "",
+     "actors": ""
+    },
+    {
      "title": "Leica – Ein Jahrhundert In Bildern",
      "genres": [],
      "year": null,
@@ -1056,43 +1071,6 @@
    "optional": false,
    "movies": [
     {
-     "title": "From Inside Out – Die Architektur von Peter Zumthor",
-     "genres": [
-      "Dokumentation"
-     ],
-     "year": "2026",
-     "runtime": 119,
-     "fsk": "6",
-     "poster": "https://allekinos.de/posters/285136.jpg",
-     "plot": "Wim Wenders’ neuer Film widmet sich dem Werk eines der einflussreichsten zeitgenössischen Architekten, des Pritzker-Preisträgers Peter Zumthor. Der immersive Ansatz in 3D zeigt seine Architektur aus der Perspektive von Besucher:innen, Nutzer:innen, Bewohner:innen oder Handwerker:innen. Das Publikum erlebt die Gebäude, als könne es sich selbst darin bewegen, und gewinnt ein Verständnis dafür, wie sehr Architektur unsere Wahrnehmung der Welt beeinflusst und unser Leben prägt.",
-     "cinemas": [
-      {
-       "name": "Capitol Arthouse Mainz",
-       "address": "Neubrunnenstrasse 9",
-       "city": "Mainz",
-       "showtimes": [
-        {
-         "date": "2026-12-26",
-         "time": "10:00",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15472/from-inside-out-die-architektur-von-peter-zumthor"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "10:00",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15473/from-inside-out-die-architektur-von-peter-zumthor"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.0",
-     "tmdb_rating": "9.0",
-     "tmdb_id": "1355885",
-     "imdb_id": "tt43704808",
-     "director": "Wim Wenders",
-     "actors": "Peter Zumthor, Werner Herzog, Ava DuVernay, Hikari"
-    },
-    {
      "title": "You Can See Everything",
      "genres": [
       "Dokumentation"
@@ -1138,11 +1116,43 @@
      ],
      "version": "OmU",
      "imdb_rating": "7.9",
-     "tmdb_rating": "8.3",
+     "tmdb_rating": "8.2",
      "tmdb_id": "1765072",
      "imdb_id": "tt45368240",
      "director": "Nathan Fielder, Lance Oppenheim",
      "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
+    },
+    {
+     "title": "From Inside Out – Die Architektur von Peter Zumthor",
+     "genres": [
+      "Dokumentation"
+     ],
+     "year": "2026",
+     "runtime": 119,
+     "fsk": "6",
+     "poster": "https://allekinos.de/posters/285136.jpg",
+     "plot": "Wim Wenders’ neuer Film widmet sich dem Werk eines der einflussreichsten zeitgenössischen Architekten, des Pritzker-Preisträgers Peter Zumthor. Der immersive Ansatz in 3D zeigt seine Architektur aus der Perspektive von Besucher:innen, Nutzer:innen, Bewohner:innen oder Handwerker:innen. Das Publikum erlebt die Gebäude, als könne es sich selbst darin bewegen, und gewinnt ein Verständnis dafür, wie sehr Architektur unsere Wahrnehmung der Welt beeinflusst und unser Leben prägt.",
+     "cinemas": [
+      {
+       "name": "Capitol Arthouse Mainz",
+       "address": "Neubrunnenstrasse 9",
+       "city": "Mainz",
+       "showtimes": [
+        {
+         "date": "2026-12-27",
+         "time": "10:00",
+         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15473/from-inside-out-die-architektur-von-peter-zumthor"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.0",
+     "tmdb_rating": "9.0",
+     "tmdb_id": "1355885",
+     "imdb_id": "tt43704808",
+     "director": "Wim Wenders",
+     "actors": "Peter Zumthor, Werner Herzog, Ava DuVernay, Hikari"
     },
     {
      "title": "2 Aile Arasında",
@@ -1365,204 +1375,6 @@
    "optional": true,
    "movies": [
     {
-     "title": "You Can See Everything",
-     "genres": [
-      "Dokumentation"
-     ],
-     "year": "2026",
-     "runtime": 174,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000051707.jpg",
-     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
-     "cinemas": [
-      {
-       "name": "Cinema am Rossmarkt",
-       "address": "Rossmarkt 7",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-26",
-         "time": "14:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41764/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-26",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41800/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "14:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41765/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41801/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-28",
-         "time": "14:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41766/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "14:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41767/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-29",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41802/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "14:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41768/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-30",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41803/you-can-see-everything"
-        }
-       ]
-      },
-      {
-       "name": "Harmonie in Sachsenhausen",
-       "address": "Dreieichstrasse 54",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-26",
-         "time": "10:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24072/you-can-see-everything"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "10:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24073/you-can-see-everything"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.9",
-     "tmdb_rating": "8.3",
-     "tmdb_id": "1765072",
-     "imdb_id": "tt45368240",
-     "director": "Nathan Fielder, Lance Oppenheim",
-     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
-    },
-    {
-     "title": "No Good Men",
-     "genres": [
-      "Komödie",
-      "Romanze"
-     ],
-     "year": "2026",
-     "runtime": 109,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/318151.jpg",
-     "plot": "Naru arbeitet als Kamerafrau beim Fernsehen und hat gelernt, sich auf niemanden zu verlassen außer sich selbst. Zwischen Redaktionstrubel und dem Sorgerechtstreit um ihren kleinen Sohn hält Naru alle auf Abstand – besonders Männer. Für die geschiedene Frau steht fest: Es gibt keine guten Männer. Doch als sie ausgerechnet mit einem Starreporter zusammenarbeiten muss, die beide auf der Suche nach der nächsten guten Story quer durch die Stadt jagen und sich Wortgefechte liefern, gerät Narus feste Überzeugung zusehend ins Wanken.",
-     "cinemas": [
-      {
-       "name": "Harmonie in Sachsenhausen",
-       "address": "Dreieichstrasse 54",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-26",
-         "time": "10:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24070/no-good-men"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "10:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24071/no-good-men"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.5",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1241574",
-     "imdb_id": "tt13868840",
-     "director": "Shahrbanoo Sadat",
-     "actors": "Shahrbanoo Sadat, Anwar Hashimi, Liam Hussaini, Yasin Negah"
-    },
-    {
-     "title": "Lebewohl meine Konkubine",
-     "genres": [
-      "Drama",
-      "Romanze"
-     ],
-     "year": "1993",
-     "runtime": 171,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/99677.jpg",
-     "plot": "China, 1977 kurz nach dem Ende der sogenannten Kulturrevolution: Auf einer Bühne trifft Peking-Opernstar Cheng seinen früheren Partner Duan wieder. In den 1920er Jahren begannen sie gemeinsam ihre Ausbildung in der Peking Oper. Bald ist der sensible Cheng auf Frauenrollen abonniert, Draufgänger Duan auf Helden. Mit der Oper „Lebewohl, meine Konkubine“ ernten sie Ruhm, doch Cheng leidet. Heimlich liebt er Duan. Der aber heiratet die betörende Prostituierte Juxian…  Vor dem Hintergrund der gravierenden politischen Umbrüche im China des 20. Jahrhunderts erzählt Chen Kaige eine prachtvolle, leidenschaftliche, gleichwohl unkitschige Dreieckslovestory, die 1993 die Goldene Palme in Cannes gewann.",
-     "cinemas": [
-      {
-       "name": "Cinema am Rossmarkt",
-       "address": "Rossmarkt 7",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-26",
-         "time": "10:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41804/lebewohl-meine-konkubine"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "8.1",
-     "tmdb_id": "10997",
-     "imdb_id": "tt0106332",
-     "director": "陈凯歌",
-     "actors": "Leslie Cheung, Zhang Fengyi, Gong Li, 吕齐"
-    },
-    {
-     "title": "Wir, das Orchester",
-     "genres": [
-      "Dokumentation",
-      "Musik"
-     ],
-     "year": "2025",
-     "runtime": 90,
-     "fsk": "0",
-     "poster": "https://allekinos.de/posters/313953.jpg",
-     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
-     "cinemas": [
-      {
-       "name": "Cinema am Rossmarkt",
-       "address": "Rossmarkt 7",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-26",
-         "time": "12:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41732/wir-das-orchester"
-        },
-        {
-         "date": "2026-12-27",
-         "time": "12:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41733/wir-das-orchester"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1459622",
-     "imdb_id": "tt39183481",
-     "director": "Philippe Béziat",
-     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
-    },
-    {
      "title": "Avengers 5: Doomsday",
      "genres": [
       "Abenteuer",
@@ -1654,6 +1466,90 @@
      "imdb_id": "tt21357150",
      "director": "Joe Russo, Anthony Russo",
      "actors": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal"
+    },
+    {
+     "title": "You Can See Everything",
+     "genres": [
+      "Dokumentation"
+     ],
+     "year": "2026",
+     "runtime": 174,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/1000051707.jpg",
+     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
+     "cinemas": [
+      {
+       "name": "Cinema am Rossmarkt",
+       "address": "Rossmarkt 7",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-26",
+         "time": "14:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41764/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-26",
+         "time": "20:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41800/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "14:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41765/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-27",
+         "time": "20:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41801/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-28",
+         "time": "14:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41766/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "14:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41767/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-29",
+         "time": "20:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41802/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "14:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41768/you-can-see-everything"
+        },
+        {
+         "date": "2026-12-30",
+         "time": "20:15",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41803/you-can-see-everything"
+        }
+       ]
+      },
+      {
+       "name": "Harmonie in Sachsenhausen",
+       "address": "Dreieichstrasse 54",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-27",
+         "time": "10:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24073/you-can-see-everything"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.9",
+     "tmdb_rating": "8.2",
+     "tmdb_id": "1765072",
+     "imdb_id": "tt45368240",
+     "director": "Nathan Fielder, Lance Oppenheim",
+     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
     },
     {
      "title": "La Bola Negra",
@@ -1868,6 +1764,39 @@
      "actors": "Sam Rockwell, John Malkovich, Steve Buscemi, Mariana di Girolamo"
     },
     {
+     "title": "No Good Men",
+     "genres": [
+      "Komödie",
+      "Romanze"
+     ],
+     "year": "2026",
+     "runtime": 109,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/318151.jpg",
+     "plot": "Naru arbeitet als Kamerafrau beim Fernsehen und hat gelernt, sich auf niemanden zu verlassen außer sich selbst. Zwischen Redaktionstrubel und dem Sorgerechtstreit um ihren kleinen Sohn hält Naru alle auf Abstand – besonders Männer. Für die geschiedene Frau steht fest: Es gibt keine guten Männer. Doch als sie ausgerechnet mit einem Starreporter zusammenarbeiten muss, die beide auf der Suche nach der nächsten guten Story quer durch die Stadt jagen und sich Wortgefechte liefern, gerät Narus feste Überzeugung zusehend ins Wanken.",
+     "cinemas": [
+      {
+       "name": "Harmonie in Sachsenhausen",
+       "address": "Dreieichstrasse 54",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-27",
+         "time": "10:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24071/no-good-men"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.5",
+     "tmdb_rating": "6.8",
+     "tmdb_id": "1241574",
+     "imdb_id": "tt13868840",
+     "director": "Shahrbanoo Sadat",
+     "actors": "Shahrbanoo Sadat, Anwar Hashimi, Liam Hussaini, Yasin Negah"
+    },
+    {
      "title": "Die Legende der Prinzessin Kaguya",
      "genres": [
       "Animation",
@@ -1901,6 +1830,39 @@
      "imdb_id": "tt2576852",
      "director": "高畑勲",
      "actors": "Aki Asakura, Takeo Chii, 宮本信子, Kengo Kora"
+    },
+    {
+     "title": "Wir, das Orchester",
+     "genres": [
+      "Dokumentation",
+      "Musik"
+     ],
+     "year": "2025",
+     "runtime": 90,
+     "fsk": "0",
+     "poster": "https://allekinos.de/posters/313953.jpg",
+     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
+     "cinemas": [
+      {
+       "name": "Cinema am Rossmarkt",
+       "address": "Rossmarkt 7",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2026-12-27",
+         "time": "12:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41733/wir-das-orchester"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "6.8",
+     "tmdb_id": "1459622",
+     "imdb_id": "tt39183481",
+     "director": "Philippe Béziat",
+     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
     },
     {
      "title": "Ludwig II.",
@@ -2291,11 +2253,6 @@
        "city": "Darmstadt",
        "showtimes": [
         {
-         "date": "2027-01-01",
-         "time": "15:00",
-         "url": "https://www.kinopolis.de/rx/programm/vorstellung/AAD54000023SPADYMD"
-        },
-        {
          "date": "2027-01-04",
          "time": "17:30",
          "url": "https://www.kinopolis.de/rx/programm/vorstellung/9AD54000023SPADYMD"
@@ -2410,7 +2367,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "7.9",
-     "tmdb_rating": "8.3",
+     "tmdb_rating": "8.2",
      "tmdb_id": "1765072",
      "imdb_id": "tt45368240",
      "director": "Nathan Fielder, Lance Oppenheim",
@@ -2524,7 +2481,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "7.0",
+     "tmdb_rating": "6.6",
      "tmdb_id": "1145110",
      "imdb_id": "tt28228084",
      "director": "सिद्धार्थ आनंद",
@@ -2712,7 +2669,7 @@
      ],
      "year": "2026",
      "runtime": 90,
-     "fsk": "6",
+     "fsk": null,
      "poster": "https://allekinos.de/posters/1000029965.jpg",
      "plot": "Im sechsten Kinoabenteuer der beliebten Rafadan Tayfa-Reihe tauchen die Freunde in die faszinierende Geschichte der antiken phrygischen Hauptstadt Gordion ein. Mit viel Witz, Spannung und Neugier entdecken sie die Geheimnisse der Vergangenheit und bringen Kindern auf unterhaltsame Weise unser historisches und kulturelles Erbe näher. Ein lehrreiches und spannendes Familienabenteuer aus dem Herzen Anatoliens!",
      "cinemas": [
@@ -2804,7 +2761,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "7.0",
+     "tmdb_rating": "6.6",
      "tmdb_id": "1145110",
      "imdb_id": "tt28228084",
      "director": "सिद्धार्थ आनंद",
@@ -2841,7 +2798,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "7.9",
-     "tmdb_rating": "8.3",
+     "tmdb_rating": "8.2",
      "tmdb_id": "1765072",
      "imdb_id": "tt45368240",
      "director": "Nathan Fielder, Lance Oppenheim",
