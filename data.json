@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T14:15:34.349694+00:00",
+ "generated_at": "2027-01-01T14:48:28.835349+00:00",
  "warnings": [],
  "sources": {
   "allekinos-Wiesbaden": {
    "ok": true,
-   "count": 8,
+   "count": 10,
    "from_cache": false
   },
   "allekinos-Mainz": {
@@ -14,7 +14,7 @@
   },
   "allekinos-Frankfurt am Main": {
    "ok": true,
-   "count": 16,
+   "count": 17,
    "from_cache": false
   },
   "allekinos-Darmstadt": {
@@ -24,7 +24,7 @@
   },
   "allekinos-Sulzbach (Taunus)": {
    "ok": true,
-   "count": 3,
+   "count": 2,
    "from_cache": false
   },
   "allekinos-Hofheim am Taunus": {
@@ -49,7 +49,7 @@
   },
   "kinopolis-su": {
    "ok": true,
-   "count": 1,
+   "count": 2,
    "from_cache": false
   },
   "kinopolis-kp": {
@@ -72,65 +72,6 @@
   "Wiesbaden": {
    "optional": false,
    "movies": [
-    {
-     "title": "Rafadan Tayfa: Gordion",
-     "genres": [
-      "Abenteuer",
-      "Animation",
-      "Familie"
-     ],
-     "year": "2026",
-     "runtime": 90,
-     "fsk": null,
-     "poster": "https://allekinos.de/posters/1000029965.jpg",
-     "plot": "Im sechsten Kinoabenteuer der beliebten Rafadan Tayfa-Reihe tauchen die Freunde in die faszinierende Geschichte der antiken phrygischen Hauptstadt Gordion ein. Mit viel Witz, Spannung und Neugier entdecken sie die Geheimnisse der Vergangenheit und bringen Kindern auf unterhaltsame Weise unser historisches und kulturelles Erbe näher. Ein lehrreiches und spannendes Familienabenteuer aus dem Herzen Anatoliens!",
-     "cinemas": [
-      {
-       "name": "Cineplex Apollo-Center Wiesbaden",
-       "address": "Moritzstrasse 6",
-       "city": "Wiesbaden",
-       "showtimes": [
-        {
-         "date": "2027-01-01",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/264A3000023DPIEDDD"
-        },
-        {
-         "date": "2027-01-02",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/664A3000023DPIEDDD"
-        },
-        {
-         "date": "2027-01-03",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/764A3000023DPIEDDD"
-        },
-        {
-         "date": "2027-01-04",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/864A3000023DPIEDDD"
-        },
-        {
-         "date": "2027-01-05",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/964A3000023DPIEDDD"
-        },
-        {
-         "date": "2027-01-06",
-         "time": "13:00",
-         "url": "https://tickets.cineplex.de/checkout/344/A64A3000023DPIEDDD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "",
-     "tmdb_id": "1234054",
-     "imdb_id": "tt39150157",
-     "director": "İsmail Fidan",
-     "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
-    },
     {
      "title": "We Are All Strangers",
      "genres": [
@@ -236,7 +177,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "7.9",
-     "tmdb_rating": "8.2",
+     "tmdb_rating": "8.3",
      "tmdb_id": "1765072",
      "imdb_id": "tt45368240",
      "director": "Nathan Fielder, Lance Oppenheim",
@@ -269,7 +210,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "5.7",
+     "tmdb_rating": "6.0",
      "tmdb_id": "1145110",
      "imdb_id": "tt28228084",
      "director": "सिद्धार्थ आनंद",
@@ -363,6 +304,60 @@
      "actors": "Cem Yiğit Üzümoğlu, Şifanur Gül, Serra Arıtürk, Aslıhan Kapanşahin"
     },
     {
+     "title": "Rafadan Tayfa: Gordion",
+     "genres": [
+      "Abenteuer",
+      "Animation",
+      "Familie"
+     ],
+     "year": "2026",
+     "runtime": 90,
+     "fsk": null,
+     "poster": "https://allekinos.de/posters/1000029965.jpg",
+     "plot": "Im sechsten Kinoabenteuer der beliebten Rafadan Tayfa-Reihe tauchen die Freunde in die faszinierende Geschichte der antiken phrygischen Hauptstadt Gordion ein. Mit viel Witz, Spannung und Neugier entdecken sie die Geheimnisse der Vergangenheit und bringen Kindern auf unterhaltsame Weise unser historisches und kulturelles Erbe näher. Ein lehrreiches und spannendes Familienabenteuer aus dem Herzen Anatoliens!",
+     "cinemas": [
+      {
+       "name": "Cineplex Apollo-Center Wiesbaden",
+       "address": "Moritzstrasse 6",
+       "city": "Wiesbaden",
+       "showtimes": [
+        {
+         "date": "2027-01-02",
+         "time": "13:00",
+         "url": "https://tickets.cineplex.de/checkout/344/664A3000023DPIEDDD"
+        },
+        {
+         "date": "2027-01-03",
+         "time": "13:00",
+         "url": "https://tickets.cineplex.de/checkout/344/764A3000023DPIEDDD"
+        },
+        {
+         "date": "2027-01-04",
+         "time": "13:00",
+         "url": "https://tickets.cineplex.de/checkout/344/864A3000023DPIEDDD"
+        },
+        {
+         "date": "2027-01-05",
+         "time": "13:00",
+         "url": "https://tickets.cineplex.de/checkout/344/964A3000023DPIEDDD"
+        },
+        {
+         "date": "2027-01-06",
+         "time": "13:00",
+         "url": "https://tickets.cineplex.de/checkout/344/A64A3000023DPIEDDD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "",
+     "tmdb_id": "1234054",
+     "imdb_id": "tt39150157",
+     "director": "İsmail Fidan",
+     "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
+    },
+    {
      "title": "Broken English",
      "genres": [
       "Dokumentation",
@@ -439,22 +434,24 @@
     },
     {
      "title": "Amarcord",
-     "genres": [],
+     "genres": [
+      "Tragikomödie"
+     ],
      "year": "1973",
      "runtime": 127,
      "fsk": "6",
-     "poster": "https://vk-wiesbaden.inet-mainz.de/xml/get_image/169627",
+     "poster": "https://allekinos.de/posters/1245.jpg",
      "plot": "Der Film schildert die Jugend des Jungen Titta, der im Rimini der 30er Jahre aufwächst: Die Eltern liefern sich erbitterte Wortgefechte, der Grossvater flirtet mit dem Dienstmädchen, und Faschisten und Kommunisten liefern sich kleinere Streitereien, als ein faschistisches Fest dadurch unterbrochen wird, dass vom Kirchturm die 'Internationale' erschallt.",
      "cinemas": [
       {
        "name": "Caligari FilmBühne Wiesbaden",
-       "address": "Marktplatz 9",
+       "address": "Markplatz 9",
        "city": "Wiesbaden",
        "showtimes": [
         {
          "date": "2027-01-07",
          "time": "17:00",
-         "url": "https://caligari.wiesbaden.de/info-networking-event?id=169627&eventId=283865&spfix%3AscheduleId=0&p=sig%3AFNzXBf3dZ6fYl2-T%2C164573%2C%2Fmicrosite%2Fcaligari-filmbuehne%2Fprogrammuebersicht%2Faktuelles-programm.php%2C160416"
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2079319745&showId=3616755406&bgswitch=false&resize=false"
         }
        ]
       }
@@ -529,22 +526,24 @@
     },
     {
      "title": "Minotaurus",
-     "genres": [],
+     "genres": [
+      "Drama"
+     ],
      "year": "2026",
      "runtime": 142,
      "fsk": "12",
-     "poster": "https://vk-wiesbaden.inet-mainz.de/xml/get_image/169630",
+     "poster": "https://allekinos.de/posters/1000022205.jpg",
      "plot": "Welche Rolle spielten Frauen in der Hochkultur der Minoer? Nach neuesten Erkenntnissen könnten auf dem berühmten \"Thron des Minos\" kein König gesessen haben, sondern vielmehr die Priesterinnen einen Göttinnenkultes.",
      "cinemas": [
       {
        "name": "Caligari FilmBühne Wiesbaden",
-       "address": "Marktplatz 9",
+       "address": "Markplatz 9",
        "city": "Wiesbaden",
        "showtimes": [
         {
          "date": "2027-01-08",
          "time": "20:00",
-         "url": "https://caligari.wiesbaden.de/info-networking-event?id=169630&eventId=283868&spfix%3AscheduleId=0&p=sig%3AFNzXBf3dZ6fYl2-T%2C164573%2C%2Fmicrosite%2Fcaligari-filmbuehne%2Fprogrammuebersicht%2Faktuelles-programm.php%2C160416"
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2079319745&showId=3716638373&bgswitch=false&resize=false"
         }
        ]
       }
@@ -1158,7 +1157,7 @@
      "actors": "Sylvester Stallone, Talia Shire, Burt Young, Carl Weathers"
     },
     {
-     "title": "From Inside Out – Die Architektur von Peter Zumthor",
+     "title": "From Inside Out – Die Architektur Von Peter Zumthor",
      "genres": [],
      "year": null,
      "runtime": null,
@@ -1215,6 +1214,11 @@
          "date": "2027-01-29",
          "time": "18:00",
          "url": "https://caligari.wiesbaden.de/info-networking-event?id=169680&eventId=283918&spfix%3AscheduleId=0&p=sig%3AFNzXBf3dZ6fYl2-T%2C164573%2C%2Fmicrosite%2Fcaligari-filmbuehne%2Fprogrammuebersicht%2Faktuelles-programm.php%2C160416"
+        },
+        {
+         "date": "2027-01-31",
+         "time": "20:00",
+         "url": "https://caligari.wiesbaden.de/info-networking-event?id=169687&eventId=283925&spfix%3AscheduleId=0&p=sig%3AFNzXBf3dZ6fYl2-T%2C164573%2C%2Fmicrosite%2Fcaligari-filmbuehne%2Fprogrammuebersicht%2Faktuelles-programm.php%2C160416"
         }
        ]
       }
@@ -1245,6 +1249,11 @@
          "date": "2027-01-29",
          "time": "20:00",
          "url": "https://caligari.wiesbaden.de/info-networking-event?id=169681&eventId=283919&spfix%3AscheduleId=0&p=sig%3AFNzXBf3dZ6fYl2-T%2C164573%2C%2Fmicrosite%2Fcaligari-filmbuehne%2Fprogrammuebersicht%2Faktuelles-programm.php%2C160416"
+        },
+        {
+         "date": "2027-01-31",
+         "time": "18:00",
+         "url": "https://caligari.wiesbaden.de/info-networking-event?id=169686&eventId=283924&spfix%3AscheduleId=0&p=sig%3AFNzXBf3dZ6fYl2-T%2C164573%2C%2Fmicrosite%2Fcaligari-filmbuehne%2Fprogrammuebersicht%2Faktuelles-programm.php%2C160416"
         }
        ]
       }
@@ -1323,38 +1332,6 @@
    "optional": false,
    "movies": [
     {
-     "title": "From Inside Out – Die Architektur von Peter Zumthor",
-     "genres": [
-      "Dokumentation"
-     ],
-     "year": "2026",
-     "runtime": 119,
-     "fsk": "6",
-     "poster": "https://allekinos.de/posters/285136.jpg",
-     "plot": "Wim Wenders’ neuer Film widmet sich dem Werk eines der einflussreichsten zeitgenössischen Architekten, des Pritzker-Preisträgers Peter Zumthor. Der immersive Ansatz in 3D zeigt seine Architektur aus der Perspektive von Besucher:innen, Nutzer:innen, Bewohner:innen oder Handwerker:innen. Das Publikum erlebt die Gebäude, als könne es sich selbst darin bewegen, und gewinnt ein Verständnis dafür, wie sehr Architektur unsere Wahrnehmung der Welt beeinflusst und unser Leben prägt.",
-     "cinemas": [
-      {
-       "name": "Capitol Arthouse Mainz",
-       "address": "Neubrunnenstrasse 9",
-       "city": "Mainz",
-       "showtimes": [
-        {
-         "date": "2027-01-01",
-         "time": "13:30",
-         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15497/from-inside-out-die-architektur-von-peter-zumthor"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.0",
-     "tmdb_rating": "9.0",
-     "tmdb_id": "1355885",
-     "imdb_id": "tt43704808",
-     "director": "Wim Wenders",
-     "actors": "Peter Zumthor, Werner Herzog, Ava DuVernay, Hikari"
-    },
-    {
      "title": "You Can See Everything",
      "genres": [
       "Dokumentation"
@@ -1395,7 +1372,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "7.9",
-     "tmdb_rating": "8.2",
+     "tmdb_rating": "8.3",
      "tmdb_id": "1765072",
      "imdb_id": "tt45368240",
      "director": "Nathan Fielder, Lance Oppenheim",
@@ -1553,7 +1530,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "5.7",
+     "tmdb_rating": "6.0",
      "tmdb_id": "1145110",
      "imdb_id": "tt28228084",
      "director": "सिद्धार्थ आनंद",
@@ -1663,12 +1640,88 @@
      "imdb_id": "tt38691481",
      "director": "Jimmy Chin, Elizabeth Chai Vasarhelyi",
      "actors": "Hilaree Nelson, Jim Morrison, Jimmy Chin, Elizabeth Chai Vasarhelyi"
+    },
+    {
+     "title": "Werwulf",
+     "genres": [
+      "Historie",
+      "Horror"
+     ],
+     "year": "2026",
+     "runtime": 121,
+     "fsk": "16",
+     "poster": "https://allekinos.de/posters/1000018715.jpg",
+     "plot": "Eine erschütternde Geschichte von Hingabe, Verdammnis und dem Teufel im Inneren.",
+     "cinemas": [
+      {
+       "name": "Capitol Arthouse Mainz",
+       "address": "Neubrunnenstrasse 9",
+       "city": "Mainz",
+       "showtimes": [
+        {
+         "date": "2027-01-07",
+         "time": "21:00",
+         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15415/werwulf"
+        },
+        {
+         "date": "2027-01-08",
+         "time": "21:00",
+         "url": "https://www.kinoheld.de/cinema/mainz/capitol-mainz/show/15416/werwulf"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.6",
+     "tmdb_rating": "7.5",
+     "tmdb_id": "1421903",
+     "imdb_id": "tt35514120",
+     "director": "Robert Eggers",
+     "actors": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp, Vidal Arzoni"
     }
    ]
   },
   "Frankfurt am Main": {
    "optional": true,
    "movies": [
+    {
+     "title": "Father Mother Sister Brother",
+     "genres": [
+      "Drama",
+      "Komödie"
+     ],
+     "year": "2025",
+     "runtime": 111,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/326117.jpg",
+     "plot": "Drei Geschichten kreisen um die Beziehungen erwachsener Kinder zu ihren teils distanzierten Eltern und untereinander. Jedes der drei Kapitel spielt in der Gegenwart, jedes in einem anderen Land: FATHER ist im Nordosten der USA angesiedelt, MOTHER in Dublin und SISTER BROTHER in Paris.",
+     "cinemas": [
+      {
+       "name": "Kino im DFF (Filmmuseum)",
+       "address": "Schaumainkai 41",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2027-01-01",
+         "time": "17:00",
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3738276513&bgswitch=false&resize=false"
+        },
+        {
+         "date": "2027-01-05",
+         "time": "20:30",
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3738295520&bgswitch=false&resize=false"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "6.5",
+     "tmdb_rating": "6.4",
+     "tmdb_id": "1159206",
+     "imdb_id": "tt31189315",
+     "director": "Jim Jarmusch",
+     "actors": "Tom Waits, Adam Driver, Mayim Bialik, Charlotte Rampling"
+    },
     {
      "title": "Avengers 5: Doomsday",
      "genres": [
@@ -1686,21 +1739,6 @@
        "address": "Schäfergasse 29",
        "city": "Frankfurt am Main",
        "showtimes": [
-        {
-         "date": "2026-12-31",
-         "time": "17:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203063/avengers-doomsday"
-        },
-        {
-         "date": "2026-12-31",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203064/avengers-doomsday"
-        },
-        {
-         "date": "2027-01-01",
-         "time": "14:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/eldorado-arthouse-kino/show/203089/avengers-doomsday"
-        },
         {
          "date": "2027-01-01",
          "time": "17:30",
@@ -1773,70 +1811,6 @@
      "actors": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal"
     },
     {
-     "title": "Dune 3",
-     "genres": [
-      "Abenteuer",
-      "Action",
-      "Sci-Fi"
-     ],
-     "year": "2026",
-     "runtime": 151,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/324508.jpg",
-     "plot": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
-     "cinemas": [
-      {
-       "name": "Harmonie in Sachsenhausen",
-       "address": "Dreieichstrasse 54",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2026-12-31",
-         "time": "20:15",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24055/dune-part-three"
-        },
-        {
-         "date": "2027-01-01",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24172/dune-part-three"
-        },
-        {
-         "date": "2027-01-02",
-         "time": "20:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24173/dune-part-three"
-        },
-        {
-         "date": "2027-01-03",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24163/dune-part-three"
-        },
-        {
-         "date": "2027-01-04",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24164/dune-part-three"
-        },
-        {
-         "date": "2027-01-05",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24181/dune-part-three"
-        },
-        {
-         "date": "2027-01-06",
-         "time": "17:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24171/dune-part-three"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "7.4",
-     "tmdb_id": "1170608",
-     "imdb_id": "tt31378509",
-     "director": "Denis Villeneuve",
-     "actors": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh"
-    },
-    {
      "title": "You Can See Everything",
      "genres": [
       "Dokumentation"
@@ -1852,11 +1826,6 @@
        "address": "Rossmarkt 7",
        "city": "Frankfurt am Main",
        "showtimes": [
-        {
-         "date": "2027-01-01",
-         "time": "14:45",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41857/you-can-see-everything"
-        },
         {
          "date": "2027-01-01",
          "time": "20:15",
@@ -1912,125 +1881,11 @@
      ],
      "version": "OmU",
      "imdb_rating": "7.9",
-     "tmdb_rating": "8.2",
+     "tmdb_rating": "8.3",
      "tmdb_id": "1765072",
      "imdb_id": "tt45368240",
      "director": "Nathan Fielder, Lance Oppenheim",
      "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
-    },
-    {
-     "title": "Coward",
-     "genres": [
-      "Drama",
-      "Historie",
-      "Romanze"
-     ],
-     "year": "2026",
-     "runtime": 127,
-     "fsk": "16",
-     "poster": "https://allekinos.de/posters/1000017168.jpg",
-     "plot": "Während sich der Erste Weltkrieg immer weiter hinzieht, brennt Pierre, ein neu an der Front eingetroffener Soldat, darauf, sich zu beweisen. Hinter den Linien begegnet er Francis, der seine Kameraden mit einer Theaterrevue aufheitern will. Während die Gewalt unvermindert anhält, suchen beide Männer nach Wegen, der Brutalität des Krieges zu entkommen – und sei es nur für einen Augenblick.",
-     "cinemas": [
-      {
-       "name": "Cinema am Rossmarkt",
-       "address": "Rossmarkt 7",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2027-01-03",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41885/coward"
-        },
-        {
-         "date": "2027-01-04",
-         "time": "20:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41886/coward"
-        }
-       ]
-      },
-      {
-       "name": "Harmonie in Sachsenhausen",
-       "address": "Dreieichstrasse 54",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2027-01-01",
-         "time": "15:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24154/coward"
-        },
-        {
-         "date": "2027-01-02",
-         "time": "15:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24155/coward"
-        },
-        {
-         "date": "2027-01-03",
-         "time": "15:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24156/coward"
-        },
-        {
-         "date": "2027-01-04",
-         "time": "15:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24157/coward"
-        },
-        {
-         "date": "2027-01-05",
-         "time": "15:30",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24158/coward"
-        },
-        {
-         "date": "2027-01-06",
-         "time": "15:00",
-         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24152/coward"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "6.9",
-     "tmdb_rating": "7.5",
-     "tmdb_id": "1437981",
-     "imdb_id": "tt39328391",
-     "director": "Lukas Dhont",
-     "actors": "Emmanuel Macchia, Valentin Campagne, Jef Jacobs, Willem De Schryver"
-    },
-    {
-     "title": "Father Mother Sister Brother",
-     "genres": [
-      "Drama",
-      "Komödie"
-     ],
-     "year": "2025",
-     "runtime": 111,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/326117.jpg",
-     "plot": "Drei Geschichten kreisen um die Beziehungen erwachsener Kinder zu ihren teils distanzierten Eltern und untereinander. Jedes der drei Kapitel spielt in der Gegenwart, jedes in einem anderen Land: FATHER ist im Nordosten der USA angesiedelt, MOTHER in Dublin und SISTER BROTHER in Paris.",
-     "cinemas": [
-      {
-       "name": "Kino im DFF (Filmmuseum)",
-       "address": "Schaumainkai 41",
-       "city": "Frankfurt am Main",
-       "showtimes": [
-        {
-         "date": "2027-01-01",
-         "time": "17:00",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3738276513&bgswitch=false&resize=false"
-        },
-        {
-         "date": "2027-01-05",
-         "time": "20:30",
-         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3738295520&bgswitch=false&resize=false"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "6.5",
-     "tmdb_rating": "6.4",
-     "tmdb_id": "1159206",
-     "imdb_id": "tt31189315",
-     "director": "Jim Jarmusch",
-     "actors": "Tom Waits, Adam Driver, Mayim Bialik, Charlotte Rampling"
     },
     {
      "title": "La Bola Negra",
@@ -2083,6 +1938,65 @@
      "imdb_id": "tt35511966",
      "director": "Javier Ambrossi, Javier Calvo",
      "actors": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes"
+    },
+    {
+     "title": "Dune 3",
+     "genres": [
+      "Abenteuer",
+      "Action",
+      "Sci-Fi"
+     ],
+     "year": "2026",
+     "runtime": 151,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/324508.jpg",
+     "plot": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
+     "cinemas": [
+      {
+       "name": "Harmonie in Sachsenhausen",
+       "address": "Dreieichstrasse 54",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2027-01-01",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24172/dune-part-three"
+        },
+        {
+         "date": "2027-01-02",
+         "time": "20:45",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24173/dune-part-three"
+        },
+        {
+         "date": "2027-01-03",
+         "time": "17:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24163/dune-part-three"
+        },
+        {
+         "date": "2027-01-04",
+         "time": "17:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24164/dune-part-three"
+        },
+        {
+         "date": "2027-01-05",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24181/dune-part-three"
+        },
+        {
+         "date": "2027-01-06",
+         "time": "17:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24171/dune-part-three"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "7.4",
+     "tmdb_id": "1170608",
+     "imdb_id": "tt31378509",
+     "director": "Denis Villeneuve",
+     "actors": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh"
     },
     {
      "title": "Wild Horse Nine",
@@ -2173,6 +2087,77 @@
      "imdb_id": "tt0106332",
      "director": "陈凯歌",
      "actors": "Leslie Cheung, Zhang Fengyi, Gong Li, 吕齐"
+    },
+    {
+     "title": "Coward",
+     "genres": [
+      "Drama",
+      "Historie",
+      "Romanze"
+     ],
+     "year": "2026",
+     "runtime": 127,
+     "fsk": "16",
+     "poster": "https://allekinos.de/posters/1000017168.jpg",
+     "plot": "Während sich der Erste Weltkrieg immer weiter hinzieht, brennt Pierre, ein neu an der Front eingetroffener Soldat, darauf, sich zu beweisen. Hinter den Linien begegnet er Francis, der seine Kameraden mit einer Theaterrevue aufheitern will. Während die Gewalt unvermindert anhält, suchen beide Männer nach Wegen, der Brutalität des Krieges zu entkommen – und sei es nur für einen Augenblick.",
+     "cinemas": [
+      {
+       "name": "Cinema am Rossmarkt",
+       "address": "Rossmarkt 7",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2027-01-03",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41885/coward"
+        },
+        {
+         "date": "2027-01-04",
+         "time": "20:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/cinema-frankfurt/show/41886/coward"
+        }
+       ]
+      },
+      {
+       "name": "Harmonie in Sachsenhausen",
+       "address": "Dreieichstrasse 54",
+       "city": "Frankfurt am Main",
+       "showtimes": [
+        {
+         "date": "2027-01-02",
+         "time": "15:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24155/coward"
+        },
+        {
+         "date": "2027-01-03",
+         "time": "15:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24156/coward"
+        },
+        {
+         "date": "2027-01-04",
+         "time": "15:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24157/coward"
+        },
+        {
+         "date": "2027-01-05",
+         "time": "15:30",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24158/coward"
+        },
+        {
+         "date": "2027-01-06",
+         "time": "15:00",
+         "url": "https://www.kinoheld.de/cinema/frankfurt-am-main/harmonie-theater-frankfurt/show/24152/coward"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "6.9",
+     "tmdb_rating": "7.5",
+     "tmdb_id": "1437981",
+     "imdb_id": "tt39328391",
+     "director": "Lukas Dhont",
+     "actors": "Emmanuel Macchia, Valentin Campagne, Jef Jacobs, Willem De Schryver"
     },
     {
      "title": "Night on Earth",
@@ -2367,6 +2352,11 @@
          "date": "2027-01-03",
          "time": "20:00",
          "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3738282421&bgswitch=false&resize=false"
+        },
+        {
+         "date": "2027-01-08",
+         "time": "20:30",
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3738295701&bgswitch=false&resize=false"
         }
        ]
       }
@@ -2444,135 +2434,44 @@
      "imdb_id": "tt36842933",
      "director": "Olivier Nakache, Éric Toledano",
      "actors": "Louis Garrel, Camille Cottin, Simon Boublil, Alexis Rosenstiehl"
-    }
-   ]
-  },
-  "Darmstadt": {
-   "optional": true,
-   "movies": [
+    },
     {
-     "title": "King",
+     "title": "Siri Hustvedt - Dance Around The Self",
      "genres": [
-      "Action",
-      "Thriller"
+      "Dokumentation"
      ],
      "year": "2026",
-     "runtime": 197,
-     "fsk": null,
-     "poster": "https://allekinos.de/posters/1000039097.webp",
-     "plot": "Mentor und Schüler begeben sich auf eine gefährliche Reise, auf der sie ihre Überlebensfähigkeiten angesichts überwältigender Widrigkeiten und einer gnadenlosen Umgebung bis an ihre Grenzen ausreizen.",
+     "runtime": 115,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/318120.jpg",
+     "plot": "Jung, neugierig und voller Tatendrang verlässt Siri Hustvedt ihre Heimat Minnesota und stürzt sich mitten hinein ins pulsierende New York. Auf der Suche nach der Hauptfigur ihres ersten Romans beginnt eine Reise, die sie nicht nur zur Schriftstellerin macht, sondern zu einer der wichtigsten Stimmen der amerikanischen Gegenwartsliteratur.",
      "cinemas": [
       {
-       "name": "Citydome Darmstadt",
-       "address": "Wilhelminenstrasse 9 Fussgängerzone",
-       "city": "Darmstadt",
+       "name": "Kino im DFF (Filmmuseum)",
+       "address": "Schaumainkai 41",
+       "city": "Frankfurt am Main",
        "showtimes": [
         {
-         "date": "2026-12-31",
-         "time": "16:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/C0E54000023SPADYMD"
-        },
-        {
-         "date": "2027-01-03",
-         "time": "19:45",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/D0E54000023SPADYMD"
+         "date": "2027-01-07",
+         "time": "20:30",
+         "url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2038440885&showId=3738295677&bgswitch=false&resize=false"
         }
        ]
       }
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "5.7",
-     "tmdb_id": "1145110",
-     "imdb_id": "tt28228084",
-     "director": "सिद्धार्थ आनंद",
-     "actors": "Shah Rukh Khan, Suhana Khan, Deepika Padukone, अनिल कपूर"
-    },
-    {
-     "title": "You Can See Everything",
-     "genres": [
-      "Dokumentation"
-     ],
-     "year": "2026",
-     "runtime": 174,
-     "fsk": "12",
-     "poster": "https://allekinos.de/posters/1000051707.jpg",
-     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
-     "cinemas": [
-      {
-       "name": "Citydome Darmstadt",
-       "address": "Wilhelminenstrasse 9 Fussgängerzone",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2026-12-31",
-         "time": "16:30",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/49D54000023SPADYMD"
-        },
-        {
-         "date": "2027-01-02",
-         "time": "16:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/59D54000023SPADYMD"
-        },
-        {
-         "date": "2027-01-04",
-         "time": "16:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/69D54000023SPADYMD"
-        },
-        {
-         "date": "2027-01-06",
-         "time": "16:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/79D54000023SPADYMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "7.9",
-     "tmdb_rating": "8.2",
-     "tmdb_id": "1765072",
-     "imdb_id": "tt45368240",
-     "director": "Nathan Fielder, Lance Oppenheim",
-     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
-    },
-    {
-     "title": "Wir, das Orchester",
-     "genres": [
-      "Dokumentation",
-      "Musik"
-     ],
-     "year": "2025",
-     "runtime": 90,
-     "fsk": "0",
-     "poster": "https://allekinos.de/posters/313953.jpg",
-     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
-     "cinemas": [
-      {
-       "name": "Citydome Darmstadt",
-       "address": "Wilhelminenstrasse 9 Fussgängerzone",
-       "city": "Darmstadt",
-       "showtimes": [
-        {
-         "date": "2027-01-01",
-         "time": "15:00",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/AAD54000023SPADYMD"
-        },
-        {
-         "date": "2027-01-04",
-         "time": "17:30",
-         "url": "https://www.kinopolis.de/cd/programm/vorstellung/9AD54000023SPADYMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "",
-     "tmdb_rating": "6.8",
-     "tmdb_id": "1459622",
-     "imdb_id": "tt39183481",
-     "director": "Philippe Béziat",
-     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
-    },
+     "tmdb_rating": "6.2",
+     "tmdb_id": "1616153",
+     "imdb_id": "tt39368552",
+     "director": "Sabine Lidl",
+     "actors": "Siri Hustvedt, Paul Auster, Sophie Auster, Katerina Fotopoulou"
+    }
+   ]
+  },
+  "Darmstadt": {
+   "optional": true,
+   "movies": [
     {
      "title": "2 Aile Arasında",
      "genres": [
@@ -2700,6 +2599,114 @@
      "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
     },
     {
+     "title": "You Can See Everything",
+     "genres": [
+      "Dokumentation"
+     ],
+     "year": "2026",
+     "runtime": 174,
+     "fsk": "12",
+     "poster": "https://allekinos.de/posters/1000051707.jpg",
+     "plot": "34 Tage vor ihrer Inhaftierung lädt die berüchtigte Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ein, jeden ihrer Schritte zu dokumentieren. Was als intimes Porträt beginnt, entwickelt sich zu einer nervenaufreibenden dreijährigen Reise.",
+     "cinemas": [
+      {
+       "name": "Citydome Darmstadt",
+       "address": "Wilhelminenstrasse 9 Fussgängerzone",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2027-01-02",
+         "time": "16:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/59D54000023SPADYMD"
+        },
+        {
+         "date": "2027-01-04",
+         "time": "16:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/69D54000023SPADYMD"
+        },
+        {
+         "date": "2027-01-06",
+         "time": "16:00",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/79D54000023SPADYMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "7.9",
+     "tmdb_rating": "8.3",
+     "tmdb_id": "1765072",
+     "imdb_id": "tt45368240",
+     "director": "Nathan Fielder, Lance Oppenheim",
+     "actors": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried"
+    },
+    {
+     "title": "King",
+     "genres": [
+      "Action",
+      "Thriller"
+     ],
+     "year": "2026",
+     "runtime": 197,
+     "fsk": null,
+     "poster": "https://allekinos.de/posters/1000039097.webp",
+     "plot": "Mentor und Schüler begeben sich auf eine gefährliche Reise, auf der sie ihre Überlebensfähigkeiten angesichts überwältigender Widrigkeiten und einer gnadenlosen Umgebung bis an ihre Grenzen ausreizen.",
+     "cinemas": [
+      {
+       "name": "Citydome Darmstadt",
+       "address": "Wilhelminenstrasse 9 Fussgängerzone",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2027-01-03",
+         "time": "19:45",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/D0E54000023SPADYMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "N/A",
+     "tmdb_rating": "6.0",
+     "tmdb_id": "1145110",
+     "imdb_id": "tt28228084",
+     "director": "सिद्धार्थ आनंद",
+     "actors": "Shah Rukh Khan, Suhana Khan, Deepika Padukone, अनिल कपूर"
+    },
+    {
+     "title": "Wir, das Orchester",
+     "genres": [
+      "Dokumentation",
+      "Musik"
+     ],
+     "year": "2025",
+     "runtime": 90,
+     "fsk": "0",
+     "poster": "https://allekinos.de/posters/313953.jpg",
+     "plot": "Das Orchestre de Paris: 120 Menschen, die eine Einheit bilden. 120 einzelne Musiker*innen, die jahrelang zusammenarbeiten, als Gruppe zu etwas beitragen, das größer ist als sie selbst. Sie erschaffen unter der Leitung ihres jungen Dirigenten-Wunderkinds Klaus Mäkelä eine einzigartige musikalische Harmonie.",
+     "cinemas": [
+      {
+       "name": "Citydome Darmstadt",
+       "address": "Wilhelminenstrasse 9 Fussgängerzone",
+       "city": "Darmstadt",
+       "showtimes": [
+        {
+         "date": "2027-01-04",
+         "time": "17:30",
+         "url": "https://www.kinopolis.de/cd/programm/vorstellung/9AD54000023SPADYMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "6.8",
+     "tmdb_id": "1459622",
+     "imdb_id": "tt39183481",
+     "director": "Philippe Béziat",
+     "actors": "Klaus Mäkelä, Orchestre de Paris, Herbert Blomstedt"
+    },
+    {
      "title": "I Play Rocky",
      "genres": [
       "Biopic"
@@ -2799,40 +2806,6 @@
    "optional": true,
    "movies": [
     {
-     "title": "Rafadan Tayfa: Gordion",
-     "genres": [
-      "Abenteuer",
-      "Animation",
-      "Familie"
-     ],
-     "year": "2026",
-     "runtime": 90,
-     "fsk": null,
-     "poster": "https://allekinos.de/posters/1000029965.jpg",
-     "plot": "Im sechsten Kinoabenteuer der beliebten Rafadan Tayfa-Reihe tauchen die Freunde in die faszinierende Geschichte der antiken phrygischen Hauptstadt Gordion ein. Mit viel Witz, Spannung und Neugier entdecken sie die Geheimnisse der Vergangenheit und bringen Kindern auf unterhaltsame Weise unser historisches und kulturelles Erbe näher. Ein lehrreiches und spannendes Familienabenteuer aus dem Herzen Anatoliens!",
-     "cinemas": [
-      {
-       "name": "Kinopolis Main-Taunus",
-       "address": "Main-Taunus-Zentrum",
-       "city": "Sulzbach (Taunus)",
-       "showtimes": [
-        {
-         "date": "2027-01-01",
-         "time": "13:30",
-         "url": "https://www.kinopolis.de/su/programm/vorstellung/06585000023SXHKWMD"
-        }
-       ]
-      }
-     ],
-     "version": "OmU",
-     "imdb_rating": "N/A",
-     "tmdb_rating": "",
-     "tmdb_id": "1234054",
-     "imdb_id": "tt39150157",
-     "director": "İsmail Fidan",
-     "actors": "Hakan Coşar, Yağmur Sergen, Levent Kol, Zeynep Şirin Giobbi"
-    },
-    {
      "title": "King",
      "genres": [
       "Action",
@@ -2864,7 +2837,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "N/A",
-     "tmdb_rating": "5.7",
+     "tmdb_rating": "6.0",
      "tmdb_id": "1145110",
      "imdb_id": "tt28228084",
      "director": "सिद्धार्थ आनंद",
@@ -2896,7 +2869,7 @@
      ],
      "version": "OmU",
      "imdb_rating": "7.9",
-     "tmdb_rating": "8.2",
+     "tmdb_rating": "8.3",
      "tmdb_id": "1765072",
      "imdb_id": "tt45368240",
      "director": "Nathan Fielder, Lance Oppenheim",
@@ -2931,6 +2904,36 @@
      "imdb_id": "tt28082933",
      "director": "Ali Sayed",
      "actors": "Mihir Ahuja, Guy Sebastian, Neena Gupta, Mathew Swift"
+    },
+    {
+     "title": "Kaaka (Telugu)",
+     "genres": [],
+     "year": "2027",
+     "runtime": 150,
+     "fsk": null,
+     "poster": "https://image.tmdb.org/t/p/w500/mHJ73Cabn55bsS4F083OxRYpBoi.jpg",
+     "plot": "Set against a backdrop of heartfelt emotions and relatable relationships, *FOREVER* explores  the intertwining stories of love, family, and enduring bonds.",
+     "cinemas": [
+      {
+       "name": "Kinopolis Main-Taunus",
+       "address": "",
+       "city": "Sulzbach (Taunus)",
+       "showtimes": [
+        {
+         "date": "2027-01-14",
+         "time": "19:45",
+         "url": "https://www.kinopolis.de/su/programm/vorstellung/D9585000023SXHKWMD"
+        }
+       ]
+      }
+     ],
+     "version": "OmU",
+     "imdb_rating": "",
+     "tmdb_rating": "",
+     "tmdb_id": "1512125",
+     "imdb_id": "",
+     "director": "Ramachandran Vishwanathan",
+     "actors": "Paruchuri Venu, Swathi Siri, E. RaviShankar Reddy, Roohi. M"
     }
    ]
   },
